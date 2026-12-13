@@ -26,39 +26,448 @@ $SITE = [
 ];
 
 $HOME_META = [
-    'title'       => 'Water Damage Restoration San Bruno, CA | 24/7 Emergency Response',
-    'description' => '24/7 water damage restoration in San Bruno, CA 94066. Burst pipes, floods, sewage and crawl spaces. Call (650) 822-6798 for immediate help.',
+    'title'       => 'Water Damage Restoration San Bruno, CA | 24/7 Crew',
+    'description' => 'Water damage restoration in San Bruno, CA 94066. Water pulled out, homes dried and repaired, day or night. Call (650) 822-6798 for a crew now.',
     'eyebrow'     => 'WATER DAMAGE RESTORATION • SAN BRUNO, CALIFORNIA',
-    'h1'          => '24/7 Water Damage Restoration in San Bruno, CA 94066',
-    'intro'       => 'A burst pipe in Mills Park, a flooded garage in Crestmoor, sewage coming up a floor drain in Belle Air. When water gets inside, every hour matters. Our water damage restoration San Bruno crews handle extraction, drying, mold prevention and repairs for homes and businesses across 94066. Call now and a crew is dispatched immediately, day or night.',
+    'kicker'      => 'WATER DAMAGE RESTORATION • SAN BRUNO, CA 94066',
+    'h1'          => 'Water Damage Restoration in San Bruno, CA',
+    'intro'       => 'Water on the floor at 2 a.m. is not the time to compare websites. Whether it is a split supply line in Mills Park, rainwater in a Crestmoor garage or a floor drain backing up in Belle Air, our San Bruno crews pull the water out, dry the house properly and put the rooms back together. One phone call starts all of it.',
 ];
 
-$TRUST = [
-    '24/7 Phone Line',
-    'Serving San Bruno 94066 & the North Peninsula',
-    'Homes, Condos & Businesses',
-    'Photo & Moisture Records for Your Claim',
+// Batch-1 content update 2026-12-13 (doc section 3): homepage copy is now
+// block-based like inner pages. The doc's services section renders as
+// written (14 services with descriptions + links); the old service cards,
+// process cards, area-card strip, cost section, choosing section and
+// business section are removed from the render (user decision 2026-12-13:
+// no written list above cards duplication). $SERVICES/$AREAS stay: nav,
+// footer, form options and schema still use them.
+$HOME_QA = 'Water damage restoration in San Bruno is the full job after a leak or flood: the water is pumped out, walls and floors are dried with dehumidifiers until moisture readings are normal, mold is stopped, and the damaged parts are rebuilt. Call (650) 822-6798 and a crew is sent to your 94066 address right away, at any hour.';
+
+$HOME_TRUST = [
+    'Phone answered 24 hours, holidays too',
+    'All of San Bruno 94066 and nearby Peninsula cities',
+    'Daily moisture logs and photos for your adjuster',
+    'Houses, condos, rentals and shops',
 ];
 
-$FIRST_STEPS = [
-    'h2' => 'What should you do first when water damage hits a San Bruno home?',
-    'paras' => [
-        'Stop the water source, shut off power to wet areas, move valuables to a dry spot, take photos, then call (650) 822-6798 so extraction and drying start before mold sets in.',
-        'Most damage after a leak happens in the first 24 to 48 hours. Drywall wicks water upward, hardwood starts to cup, and the cool, foggy air on the Peninsula keeps everything damp longer than it would inland. These quick steps limit what needs to be torn out later:',
+$HOME_CTA = 'Call (650) 822-6798 for a Crew Now';
+
+$HOME_BLOCKS = [
+    [
+        'h2' => 'What should you do while the crew is on the way?',
     ],
-    'bullets' => [
-        'Find the main water shutoff. In most San Bruno homes it sits near the front of the house, in the garage, or at the meter box by the street. Turn it clockwise until it stops.',
-        'Cut the power to wet rooms at the breaker panel, but only if you can reach the panel without standing in water.',
-        'Lift furniture legs onto foil or wood blocks and pull rugs, books and electronics off wet floors.',
-        'Photograph everything before anything is moved or thrown out: the source, the standing water, the walls and the contents.',
-        'Stay away from sewage. If the water came from a toilet, floor drain or sewer line, keep children and pets out of the area.',
-        'Call for extraction. Household fans and shop vacs can\'t pull water out of wall cavities, subfloors or crawl spaces.',
+    [
+        'ul' => [
+            'Close the main water valve. In most San Bruno houses it is in the garage, near the front wall or in the meter box by the sidewalk.',
+            'Switch off breakers for wet rooms, but only if the panel is in a dry spot.',
+            'Get rugs, papers and electronics up off the floor.',
+            'Take photos of the leak and every wet room before anything gets moved.',
+            'If the water came from a toilet or floor drain, keep kids and pets away from it.',
+        ],
+    ],
+    [
+        'p' => 'Shop vacs and fans will not reach water inside walls, under hardwood or in a crawl space. That part needs extraction and drying equipment.',
+    ],
+    [
+        'h2' => 'Water damage services in San Bruno',
+    ],
+    [
+        'p' => [
+            'text' => 'Emergency water extraction. Pumps and extractors pull standing water out of carpet, hard floors and garages on the first visit. See emergency water extraction',
+            'links' => [
+                [
+                    'anchor' => 'emergency water extraction',
+                    'href' => '/emergency-water-extraction',
+                    'pos' => 132,
+                ],
+            ],
+        ],
+    ],
+    [
+        'p' => [
+            'text' => 'Water mitigation and structural drying. Dehumidifiers, air movers and daily readings dry framing and subfloors, which matters in the fog belt where air alone will not do it. See water mitigation and structural drying',
+            'links' => [
+                [
+                    'anchor' => 'water mitigation and structural drying',
+                    'href' => '/structural-drying',
+                    'pos' => 178,
+                ],
+            ],
+        ],
+    ],
+    [
+        'p' => [
+            'text' => 'Burst pipes. Original galvanized lines in 1950s homes rust from the inside and split. Read about burst pipe water damage',
+            'links' => [
+                [
+                    'anchor' => 'burst pipe water damage',
+                    'href' => '/burst-pipe-water-damage',
+                    'pos' => 97,
+                ],
+            ],
+        ],
+    ],
+    [
+        'p' => [
+            'text' => 'Sewage backup cleanup. Toilet, floor drain and sewer lateral backups are removed, disinfected and dried. Read about sewage backup cleanup',
+            'links' => [
+                [
+                    'anchor' => 'sewage backup cleanup',
+                    'href' => '/sewage-backup-cleanup',
+                    'pos' => 116,
+                ],
+            ],
+        ],
+    ],
+    [
+        'p' => [
+            'text' => 'Crawl space water. Water pooled under raised homes is pumped out and the soil and joists are dried. Read about crawl space water damage',
+            'links' => [
+                [
+                    'anchor' => 'crawl space water damage',
+                    'href' => '/crawl-space-water-damage',
+                    'pos' => 111,
+                ],
+            ],
+        ],
+    ],
+    [
+        'p' => [
+            'text' => 'Storm and flood damage. Rain, creek overflow and blocked street drains near San Bruno Creek. See storm and flood damage restoration',
+            'links' => [
+                [
+                    'anchor' => 'storm and flood damage restoration',
+                    'href' => '/storm-flood-water-damage',
+                    'pos' => 97,
+                ],
+            ],
+        ],
+    ],
+    [
+        'p' => [
+            'text' => 'Flooded garages and in-law units. Ground-level rooms on downhill lots take runoff first. See flooded garage and in-law unit cleanup',
+            'links' => [
+                [
+                    'anchor' => 'flooded garage and in-law unit cleanup',
+                    'href' => '/garage-in-law-unit-flooding',
+                    'pos' => 93,
+                ],
+            ],
+        ],
+    ],
+    [
+        'p' => [
+            'text' => 'Roof leaks and ceiling damage. Wet insulation and sagging drywall after wind-driven rain. See roof leak and ceiling water damage',
+            'links' => [
+                [
+                    'anchor' => 'roof leak and ceiling water damage',
+                    'href' => '/roof-leak-ceiling-water-damage',
+                    'pos' => 94,
+                ],
+            ],
+        ],
+    ],
+    [
+        'p' => [
+            'text' => 'Slab and hidden leaks. Warm floor spots, a high water bill or the sound of running water. See slab leak and hidden leak water damage',
+            'links' => [
+                [
+                    'anchor' => 'slab leak and hidden leak water damage',
+                    'href' => '/slab-leak-hidden-leak-water-damage',
+                    'pos' => 94,
+                ],
+            ],
+        ],
+    ],
+    [
+        'p' => [
+            'text' => 'Water heaters and appliances. Tanks, washer hoses, dishwashers and fridge lines. See water heater and appliance leak cleanup',
+            'links' => [
+                [
+                    'anchor' => 'water heater and appliance leak cleanup',
+                    'href' => '/water-heater-appliance-leak',
+                    'pos' => 85,
+                ],
+            ],
+        ],
+    ],
+    [
+        'p' => [
+            'text' => 'Mold remediation. Mold found after a leak is contained, removed and the moisture source fixed. See mold remediation',
+            'links' => [
+                [
+                    'anchor' => 'mold remediation',
+                    'href' => '/mold-remediation',
+                    'pos' => 99,
+                ],
+            ],
+        ],
+    ],
+    [
+        'p' => [
+            'text' => 'Condos and apartments. Leaks between units in Shelter Creek and other buildings, with records for the HOA. See condo water damage restoration',
+            'links' => [
+                [
+                    'anchor' => 'condo water damage restoration',
+                    'href' => '/condo-water-damage',
+                    'pos' => 111,
+                ],
+            ],
+        ],
+    ],
+    [
+        'p' => [
+            'text' => 'Businesses. After-hours work for shops on San Mateo Avenue and offices on El Camino Real. See commercial water damage restoration',
+            'links' => [
+                [
+                    'anchor' => 'commercial water damage restoration',
+                    'href' => '/commercial-water-damage',
+                    'pos' => 94,
+                ],
+            ],
+        ],
+    ],
+    [
+        'p' => [
+            'text' => 'Hardwood floors. Oak floors dried in place with floor mats before they cup. See hardwood floor water damage',
+            'links' => [
+                [
+                    'anchor' => 'hardwood floor water damage',
+                    'href' => '/hardwood-floor-water-damage',
+                    'pos' => 80,
+                ],
+            ],
+        ],
+    ],
+    [
+        'h2' => 'Why do San Bruno homes get water damage so often?',
+    ],
+    [
+        'p' => 'Most of the city was built between the 1940s and the 1960s, and that shows up in the kind of calls we get.',
+    ],
+    [
+        'p' => 'Old pipes and sewer laterals. Galvanized supply pipes corrode until a joint gives out. Clay and cast iron laterals crack and let roots in, and the lateral from the house to the street main belongs to the owner.',
+    ],
+    [
+        'p' => 'Raised homes over crawl spaces. Ranch houses in Crestmoor, Rollingwood and the western hills sit over bare soil. Rain runs downhill, collects underneath and stays there until someone notices a musty smell.',
+    ],
+    [
+        'p' => 'Low streets near the creek. When heavy rain meets a high tide, San Bruno Creek backs up. Belle Air and the streets near 7th Avenue and SR-380 have flooded more than once.',
+    ],
+    [
+        'p' => 'Fog that slows drying. The marine layer keeps the north and west sides of town cool and damp, so a wet wall here does not dry on its own. Dehumidifiers and moisture checks are the only reliable way.',
+    ],
+    [
+        'h2' => 'How does a water damage restoration job work?',
+    ],
+    [
+        'ul' => [
+            'You call (650) 822-6798 and tell us what happened. A crew heads out with pumps, drying gear and protective equipment.',
+            'The crew stops the source if it is still running, checks for electrical risk and maps moisture with meters and a thermal camera.',
+            'Standing water is extracted from floors, carpet and any crawl space.',
+            'Pad, swollen baseboards, soaked insulation and drywall below the waterline come out if they cannot be dried.',
+            'Air movers and dehumidifiers run, with readings every day, usually for three to five days.',
+            'Surfaces are cleaned and treated to stop mold.',
+            'Drywall, trim, flooring and paint are put back.',
+        ],
+    ],
+    [
+        'h2' => 'Which water category is in my house?',
+    ],
+    [
+        'p' => 'The IICRC S500 standard groups water by how dirty it is, and the category decides how the job is handled.',
+    ],
+    [
+        'ul' => [
+            'Category 1: clean water from a supply line, sink or rain.',
+            'Category 2: gray water from a washer, dishwasher or a toilet overflow without waste.',
+            'Category 3: sewage, creek water and outside floodwater. Porous materials it touches usually have to go.',
+        ],
+    ],
+    [
+        'p' => 'Clean water left sitting for a few days can turn into Category 3, so early extraction matters.',
+    ],
+    [
+        'h2' => 'San Bruno neighborhoods we cover',
+    ],
+    [
+        'ul' => [
+            'San Bruno Park and downtown around San Mateo Avenue',
+            'Belle Air and Lomita Park near SFO and the creek',
+            'Crestmoor and Shelter Creek',
+            'Rollingwood near I-280',
+            'Portola Highlands and Pacific Heights in the western hills',
+            'Mills Park and Huntington Park off El Camino Real',
+            'Tanforan and Bayhill near the BART station',
+        ],
+    ],
+    [
+        'p' => [
+            'text' => 'Full list on the service areas page',
+            'links' => [
+                [
+                    'anchor' => 'service areas page',
+                    'href' => '/service-areas',
+                    'pos' => 17,
+                ],
+            ],
+        ],
+    ],
+    [
+        'h2' => 'Nearby Peninsula cities',
+    ],
+    [
+        'ul' => [
+            [
+                'text' => 'South San Francisco 94080',
+                'links' => [
+                    [
+                        'anchor' => 'South San Francisco 94080',
+                        'href' => '/south-san-francisco-ca',
+                        'pos' => 0,
+                    ],
+                ],
+            ],
+            [
+                'text' => 'Millbrae 94030',
+                'links' => [
+                    [
+                        'anchor' => 'Millbrae 94030',
+                        'href' => '/millbrae-ca',
+                        'pos' => 0,
+                    ],
+                ],
+            ],
+            [
+                'text' => 'Pacifica 94044',
+                'links' => [
+                    [
+                        'anchor' => 'Pacifica 94044',
+                        'href' => '/pacifica-ca',
+                        'pos' => 0,
+                    ],
+                ],
+            ],
+            [
+                'text' => 'Burlingame 94010',
+                'links' => [
+                    [
+                        'anchor' => 'Burlingame 94010',
+                        'href' => '/burlingame-ca',
+                        'pos' => 0,
+                    ],
+                ],
+            ],
+            [
+                'text' => 'Brisbane 94005',
+                'links' => [
+                    [
+                        'anchor' => 'Brisbane 94005',
+                        'href' => '/brisbane-ca',
+                        'pos' => 0,
+                    ],
+                ],
+            ],
+        ],
+    ],
+    [
+        'h2' => 'Does homeowners insurance cover water damage in California?',
+    ],
+    [
+        'p' => 'Sudden, accidental damage like a burst pipe or a failed water heater is usually covered. Slow leaks, poor upkeep and outside flooding are often excluded, and flood needs its own policy. Your policy decides it, not us. What we give you is the paperwork that helps a claim:',
+    ],
+    [
+        'ul' => [
+            'Photos of the source and every wet area before work starts',
+            'Moisture readings from each day of drying',
+            'A list of removed materials and damaged contents',
+            'A written scope of the work',
+        ],
+    ],
+    [
+        'h2' => 'Before the rainy season',
+    ],
+    [
+        'p' => [
+            'text' => 'Most flooding in San Bruno comes between November and March. Clear gutters and the storm drain in front of your house, check that crawl space vents and foundation drains are open, test your sump pump and keep valuables off garage floors when a storm warning is out. Belle Air storm checklist',
+            'links' => [
+                [
+                    'anchor' => 'Belle Air storm checklist',
+                    'href' => '/resources/belle-air-storm-flood-checklist',
+                    'pos' => 266,
+                ],
+            ],
+        ],
+    ],
+    [
+        'h2' => 'Water damage restoration FAQs',
+    ],
+    [
+        'faq' => [
+            'q' => 'How fast can a crew reach my San Bruno home?',
+            'a' => [
+                'The crew leaves as soon as you hang up. The line is answered day and night, weekends and holidays included.',
+            ],
+        ],
+    ],
+    [
+        'faq' => [
+            'q' => 'How long does it take to dry a house?',
+            'a' => [
+                'Three to five days for most homes. Crawl spaces, hardwood, sewage jobs and foggy neighborhoods can take longer.',
+            ],
+        ],
+    ],
+    [
+        'faq' => [
+            'q' => 'Can I clean it up myself?',
+            'a' => [
+                'A small clean spill on tile, yes. Water inside walls, under floors, in a crawl space or from sewage needs extraction and drying equipment.',
+            ],
+        ],
+    ],
+    [
+        'faq' => [
+            'q' => 'Will my carpet have to go?',
+            'a' => [
+                'Carpet wet with clean water can often be dried and kept. The pad is usually replaced. Carpet touched by sewage or floodwater is removed.',
+            ],
+        ],
+    ],
+    [
+        'faq' => [
+            'q' => 'How soon does mold start?',
+            'a' => [
+                'Within 24 to 72 hours on wet drywall, wood and carpet. San Bruno\'s damp air can make it faster.',
+            ],
+        ],
+    ],
+    [
+        'faq' => [
+            'q' => 'Who pays for a sewer backup in San Bruno?',
+            'a' => [
+                'The private lateral from the house to the city main belongs to the owner. A problem in the city main is the city\'s.',
+            ],
+        ],
+    ],
+    [
+        'faq' => [
+            'q' => 'Can you tell me the price on the phone?',
+            'a' => [
+                'Every job is different. The crew measures the damage first and walks you through the full scope before major work starts.',
+            ],
+        ],
     ],
 ];
 
-// 14 service cards. 'body' is the paragraph before its closing link
-// sentence; 'sentence' is that closing sentence verbatim; 'anchor' is the
-// 3-5 word span inside it that carries the link.
+$HOME_FINAL = [
+    'h2'   => 'Call now for water damage restoration in San Bruno',
+    'para' => 'Every hour water sits, more drywall and flooring soak it up. Call (650) 822-6798 and a crew starts extraction and drying anywhere in 94066 today.',
+    'cta'  => 'Call (650) 822-6798, Day or Night',
+];
+
+// 14 services: nav, footer, form options, core_services() and schema.
+// (Homepage cards removed in batch-1; card copy kept for reversibility.)
 $SERVICES = [
     [
         'slug' => '/emergency-water-extraction',
@@ -174,69 +583,6 @@ $SERVICES = [
     ],
 ];
 
-$SERVICES_H2    = 'Water Damage Restoration San Bruno Services';
-$SERVICES_INTRO = 'Every water loss is different. A slow leak behind a vanity needs a different plan than a creek overflow in Belle Air or a sewer backup in a 1950s ranch house. Here is the full range of work our crews handle across San Bruno:';
-
-$WHY_H2    = 'Why Are San Bruno Homes Prone to Water Damage?';
-$WHY_INTRO = 'San Bruno is mostly a city of post-war homes. The typical house was built in the late 1950s, and more than half of local housing dates from the 1940s through the 1960s. That age shapes the kind of water damage people here deal with.';
-$WHY_REASONS = [
-    ['h3' => 'Aging Pipes and Sewer Lines',
-     'text' => 'Galvanized steel supply pipes rust from the inside, narrowing until a joint fails. Cast iron drain lines crack, and older clay or cast iron sewer laterals let roots in. The city requires a sewer lateral inspection when a home is sold, and the private lateral from the house to the main is the owner\'s responsibility. A cracked or root-blocked lateral is one of the most common causes of sewage backups here.'],
-    ['h3' => 'Crawl Spaces Under Raised Homes',
-     'text' => 'Many mid-century ranches in Crestmoor, Rollingwood and the western hills sit over crawl spaces rather than slabs. Rain runs downhill, collects under the house and sits there unseen. Weeks later the first sign is often a musty smell or soft flooring.'],
-    ['h3' => 'San Bruno Creek and Low-Lying Streets',
-     'text' => 'Stormwater from much of the city drains to San Bruno Creek, which empties into the Bay near SFO. When heavy rain lines up with a high tide, the creek backs up. Belle Air and the streets around 7th Avenue and SR-380 have dealt with repeated flooding, and San Bruno Avenue near Huntington Avenue has closed during big storms.'],
-    ['h3' => 'Hillside Runoff',
-     'text' => 'Neighborhoods built into the hills, including Crestmoor, Portola Highlands and Pacific Heights, send a lot of water downhill in a short time. Homes on the low side of the street, with garages or in-law units at grade, take the brunt of it.'],
-    ['h3' => 'Fog, Marine Layer and Slow Drying',
-     'text' => 'The northern and western parts of San Bruno sit in the Peninsula fog belt. Cool, humid air means a wet wall or subfloor does not dry out by itself, and mold has more time to start. Proper drying here takes dehumidifiers and moisture checks, not open windows.'],
-];
-
-$PROCESS_H2    = 'How the Water Damage Restoration Process Works';
-$PROCESS_INTRO = 'Whether it is a single bathroom leak or a whole-floor flood, the work follows the same core steps.';
-$PROCESS_STEPS = [
-    ['h3' => '1. Emergency Call and Dispatch',
-     'text' => 'You call (650) 822-6798 and describe what happened. A crew is dispatched immediately with pumps, drying equipment and protective gear.'],
-    ['h3' => '2. Inspection and Moisture Mapping',
-     'text' => 'The crew stops the source if it is still active, checks for electrical hazards, and uses moisture meters and thermal imaging to find out how far the water spread behind walls and under floors.'],
-    ['h3' => '3. Water Extraction',
-     'text' => 'Standing water is pumped and vacuumed out of floors, carpet, pad and crawl spaces. The more water removed now, the shorter the drying time.'],
-    ['h3' => '4. Removal of Unsalvageable Materials',
-     'text' => 'Wet pad, swollen baseboards, saturated insulation and drywall below the water line are removed when they cannot be dried. Anything touched by sewage is handled under Category 3 rules.'],
-    ['h3' => '5. Structural Drying and Dehumidification',
-     'text' => 'Air movers and dehumidifiers are set up and readings are taken each day until wood, drywall and subfloor reach normal moisture levels. This usually takes three to five days.'],
-    ['h3' => '6. Cleaning, Sanitizing and Mold Prevention',
-     'text' => 'Surfaces are cleaned and treated with antimicrobial products to stop mold and bacteria growth.'],
-    ['h3' => '7. Repairs and Rebuild',
-     'text' => 'Drywall, baseboards, flooring and paint are put back so the room looks the way it did before the loss.'],
-];
-
-$CATEGORIES_H2    = 'What Are the Three Categories of Water Damage?';
-$CATEGORIES_INTRO = 'The IICRC S500 standard, the main industry reference for water damage work, sorts water by how contaminated it is. The category decides how the job is handled.';
-$CATEGORIES_BULLETS = [
-    'Category 1, clean water: broken supply lines, burst pipes, overflowing sinks, rainwater. Lowest risk if handled quickly.',
-    'Category 2, gray water: washing machine and dishwasher discharge, toilet overflow without waste, sump pump failures. Contains contaminants that can make people sick.',
-    'Category 3, black water: sewage, creek and flood water from outside, and any water left standing long enough to grow bacteria. Porous materials it touches usually have to be removed.',
-];
-$CATEGORIES_CLOSE = 'Clean water turns into gray or black water when it sits. A pipe leak left for several days can become a Category 3 job, which is one more reason to start extraction early.';
-
-$HOODS_H2    = 'Neighborhoods We Serve in San Bruno';
-$HOODS_INTRO = 'Crews cover every part of San Bruno, ZIP 94066, from the flats near the Bay to the homes along Skyline Boulevard:';
-$HOODS = [
-    'San Bruno Park, the city\'s oldest area around downtown and San Mateo Avenue, with homes from the 1920s to the 1950s',
-    'Belle Air and Lomita Park, low-lying neighborhoods near SFO and San Bruno Creek',
-    'Crestmoor and Shelter Creek, mid-century ranches, hillside lots and the Shelter Creek condominiums',
-    'Rollingwood, 1950s and 1960s ranch homes on hilly streets near I-280',
-    'Portola Highlands, larger 1960s homes backing onto open space in the western hills',
-    'Mills Park and Huntington Park, some of the first suburban neighborhoods, near El Camino Real',
-    'Pacific Heights, hillside homes on the western edge of the city',
-    'Tanforan and Bayhill, shopping, offices and apartments near the San Bruno BART station',
-];
-$HOODS_HUB_LINE = ['text' => 'See the full list on our service areas page.',
-    'anchor' => 'service areas page', 'href' => '/service-areas'];
-
-$NEARBY_H2    = 'Water Damage Help in Nearby Peninsula Cities';
-$NEARBY_INTRO = 'The same crews also work in the cities around San Bruno:';
 $AREAS = [
     ['slug' => '/south-san-francisco-ca', 'city' => 'South San Francisco', 'zip' => '94080',
      'line' => 'South San Francisco, 94080', 'anchor' => 'South San Francisco'],
@@ -250,92 +596,14 @@ $AREAS = [
      'line' => 'Brisbane, 94005', 'anchor' => 'Brisbane'],
 ];
 
-$BUSINESS_H2 = 'Water Damage Repair San Bruno, CA: Help for Local Businesses';
-$BUSINESS_PARA = 'A leak in a restaurant kitchen, a sprinkler line break in an office or a flooded storeroom can shut a business down fast. For commercial properties in San Bruno, CA, water damage repair is planned around your hours. Crews can work overnight and on weekends, section off wet areas so the rest of the space stays open, and keep moisture logs for your records. This covers retail on San Mateo Avenue, offices along El Camino Real and near Bayhill, businesses around Tanforan, and hotels and warehouses close to SFO.';
-
-$INSURANCE_H2 = 'Will Homeowners Insurance Pay for Water Damage in California?';
-$INSURANCE_PARAS = [
-    'Most homeowners policies cover sudden and accidental water damage, such as a burst pipe or a failed water heater. Damage from slow leaks over time, poor maintenance or outside flooding is often excluded, and flood coverage usually needs a separate policy.',
-    'Every policy is different, so check yours or call your agent. What helps any claim is good documentation. On every job our crew records:',
-];
-$INSURANCE_BULLETS = [
-    'Photos of the source and damaged areas before work starts',
-    'Moisture readings taken each day of drying',
-    'A list of removed materials and affected contents',
-    'A written scope of the work completed',
-];
-$INSURANCE_CLOSE = 'You can share this record with your adjuster. The decision on coverage always stays between you and your insurance company.';
-
-$COST_H2 = 'How Much Does Water Damage Restoration Cost in San Bruno?';
-$COST_PARA = ['text' => 'Costs depend on how much area is wet, the water category, how long drying takes, and what has to be removed and rebuilt. As a rough guide, cleanup and drying for one or two rooms of clean water often runs somewhere between $1,500 and $6,000, while sewage, crawl space or whole-floor losses with rebuild work run higher. You get a clear scope before any major work begins. For a full breakdown of what drives the price, read our water damage cost guide.',
-    'anchor' => 'water damage cost guide', 'href' => '/resources/water-damage-restoration-cost-san-bruno'];
-
-$STORM_H2    = 'Storm Season Tips for San Bruno Homeowners';
-$STORM_INTRO = 'Most of San Bruno\'s flooding happens between November and March, when atmospheric river storms roll in off the Pacific. A little prep before the season starts goes a long way:';
-$STORM_BULLETS = [
-    'Clear gutters, downspouts and the storm drain in front of your house.',
-    'Pick up sandbags early. The city has historically offered them behind Fire Station 51 at 555 El Camino Real.',
-    'Check that crawl space vents and foundation drains are not blocked.',
-    'Test your sump pump if you have one, and keep a battery backup ready.',
-    'Know where your main water shutoff and breaker panel are.',
-    'If you live near San Bruno Creek, keep valuables off garage and ground floors during storm warnings.',
-];
-$STORM_CLOSE = ['text' => 'More detail is in our Belle Air storm checklist.',
-    'anchor' => 'Belle Air storm checklist', 'href' => '/resources/belle-air-storm-flood-checklist'];
-
-$CHOOSING_H2    = 'Choosing a Water Damage Company in San Bruno';
-$CHOOSING_INTRO = 'When you are standing in a wet hallway it is hard to compare options. A few questions help you choose the right water damage company in San Bruno:';
-$CHOOSING_BULLETS = [
-    'Do they answer the phone at night and on weekends?',
-    'Do they measure moisture inside walls and floors, or just set up fans?',
-    'Will they explain the water category and what has to be removed?',
-    'Do they keep photo and moisture records for your claim?',
-    'Can they handle the job from extraction through repairs, so you are not juggling several contractors?',
-];
-$CHOOSING_CLOSE = 'Our crews work through each of these on every job, from a small leak to a full flood.';
-
-$FAQ_H2 = 'Frequently Asked Questions About Water Damage in San Bruno';
-$FAQS = [
-    ['q' => 'How quickly can a crew get to my San Bruno home?',
-     'a' => 'A crew is dispatched immediately after your call to (650) 822-6798, with a 24/7 water damage service line answered day and night, including weekends and holidays.'],
-    ['q' => 'How long does it take to dry a house after water damage?',
-     'a' => 'Most homes take three to five days of drying. Crawl spaces, hardwood floors, sewage jobs and homes in foggy neighborhoods can take longer.'],
-    ['q' => 'Can I clean up water damage myself?',
-     'a' => 'Small clean-water spills on hard floors can be handled with towels and a wet vac. Water inside walls, under floors, in a crawl space or from sewage needs professional water damage cleanup and drying equipment to prevent mold.'],
-    ['q' => 'Will my carpet need to be thrown out?',
-     'a' => 'Carpet soaked with clean water can often be dried and saved, though the pad underneath is usually replaced. Carpet touched by sewage or floodwater has to be removed.'],
-    ['q' => 'How soon does mold start after a leak?',
-     'a' => 'Mold can begin growing within 24 to 72 hours on wet drywall, wood and carpet, and San Bruno\'s humid, foggy air can speed that up.'],
-    ['q' => 'Who is responsible for a sewer backup in San Bruno?',
-     'a' => 'In San Bruno the private sewer lateral running from the house to the city main belongs to the property owner. A blockage in that line is generally the owner\'s responsibility, while a problem in the public main is the city\'s.'],
-    ['q' => 'Which San Bruno neighborhoods flood the most?',
-     'a' => 'Belle Air and the low streets near San Bruno Creek, 7th Avenue and SR-380 see the most flooding. Downhill homes in hillside neighborhoods often get runoff in garages and crawl spaces.'],
-    ['q' => 'Do you work on condos and rental properties?',
-     'a' => 'Yes. Condos, apartments, in-law units and rental homes are all covered, with moisture records owners, tenants and HOAs can share.'],
-    ['q' => 'Do you handle commercial properties?',
-     'a' => 'Yes. Offices, retail stores, restaurants and other commercial spaces across San Bruno are covered, with after-hours scheduling when needed.'],
-];
-
-$FINAL_CTA_H2 = 'Call Now for Water Damage Restoration in San Bruno';
-$FINAL_CTA_PARAS = [
-    'Water does more damage with every hour it sits, and fast water damage restoration San Bruno homeowners can reach keeps a dry-out from turning into a full rebuild. If your home or business in San Bruno has a burst pipe, a flooded crawl space, a sewer backup or storm water coming in, call (650) 822-6798 now. A crew is dispatched immediately to start extraction and drying anywhere in 94066 and the surrounding Peninsula cities.',
-];
-
-// Cost guide skeleton: the homepage cost section IS its whole content.
 $COST_GUIDE = [
     'slug' => '/resources/water-damage-restoration-cost-san-bruno',
     'h1'   => 'How Much Does Water Damage Restoration Cost in San Bruno?',
-    'para' => $COST_PARA,
 ];
 
-// Belle Air checklist skeleton: the homepage storm-tips section IS its
-// whole content (intro + tips + closing line).
 $STORM_GUIDE = [
     'slug' => '/resources/belle-air-storm-flood-checklist',
     'h1'   => 'Belle Air Storm Flood Checklist',
-    'intro' => $STORM_INTRO,
-    'bullets' => $STORM_BULLETS,
-    'close' => $STORM_CLOSE,
 ];
 
 // ---- Full tab content (rebuild 2026-11-12) ---------------------------
@@ -349,9 +617,10 @@ $PAGE_CONTENT = [
         'kind' => 'about',
         'h1' => 'About Our San Bruno Water Damage Restoration Team',
         'meta' => [
-            'title' => 'About Our San Bruno Water Damage Restoration Team | North Peninsula',
-            'description' => 'Meet the San Bruno water damage restoration team serving 94066 and the North Peninsula around the clock. Call (650) 822-6798 for help today.',
+            'title' => 'About Our San Bruno Water Damage Team | 24/7',
+            'description' => 'Who we are and how we work: a 24/7 water damage restoration team serving San Bruno 94066 and the North Peninsula. Call (650) 822-6798.',
         ],
+        'closing_cta' => 'Questions before you call? Call (650) 822-6798 anyway, it costs nothing to ask.',
         'blocks' => [
             [
                 'p' => 'Water damage rarely shows up at a convenient time. It comes at 2 a.m. from a split supply line, during a January storm through a garage door, or as a slow leak nobody noticed behind a wall. Our San Bruno water damage restoration team was built for those moments: answering the phone around the clock, dispatching a crew immediately, and walking you through every step until your home or business is dry and repaired.',
@@ -389,6 +658,9 @@ $PAGE_CONTENT = [
             ],
             [
                 'p' => 'Every job, large or small, is run on the same handful of principles. They are simple, but they make the difference between a job that feels under control and one that feels chaotic.',
+            ],
+            [
+                'p' => 'No job starts until you have seen the written scope.',
             ],
             [
                 'h3' => 'A Crew Is Dispatched Immediately',
@@ -515,12 +787,6 @@ $PAGE_CONTENT = [
                     ],
                 ],
             ],
-            [
-                'h2' => 'Talk to Our San Bruno Water Damage Restoration Team',
-            ],
-            [
-                'p' => 'If water is coming in right now, or you found damage that needs a closer look, call (650) 822-6798. Our San Bruno water damage restoration team will dispatch a crew immediately and start with a clear plan.',
-            ],
         ],
         'eyebrow' => 'CRESTLINE PENINSULA RESTORATION • SAN BRUNO, CALIFORNIA',
         'crumb' => 'About',
@@ -530,8 +796,18 @@ $PAGE_CONTENT = [
         'kind' => 'contact',
         'h1' => 'Contact a San Bruno Water Damage Crew 24/7',
         'meta' => [
-            'title' => 'Contact a San Bruno Water Damage Crew | Call 24/7',
-            'description' => 'Need help with water damage in San Bruno, CA 94066? Call (650) 822-6798 any time, day or night, and a crew is dispatched immediately.',
+            'title' => 'Contact Water Damage Crew San Bruno | Call 24/7',
+            'description' => 'Reach a San Bruno water damage crew any hour at (650) 822-6798. Burst pipes, sewage, floods and crawl spaces across 94066 and nearby cities.',
+        ],
+        'closing_cta' => [
+            'text' => 'Ready to talk to someone? Call (650) 822-6798 now. If you can\'t call, use the form and we\'ll ring you back. See water damage restoration in San Bruno.',
+            'links' => [
+                [
+                    'anchor' => 'water damage restoration in San Bruno',
+                    'href' => '/',
+                    'pos' => 112,
+                ],
+            ],
         ],
         'blocks' => [
             [
@@ -547,7 +823,7 @@ $PAGE_CONTENT = [
                 'p' => 'Phone: (650) 822-6798',
             ],
             [
-                'p' => 'Hours: Open 24 hours, 7 days a week',
+                'p' => 'Hours: Open 24 hours, 7 days a week. Calls answered by a person, nights, weekends and holidays.',
             ],
             [
                 'p' => 'Service area: San Bruno and the North Peninsula',
@@ -694,12 +970,6 @@ $PAGE_CONTENT = [
                     ],
                 ],
             ],
-            [
-                'h2' => 'Call Now',
-            ],
-            [
-                'p' => 'If you need to contact a San Bruno water damage crew right now, call (650) 822-6798. The sooner extraction and drying start, the less has to be torn out and replaced. Keep the emergency water damage phone for San Bruno, CA handy, and reach a San Bruno water damage crew any time water gets where it should not be.',
-            ],
         ],
         'eyebrow' => 'EMERGENCY WATER DAMAGE HELP • SAN BRUNO, CALIFORNIA',
         'crumb' => 'Contact',
@@ -709,9 +979,10 @@ $PAGE_CONTENT = [
         'kind' => 'area-hub',
         'h1' => 'Water Damage Service Areas Around San Bruno, CA',
         'meta' => [
-            'title' => 'Water Damage Service Areas San Bruno | North Peninsula Coverage',
-            'description' => 'Water damage service areas around San Bruno 94066: South San Francisco, Millbrae, Pacifica, Burlingame and Brisbane. Call (650) 822-6798 24/7.',
+            'title' => 'Water Damage Service Areas San Bruno | North Peninsula',
+            'description' => 'Water damage help in all San Bruno neighborhoods plus South San Francisco, Millbrae, Pacifica, Burlingame and Brisbane. Call (650) 822-6798.',
         ],
+        'closing_cta' => 'Not sure if we cover your street? Call (650) 822-6798 and ask.',
         'blocks' => [
             [
                 'p' => 'From the flats by SFO to the hillside streets off Skyline Boulevard, our water damage service areas cover all of San Bruno 94066 and five neighboring Peninsula cities. A crew is dispatched immediately, day or night, for burst pipes, sewer backups, storm flooding, crawl space water and more.',
@@ -977,12 +1248,6 @@ $PAGE_CONTENT = [
                     ],
                 ],
             ],
-            [
-                'h2' => 'Call for Water Damage Help Anywhere on the North Peninsula',
-            ],
-            [
-                'p' => 'Wherever you are within our water damage service areas around San Bruno, call (650) 822-6798 and a crew is dispatched immediately.',
-            ],
         ],
         'eyebrow' => 'WATER DAMAGE SERVICE AREAS • SAN BRUNO, CALIFORNIA',
         'crumb' => 'Service Areas',
@@ -990,824 +1255,524 @@ $PAGE_CONTENT = [
     '/emergency-water-extraction' => [
         'type' => 'service',
         'kind' => 'service',
-        'h1' => '24/7 Emergency Water Extraction in San Bruno, CA',
+        'h1' => 'Emergency Water Extraction in San Bruno, CA',
         'meta' => [
-            'title' => 'Emergency Water Extraction San Bruno | 24/7 Water Removal',
-            'description' => '24/7 emergency water extraction in San Bruno, CA 94066. Standing water pulled from floors, carpet, garages and crawl spaces. Call (650) 822-6798.',
+            'title' => 'Emergency Water Extraction San Bruno | 24/7 Removal',
+            'description' => 'Standing water in your San Bruno home? Truck-mounted pumps pull it out of carpet, floors, garages and crawl spaces. Call (650) 822-6798 any hour.',
+        ],
+        'kicker' => 'WATER EXTRACTION • SAN BRUNO, CA',
+        'quick_answer' => 'Standing water should be removed within the first few hours. Drywall starts wicking water within minutes and mold can begin in 24 to 72 hours. A San Bruno extraction crew pumps the water out the same visit so drying can start that day. Call (650) 822-6798.',
+        'intro' => [
+            'A washing machine hose lets go, a storm fills the garage, or the carpet squishes after a pipe split overnight. Extraction is the first step, and it decides how much of the room has to be torn out later. The more water that comes out with equipment, the less has to be dried out of walls and floors over the next few days.',
+        ],
+        'trust' => [
+            'Truck-mounted and portable units',
+            'Upstairs condos and tight hallways reached',
+            'Moisture checked after every extraction',
+            'Crew sent any hour',
+        ],
+        'cta' => 'Get Water Out Now: (650) 822-6798',
+        'schema' => [
+            'service_type' => 'Emergency water extraction',
         ],
         'blocks' => [
             [
-                'p' => 'Standing water in your living room, a soaked carpet after a supply line burst, or a garage filling up during a storm. Our emergency water extraction San Bruno crews pull the water out fast with truck-mounted and portable pumps so drying can start right away. Call any time and a crew is dispatched immediately.',
-            ],
-            [
-                'h2' => 'How fast should standing water be removed from a San Bruno home?',
-            ],
-            [
-                'p' => 'Within the first few hours. Water starts wicking into drywall within minutes, and mold can begin in 24 to 72 hours, faster in San Bruno\'s foggy, humid neighborhoods.',
-            ],
-            [
-                'p' => 'The first hours after a leak decide how big the job becomes. Water that sits on a floor moves sideways under baseboards, soaks into carpet pad, seeps between hardwood boards and climbs drywall like a sponge. In a raised home it drips through the subfloor into the crawl space below. The faster the bulk water comes out, the less material has to be cut out and replaced, and the shorter the drying time.',
-            ],
-            [
-                'h2' => 'When You Need Emergency Water Removal in San Bruno, CA',
-            ],
-            [
-                'p' => 'Call for water removal in San Bruno, CA when you see any of these:',
+                'h2' => 'When do you need water removal?',
             ],
             [
                 'ul' => [
-                    'Standing water on floors, in a garage or in a crawl space',
-                    'Carpet that squishes when you walk on it',
-                    'Water coming through a ceiling or light fixture',
-                    'A burst pipe, failed water heater or broken washing machine hose',
-                    'Sewage coming up through a toilet, shower or floor drain',
-                    'Storm water entering through doors, garages or foundation walls',
-                    'Water in an in-law unit or converted garage at ground level',
+                    'Water standing on floors, in the garage or under the house',
+                    'Carpet that squishes when you step on it',
+                    'Water dripping through a ceiling or light fixture',
+                    'A burst pipe, failed water heater or broken washer hose',
+                    'Sewage coming up a toilet, shower or floor drain',
+                    'Rain coming in under doors or through foundation walls',
                 ],
             ],
             [
-                'h2' => 'Equipment Used for Water Extraction',
+                'h2' => 'What equipment is used?',
             ],
             [
-                'p' => 'The right tool depends on how much water there is and where it sits.',
+                'ul' => [
+                    'Truck-mounted extractors for whole floors, garages and large spaces',
+                    'Portable extractors for condos, stairs and closets',
+                    'Submersible pumps when water is several inches deep',
+                    'Weighted carpet tools that press water out of carpet and pad',
+                    'Moisture meters and thermal cameras to find water under cabinets and behind baseboards',
+                ],
             ],
             [
-                'h3' => 'Truck-Mounted Extraction Units',
+                'h2' => 'Where does water hide in San Bruno homes?',
             ],
             [
-                'p' => 'Powerful units that stay outside in the truck and pull large volumes of water through long hoses. These are used for whole-floor losses, flooded garages and big commercial spaces.',
-            ],
-            [
-                'h3' => 'Portable Extractors',
-            ],
-            [
-                'p' => 'Smaller units that can be carried upstairs, into condos, or into tight spaces like hallways and closets where a truck hose cannot reach easily.',
-            ],
-            [
-                'h3' => 'Submersible Pumps',
-            ],
-            [
-                'p' => 'Used when water is several inches deep, such as in a flooded garage, crawl space or below-grade room.',
-            ],
-            [
-                'h3' => 'Weighted Carpet Extraction Tools',
-            ],
-            [
-                'p' => 'Tools the technician stands on to press water out of carpet and pad, pulling far more water than a wand alone.',
-            ],
-            [
-                'h3' => 'Moisture Meters and Thermal Cameras',
-            ],
-            [
-                'p' => 'Used during and after extraction to find water that moved under cabinets, behind baseboards and into walls.',
-            ],
-            [
-                'h2' => 'Where Water Hides in San Bruno Homes',
-            ],
-            [
-                'p' => 'Most homes in San Bruno were built between the 1940s and 1960s. That age shapes where water ends up after a leak.',
-            ],
-            [
-                'h3' => 'Under Carpet and Pad',
-            ],
-            [
-                'p' => 'Wall-to-wall carpet over old pad holds a surprising amount of water. Extraction pulls most of it, but wet pad usually needs to be replaced.',
-            ],
-            [
-                'h3' => 'Beneath Raised Floors',
+                'p' => 'Under carpet pad. Old pad holds a lot of water. Most of it can be pulled out, but soaked pad is usually replaced.',
             ],
             [
                 'p' => [
-                    'text' => 'Many ranch homes in Crestmoor, Rollingwood and the western hills sit over crawl spaces. Water that soaks through the floor collects on the soil below and keeps the house damp for weeks unless it is pumped and dried. More on that is in the crawl space water damage guide.',
+                    'text' => 'Under raised floors. In Crestmoor and Rollingwood ranch homes, water drips through the subfloor onto the soil below. See crawl space water damage',
                     'links' => [
                         [
-                            'anchor' => 'crawl space water damage guide',
+                            'anchor' => 'crawl space water damage',
                             'href' => '/crawl-space-water-damage',
-                            'pos' => 270,
+                            'pos' => 121,
                         ],
                     ],
                 ],
             ],
             [
-                'h3' => 'In Garages and Ground-Level Units',
+                'p' => 'In garages and in-law units. Ground-level rooms catch street and driveway runoff first.',
             ],
             [
-                'p' => 'Garages, converted garages and in-law units sit at grade. In storms, runoff from the street and driveway pools here first.',
+                'p' => 'Behind cabinets and drywall. Water gets trapped under cabinet bases and climbs drywall several inches above the line you can see.',
             ],
             [
-                'h3' => 'Behind Cabinets and Walls',
-            ],
-            [
-                'p' => 'Kitchen and bathroom cabinets trap water under their bases. Drywall wicks water upward several inches above the visible water line.',
-            ],
-            [
-                'h2' => 'Extraction by Surface Type',
-            ],
-            [
-                'h3' => 'Carpet',
-            ],
-            [
-                'p' => 'Carpet soaked with clean water can often be extracted, dried in place and saved. The pad underneath is usually removed. Carpet that touched sewage or outside floodwater must be removed for health reasons.',
-            ],
-            [
-                'h3' => 'Hardwood',
-            ],
-            [
-                'p' => [
-                    'text' => 'Hardwood needs fast extraction followed by specialized drying mats to pull water out of the boards before they cup. See the hardwood floor water damage page.',
-                    'links' => [
-                        [
-                            'anchor' => 'hardwood floor water damage',
-                            'href' => '/hardwood-floor-water-damage',
-                            'pos' => 157,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Tile and Vinyl',
-            ],
-            [
-                'p' => 'Water on tile or vinyl looks easy to clean, but it often slips through grout lines and seams into the subfloor underneath, so moisture readings are taken after extraction.',
-            ],
-            [
-                'h3' => 'Concrete',
-            ],
-            [
-                'p' => 'Garage and slab floors are extracted and squeegeed, then dried with dehumidifiers so moisture does not move into walls and stored items.',
-            ],
-            [
-                'h2' => 'What Happens After Extraction',
-            ],
-            [
-                'p' => [
-                    'text' => 'Extraction removes the bulk water, but the materials stay wet inside. The next step is structural drying with air movers and dehumidifiers, checked every day with moisture readings. In San Bruno\'s cool, foggy climate this step matters even more because the air does not dry things on its own. Learn more on the structural drying page.',
-                    'links' => [
-                        [
-                            'anchor' => 'structural drying',
-                            'href' => '/structural-drying',
-                            'pos' => 334,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h2' => 'Clean Water, Gray Water and Sewage',
-            ],
-            [
-                'p' => 'The source of the water changes how extraction is done:',
+                'h2' => 'How is each floor type handled?',
             ],
             [
                 'ul' => [
-                    'Clean water from a supply line or rain is extracted and dried, with most materials often saved.',
-                    'Gray water from appliances or a toilet overflow without waste needs extraction plus cleaning and sanitizing.',
+                    'Carpet: clean-water carpet can often be extracted and dried in place. Sewage or floodwater carpet is removed.',
                     [
-                        'text' => 'Black water, including sewage and outside floodwater, needs protective gear, removal of porous materials and disinfection. See sewage backup cleanup.',
+                        'text' => 'Hardwood: fast extraction, then drying mats to pull water out before the boards cup. See hardwood floor water damage',
                         'links' => [
                             [
-                                'anchor' => 'sewage backup cleanup',
-                                'href' => '/sewage-backup-cleanup',
-                                'pos' => 149,
+                                'anchor' => 'hardwood floor water damage',
+                                'href' => '/hardwood-floor-water-damage',
+                                'pos' => 89,
                             ],
                         ],
                     ],
+                    'Tile and vinyl: water slips through grout and seams, so the subfloor is checked with a meter.',
+                    'Concrete: extracted, squeegeed and dried so moisture does not move into walls.',
                 ],
             ],
             [
-                'h2' => 'Storm Season Extraction',
+                'h2' => 'What happens after extraction?',
             ],
             [
                 'p' => [
-                    'text' => 'Most emergency water extraction San Bruno calls in winter come from storms. Heavy rain can push water into garages, crawl spaces and ground floors, especially in low areas near San Bruno Creek and on the downhill side of hillside streets. The storm and flood damage page covers that in detail.',
+                    'text' => 'Extraction gets the bulk water out. The water inside drywall, framing and subfloor comes out over the next few days with dehumidifiers and air movers. That part is explained on water mitigation and structural drying',
                     'links' => [
                         [
-                            'anchor' => 'storm and flood damage page',
-                            'href' => '/storm-flood-water-damage',
-                            'pos' => 293,
+                            'anchor' => 'water mitigation and structural drying',
+                            'href' => '/structural-drying',
+                            'pos' => 177,
                         ],
                     ],
                 ],
             ],
             [
-                'h2' => 'Commercial Water Extraction',
+                'h2' => 'Upstairs and condo leaks',
             ],
             [
-                'p' => [
-                    'text' => 'Shops, restaurants and offices along El Camino Real, San Mateo Avenue and around Tanforan can have large areas flooded by a sprinkler line, a water heater or a storm. Extraction can be scheduled overnight or in sections so the business stays open. See commercial water damage.',
-                    'links' => [
-                        [
-                            'anchor' => 'commercial water damage',
-                            'href' => '/commercial-water-damage',
-                            'pos' => 276,
-                        ],
-                    ],
-                ],
+                'p' => 'Water on an upper floor travels down into the ceiling below and along joists. Portable units go up the stairs, and the crew checks the unit or room below at the same time. In Shelter Creek and similar buildings, reaching the unit below early can save its ceiling.',
             ],
             [
-                'h2' => 'What to Do Before the Crew Arrives',
-            ],
-            [
-                'ul' => [
-                    'Shut off the main water valve if a pipe or fixture is the source.',
-                    'Turn off power to wet rooms at the breaker if you can do so safely.',
-                    'Lift furniture off wet carpet and put foil or wood blocks under the legs.',
-                    'Move rugs, electronics, papers and photos to a dry area.',
-                    'Take photos and video of the water before cleanup begins.',
-                    'Do not use a household vacuum on standing water.',
-                    'Stay out of sewage and floodwater.',
-                ],
-            ],
-            [
-                'h2' => 'Emergency Water Extraction FAQs',
+                'h2' => 'Extraction FAQs',
             ],
             [
                 'faq' => [
                     'q' => 'How long does water extraction take?',
                     'a' => [
-                        'Most single-room jobs take one to three hours. Whole-floor losses, flooded garages and crawl spaces can take longer, followed by several days of drying.',
+                        'One to three hours for a single room. A full floor, garage or crawl space takes longer, then drying runs for several days.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'Can I just use a shop vac?',
+                    'q' => 'Is a shop vac enough?',
                     'a' => [
-                        'A shop vac helps with small spills on hard floors, but it cannot pull water out of carpet pad, subfloors or wall cavities. Standing water removal from those areas needs professional equipment.',
+                        'For a small spill on a hard floor, yes. It cannot pull water out of pad, subfloor or wall cavities.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'Will my carpet be saved?',
+                    'q' => 'Can my carpet be saved?',
                     'a' => [
-                        'Carpet soaked with clean water is often dried and saved. The pad is usually replaced. Carpet touched by sewage or floodwater is removed.',
+                        'Often, if the water was clean. The pad is usually replaced.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'Do you extract water from crawl spaces?',
+                    'q' => 'Do you pump out crawl spaces?',
                     'a' => [
-                        'Yes. Crawl spaces are pumped out, and then dried with dehumidifiers to protect the floor framing above.',
+                        'Yes. The water is pumped out and the space is dried to protect the floor framing.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'How much does water extraction cost?',
+                    'q' => 'What should I avoid doing?',
                     'a' => [
+                        'Don\'t use a household vacuum on water, don\'t walk through sewage or floodwater, and don\'t turn on ceiling lights if water is coming through them.',
+                    ],
+                ],
+            ],
+            [
+                'p' => [
+                    'text' => 'Need water out of your home tonight? Call (650) 822-6798 and an extraction crew heads to San Bruno now. For the full process from extraction to repairs, see our water damage restoration in San Bruno page.',
+                    'links' => [
                         [
-                            'text' => 'It depends on the size of the area, the water category and the materials. See the water damage cost guide for typical ranges.',
-                            'links' => [
-                                [
-                                    'anchor' => 'water damage cost guide',
-                                    'href' => '/resources/water-damage-restoration-cost-san-bruno',
-                                    'pos' => 125,
-                                ],
-                            ],
+                            'anchor' => 'water damage restoration in San Bruno',
+                            'href' => '/',
+                            'pos' => 161,
                         ],
                     ],
                 ],
             ],
-            [
-                'h2' => 'How Much Water Do Floors and Walls Actually Hold?',
-            ],
-            [
-                'p' => 'People are often surprised by how much water hides in a room that looks only damp. A single room of carpet and pad can hold many gallons after a leak. Drywall acts like a wick and can pull water several inches up the wall above the visible line. Wood subfloors and framing absorb water slowly, but they release it slowly too, which is why they need days of dehumidification. This is the reason extraction comes first: every gallon pulled out with equipment is a gallon that does not have to be evaporated over the next several days.',
-            ],
-            [
-                'h2' => 'Extraction in Condos and Upper Floors',
-            ],
-            [
-                'p' => 'When a leak happens on an upper floor or in a condo, water rarely stays where it started. It moves through the floor into the ceiling below, along joists, and into neighboring walls. Extraction on upper floors uses portable units that can be carried up stairs, and the crew checks the rooms and units below at the same time. In buildings like the Shelter Creek condos, getting to the unit below quickly can save its ceiling and keep a one-unit loss from becoming a two-unit loss.',
-            ],
-            [
-                'h2' => 'Signs Water Is Still Hiding After Cleanup',
-            ],
-            [
-                'p' => 'Even after the standing water is gone, watch for these signs that moisture is still trapped:',
-            ],
-            [
-                'ul' => [
-                    'Baseboards that stay dark or swollen',
-                    'Paint bubbling a few days after the leak',
-                    'A musty smell that gets stronger instead of weaker',
-                    'Floors that feel cold or soft underfoot',
-                    'Condensation on windows in the affected room',
-                ],
-            ],
-            [
-                'p' => 'If you notice any of these, call (650) 822-6798 for moisture readings before mold has a chance to start.',
-            ],
-            [
-                'h2' => 'Call for Emergency Water Extraction in San Bruno Now',
-            ],
-            [
-                'p' => 'Every hour water sits, more material soaks it up. For emergency water extraction in San Bruno and fast water removal in San Bruno, CA, call (650) 822-6798. A crew is dispatched immediately to start pulling water out and setting up drying.',
-            ],
         ],
-        'eyebrow' => 'EMERGENCY WATER EXTRACTION • SAN BRUNO, CALIFORNIA',
     ],
     '/structural-drying' => [
         'type' => 'service',
         'kind' => 'service',
-        'h1' => 'Emergency Water Mitigation and Structural Drying in San Bruno',
+        'h1' => 'Water Mitigation and Structural Drying in San Bruno',
         'meta' => [
-            'title' => 'Water Mitigation San Bruno | 24/7 Structural Drying & Dehumidification',
-            'description' => 'Water mitigation in San Bruno, CA 94066. Structural drying, dehumidifiers and daily moisture checks built for foggy Peninsula homes. Call (650) 822-6798.',
+            'title' => 'Water Mitigation San Bruno, CA | Structural Drying',
+            'description' => 'Water mitigation in San Bruno, CA. Dehumidifiers, air movers and daily moisture readings dry walls, subfloors and framing. Call (650) 822-6798.',
+        ],
+        'kicker' => 'WATER MITIGATION • SAN BRUNO, CA',
+        'quick_answer' => 'Water mitigation stops a leak from spreading: water is extracted, materials that cannot be saved are removed, and the house is dried with dehumidifiers until moisture readings match dry areas. In San Bruno that usually takes three to five days, longer for crawl spaces, hardwood and plaster. Call (650) 822-6798 to start.',
+        'intro' => [
+            'The floor looks dry, but the bottom of the drywall, the subfloor and the framing are still holding water. That hidden water is what turns a pipe leak into a mold job. Our crews set up drying equipment, read moisture every day and keep going until the numbers say the house is dry.',
+        ],
+        'trust' => [
+            'Daily readings with photos',
+            'Drying logs your adjuster can use',
+            'Containment so the rest of the house stays livable',
+            'Plaster, hardwood and crawl space drying',
+        ],
+        'cta' => 'Start Drying Today: (650) 822-6798',
+        'schema' => [
+            'service_type' => 'Water mitigation and structural drying',
         ],
         'blocks' => [
             [
-                'p' => 'Once the standing water is gone, the real work starts. Walls, subfloors, framing and cabinets are still holding water you cannot see. Our water mitigation San Bruno crews set up air movers and dehumidifiers, take moisture readings every day, and keep drying until your home is back to normal. Call any time and a crew is dispatched immediately.',
+                'h2' => 'Why won\'t open windows dry a San Bruno house?',
             ],
             [
-                'h2' => 'How long does it take to dry a water-damaged house in San Bruno\'s foggy climate?',
+                'p' => 'The marine layer keeps outside air cool and close to saturated for much of the year, especially on the north and west sides of town. Opening windows can bring more moisture in. Drying here depends on closed rooms, dehumidifiers and measuring.',
             ],
             [
-                'p' => 'Most homes take three to five days. Crawl spaces, hardwood, plaster walls and homes in the foggy western hills often need a few extra days of dehumidification.',
-            ],
-            [
-                'p' => 'San Bruno sits right in the path of the Pacific marine layer. On many days the outdoor air is cool and close to saturated, which means opening windows does almost nothing to dry a wet house. In some cases it pushes more moisture inside. That is why drying here depends on closed-room dehumidification and careful measuring, not on fans alone.',
-            ],
-            [
-                'h2' => 'What Is Water Mitigation?',
-            ],
-            [
-                'p' => 'Water mitigation is the work done right after a water loss to stop the damage from spreading. It covers extraction, removing materials that cannot be saved, and drying the structure. Restoration and repair come after. Doing mitigation well is what keeps a burst pipe from turning into a mold problem and a full rebuild.',
-            ],
-            [
-                'p' => 'Mitigation usually includes:',
+                'h2' => 'What mitigation includes',
             ],
             [
                 'ul' => [
                     'Stopping or isolating the water source',
                     'Extracting standing water',
-                    'Removing wet carpet pad, swollen baseboards and saturated insulation',
-                    'Opening small holes or flood cuts in drywall where water is trapped inside',
+                    'Removing wet pad, swollen baseboards and soaked insulation',
+                    'Drilling small holes or making flood cuts where water is trapped in walls',
                     'Setting up air movers and dehumidifiers',
-                    'Applying antimicrobial treatment to prevent mold',
-                    'Taking moisture readings every day until materials reach normal levels',
+                    'Treating surfaces to stop mold',
+                    'Reading moisture every day until materials are back to normal',
                 ],
             ],
             [
-                'h2' => 'How Structural Drying Works',
+                'p' => 'Restoration, meaning new drywall, flooring and paint, comes after mitigation is finished.',
             ],
             [
-                'p' => 'Structural drying in San Bruno, CA follows a simple idea: move moisture out of materials into the air, then pull it out of the air.',
+                'h2' => 'How the drying equipment works',
             ],
             [
-                'h3' => 'Air Movers',
+                'p' => 'Air movers blow across wet surfaces so water evaporates faster. Dehumidifiers pull that moisture out of the air, otherwise it just moves from the floor into the walls. Wall cavity drying pushes dry air through small holes so drywall and cabinets can often stay. Floor mats pull water up through hardwood. Plastic containment keeps the drying zone small so the equipment works faster.',
             ],
             [
-                'p' => 'High-velocity fans blow across wet surfaces, speeding up evaporation from carpet, drywall, wood and concrete.',
-            ],
-            [
-                'h3' => 'Dehumidifiers',
-            ],
-            [
-                'p' => 'Low-grain refrigerant and desiccant dehumidifiers pull the evaporated moisture out of the air. Without them, the moisture just moves from the floor into the walls and ceiling.',
-            ],
-            [
-                'h3' => 'Injection and Wall Cavity Drying',
-            ],
-            [
-                'p' => 'When water is trapped inside walls or under cabinets, small holes are drilled and dry air is forced inside. This often saves drywall and cabinets that would otherwise be torn out.',
-            ],
-            [
-                'h3' => 'Hardwood Floor Mats',
-            ],
-            [
-                'p' => 'Panels with suction pull moisture up through hardwood boards before they cup or buckle.',
-            ],
-            [
-                'h3' => 'Containment',
-            ],
-            [
-                'p' => 'Plastic sheeting closes off the drying area. This keeps the dehumidifiers working on a small volume of air, which speeds things up and keeps the rest of the house comfortable.',
-            ],
-            [
-                'h2' => 'Why Drying Takes Longer on the Peninsula',
-            ],
-            [
-                'p' => 'Dehumidification after water damage matters everywhere, but a few local factors make it critical in San Bruno:',
+                'h2' => 'What slows drying in San Bruno',
             ],
             [
                 'ul' => [
-                    'Fog and marine layer: the northern and western neighborhoods sit in cool, damp air for much of the year.',
-                    'Crawl spaces: raised homes in Crestmoor, Rollingwood and along Skyline Boulevard have soil underneath that holds moisture.',
-                    'Older materials: plaster walls, old-growth framing and original oak floors in post-war homes hold water differently than modern drywall.',
-                    'Cool temperatures: evaporation slows in a cold house, so drying equipment often needs a little heat to work well.',
+                    'Fog and damp air in the northern and western neighborhoods',
+                    'Crawl space soil under raised homes in Crestmoor and Rollingwood',
+                    'Plaster walls and original oak floors in post-war houses',
+                    'Cold rooms, where evaporation slows down',
                 ],
             ],
             [
-                'h2' => 'Moisture Readings and When Drying Is Done',
+                'h2' => 'When is drying actually finished?',
             ],
             [
-                'p' => 'Drying is not done when a surface feels dry. It is done when readings inside the materials match normal, unaffected materials in the same home. Each day the crew:',
+                'p' => 'When readings inside the wet materials match readings from dry areas of the same house. Each day the crew measures walls, floors, framing and cabinets, records temperature and humidity, moves equipment to slow spots and logs it all. You can ask to see the readings on any visit.',
             ],
             [
-                'ul' => [
-                    'Measures moisture in walls, floors, framing and cabinets',
-                    'Records temperature and humidity inside the drying area',
-                    'Moves or adds equipment where readings are slow to drop',
-                    'Logs everything with photos for your records',
-                ],
-            ],
-            [
-                'p' => 'These logs are useful for insurance claims and for any future buyer who wants to know the home was dried properly.',
-            ],
-            [
-                'h2' => 'What Can Usually Be Saved',
-            ],
-            [
-                'p' => 'Good structural drying in San Bruno, CA saves more of your home than people expect:',
+                'h2' => 'What can usually be saved',
             ],
             [
                 'ul' => [
                     'Drywall wet for a short time with clean water',
-                    'Wall framing and subfloors',
-                    'Hardwood floors caught early',
-                    'Cabinets, when dried from underneath and inside',
-                    'Carpet soaked with clean water (the pad is usually replaced)',
+                    'Framing and subfloors',
+                    'Hardwood caught early',
+                    'Cabinets dried from inside and underneath',
+                    'Clean-water carpet (pad usually replaced)',
                 ],
             ],
             [
-                'p' => 'What usually cannot be saved:',
+                'p' => 'What usually goes: anything soaked by sewage or floodwater, soaked insulation, swollen particleboard and drywall that already has mold.',
             ],
             [
-                'ul' => [
-                    'Anything soaked by sewage or outside floodwater',
-                    'Insulation that is soaked through',
-                    'Particleboard that has swollen',
-                    'Drywall that has started to grow mold',
-                ],
-            ],
-            [
-                'h2' => 'Water Mitigation for Condos, Rentals and Businesses',
+                'h2' => 'Condos, rentals and businesses',
             ],
             [
                 'p' => [
-                    'text' => 'In condos like those in Shelter Creek, water often moves into the unit below or next door. Drying has to be coordinated between units, and the moisture logs help owners and HOAs understand who was affected. In businesses along El Camino Real or near Tanforan, drying can be set up in sections so the space stays open. See condo water damage and commercial water damage.',
+                    'text' => 'In Shelter Creek and other buildings, water often reaches the unit below, so drying is planned across units and the logs show the HOA who was affected. For shops and offices on El Camino Real, drying can run in sections so you stay open. See condo water damage and commercial water damage',
                     'links' => [
                         [
                             'anchor' => 'condo water damage',
                             'href' => '/condo-water-damage',
-                            'pos' => 341,
+                            'pos' => 242,
                         ],
                         [
                             'anchor' => 'commercial water damage',
                             'href' => '/commercial-water-damage',
-                            'pos' => 433,
+                            'pos' => 265,
                         ],
                     ],
                 ],
             ],
             [
-                'h2' => 'Mitigation and Mold Prevention',
-            ],
-            [
                 'p' => [
-                    'text' => 'The biggest risk after water damage is mold. Fast drying and antimicrobial treatment stop it before it starts. If mold has already begun, the affected area is contained and removed as part of the job. More on that is on the mold remediation page.',
+                    'text' => 'If mold has already started, it is contained and removed as part of the job. See mold remediation',
                     'links' => [
                         [
                             'anchor' => 'mold remediation',
                             'href' => '/mold-remediation',
-                            'pos' => 246,
+                            'pos' => 81,
                         ],
                     ],
                 ],
             ],
             [
-                'h2' => 'Tips for Living With Drying Equipment',
+                'h2' => 'Living with the equipment',
             ],
             [
                 'ul' => [
-                    'Keep doors and plastic containment closed so dehumidifiers work efficiently.',
-                    'Do not turn off or unplug equipment, even at night.',
-                    'Keep windows closed unless the crew asks you to open them.',
-                    'Expect some noise and warmth in the drying area.',
-                    'Keep pets and children away from cords and equipment.',
+                    'Keep doors and plastic sheeting closed',
+                    'Leave the machines on, even overnight',
+                    'Keep windows shut unless the crew says otherwise',
+                    'Keep kids and pets away from cords',
                 ],
             ],
             [
-                'h2' => 'Water Mitigation FAQs',
+                'h2' => 'Water mitigation FAQs',
             ],
             [
                 'faq' => [
-                    'q' => 'What is the difference between water mitigation and restoration?',
+                    'q' => 'What is the difference between mitigation and restoration?',
                     'a' => [
-                        'Mitigation stops the damage from spreading: extraction, removal and drying. Restoration is the repair work after: new drywall, flooring, paint and trim.',
+                        'Mitigation stops the damage: extraction, removal and drying. Restoration is the rebuild after it.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'Can I dry my house with fans and open windows?',
+                    'q' => 'Can I dry the house with fans?',
                     'a' => [
-                        'Not reliably in San Bruno. Damp marine air keeps materials wet, and fans without dehumidifiers just move moisture around. Hidden moisture inside walls and under floors is the main mold risk.',
+                        'Not reliably here. Fans without dehumidifiers move moisture around, and damp outside air keeps materials wet.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'Do walls always have to be opened up?',
+                    'q' => 'Do the walls have to be opened?',
                     'a' => [
-                        'No. Often small holes for drying air are enough. Walls are cut only when insulation is soaked, water is contaminated, or readings do not drop.',
+                        'Not always. Small drying holes are often enough. Walls are cut when insulation is soaked, water was dirty or readings won\'t drop.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'How much power does drying equipment use?',
+                    'q' => 'Why does my job take longer than three days?',
                     'a' => [
-                        'It adds to your electric bill for the few days it runs. Many homeowners policies include this in the claim, so keep track of it.',
+                        'Hardwood, plaster, concrete and crawl space soil hold water tightly. The IICRC calls these Class 4 losses, and they need more time.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'How do I know drying is really finished?',
+                    'q' => 'Does the equipment raise my power bill?',
                     'a' => [
-                        'The crew compares moisture readings in wet areas to normal areas of your home. Work moves on only when they match.',
+                        'A little, for the days it runs. Keep track of it, since many policies include it in the claim.',
                     ],
                 ],
             ],
             [
-                'h2' => 'Drying Classes: Why Some Jobs Take Longer',
-            ],
-            [
-                'p' => 'The IICRC S500 standard sorts water losses into classes based on how much water is involved and how hard the materials are to dry. Knowing the class explains why one job dries in three days and another takes a week:',
-            ],
-            [
-                'ul' => [
-                    'Class 1: a small area with little water absorbed, such as a spill caught quickly on a hard floor',
-                    'Class 2: a whole room, with water wicking up walls less than about two feet and carpet and pad soaked',
-                    'Class 3: water from above, soaking ceilings, walls, insulation and floors',
-                    'Class 4: materials that hold water tightly, like hardwood, plaster, concrete and crawl space soil, which need special methods and more time',
+                'p' => [
+                    'text' => 'The sooner drying starts, the less gets torn out. Call (650) 822-6798 and a drying crew can set up in your San Bruno home today. This is one part of our water damage restoration in San Bruno service.',
+                    'links' => [
+                        [
+                            'anchor' => 'water damage restoration in San Bruno',
+                            'href' => '/',
+                            'pos' => 153,
+                        ],
+                    ],
                 ],
-            ],
-            [
-                'p' => 'Many San Bruno jobs involve Class 4 materials because of original hardwood floors, plaster walls in older homes and crawl spaces under raised floors.',
-            ],
-            [
-                'h2' => 'What a Daily Drying Visit Looks Like',
-            ],
-            [
-                'p' => 'During drying, the crew stops by each day. A typical visit includes:',
-            ],
-            [
-                'ul' => [
-                    'Taking moisture readings at the same marked spots as the day before',
-                    'Checking temperature and humidity inside the drying area and outside it',
-                    'Emptying or checking dehumidifier drain lines',
-                    'Moving air movers to target areas that are drying slowly',
-                    'Removing equipment from areas that have reached normal levels',
-                    'Updating the drying log with readings and photos',
-                ],
-            ],
-            [
-                'p' => 'You can ask to see the readings at any visit. When every spot matches normal, dry materials in the home, equipment comes out and repairs can begin.',
-            ],
-            [
-                'h2' => 'Signs Your Home Was Not Dried Properly',
-            ],
-            [
-                'p' => 'If water damage was cleaned up in the past without proper drying, these signs can show up weeks or months later:',
-            ],
-            [
-                'ul' => [
-                    'A musty smell that returns on humid days',
-                    'Baseboards or door casings that are swollen or separating',
-                    'Hardwood that keeps cupping or gapping',
-                    'Paint or wallpaper peeling near the floor',
-                    'Mold spots in closets or behind furniture near the old leak',
-                ],
-            ],
-            [
-                'p' => 'If you notice any of these, moisture readings can show whether water is still trapped inside walls or under floors.',
-            ],
-            [
-                'h2' => 'Call for Water Mitigation in San Bruno Today',
-            ],
-            [
-                'p' => 'The sooner drying starts, the less has to be removed. For water mitigation in San Bruno and structural drying anywhere in 94066, call (650) 822-6798 and a crew is dispatched immediately.',
             ],
         ],
-        'eyebrow' => 'WATER MITIGATION • SAN BRUNO, CALIFORNIA',
     ],
     '/burst-pipe-water-damage' => [
         'type' => 'service',
         'kind' => 'service',
-        'h1' => 'Emergency Burst Pipe Water Damage Cleanup in San Bruno',
+        'h1' => 'Burst Pipe Water Damage Cleanup in San Bruno',
         'meta' => [
-            'title' => 'Burst Pipe Water Damage San Bruno | 24/7 Emergency Cleanup',
-            'description' => 'Burst pipe water damage in San Bruno, CA 94066? A crew is dispatched immediately for extraction, drying and repairs. Call (650) 822-6798 now.',
+            'title' => 'Burst Pipe Water Damage San Bruno | 24/7 Cleanup',
+            'description' => 'Pipe burst in your San Bruno home? Water extracted, walls and floors dried, damage repaired. Shut the main valve and call (650) 822-6798 now.',
+        ],
+        'kicker' => 'BURST PIPE CLEANUP • SAN BRUNO, CA',
+        'quick_answer' => 'Shut the main water valve, switch off power to wet rooms, take photos and call (650) 822-6798. In older San Bruno homes most bursts come from galvanized pipes that rust from the inside. The crew extracts the water, dries the walls and floors, and repairs the damage once everything is dry.',
+        'intro' => [
+            'A pipe in the hallway wall, the crawl space or the ceiling gives out and water spreads fast. In homes built in the 1950s this is one of the most common calls we get. The first few hours decide how much drywall and flooring can be saved.',
+        ],
+        'trust' => [
+            'Crew sent the moment you call',
+            'Crawl space, wall and ceiling bursts',
+            'Photos and moisture logs for the claim',
+            'Repairs after drying',
+        ],
+        'cta' => 'Pipe Burst? Call (650) 822-6798',
+        'schema' => [
+            'service_type' => 'Burst pipe water damage cleanup',
         ],
         'blocks' => [
             [
-                'p' => 'A pipe lets go and water pours into a hallway, through a ceiling or under the kitchen floor. In older San Bruno homes this is one of the most common emergencies. Our burst pipe water damage San Bruno crews stop the spread, extract the water, dry the structure and handle repairs. Call now and a crew is dispatched immediately.',
+                'h2' => 'Why do pipes burst in San Bruno\'s older homes?',
             ],
             [
-                'h2' => 'Why do pipes burst in older San Bruno homes built in the 1950s?',
+                'p' => 'Much of the city went up between the 1940s and 1960s, when galvanized steel was standard. Over 60 years the zinc coating wears off, the steel corrodes from the inside and threaded joints get thin. A leak often starts small in a crawl space or wall, then fails all at once.',
             ],
             [
-                'p' => 'Many were built with galvanized steel supply pipes that rust from the inside. After 60 or more years, joints and threads thin out and split under normal water pressure.',
-            ],
-            [
-                'p' => 'San Bruno grew fast after World War II, and much of the city\'s housing went up between the 1940s and 1960s. Back then, galvanized steel was the standard for water lines. It works for decades, but the zinc coating wears away, the steel corrodes, and the pipe narrows and weakens. A galvanized pipe leak often starts small at a threaded joint in a crawl space or behind a wall, then fails all at once.',
-            ],
-            [
-                'h2' => 'Signs a Pipe Is About to Fail',
-            ],
-            [
-                'p' => 'Catching a weak pipe early can save thousands in damage. Watch for:',
+                'h2' => 'Warning signs before a pipe fails',
             ],
             [
                 'ul' => [
-                    'Low water pressure in several fixtures',
-                    'Brown or rusty water when you first open a tap',
-                    'Small damp spots or stains on walls and ceilings',
-                    'A sound of running water when everything is shut off',
-                    'A musty smell from a closet, cabinet or crawl space',
-                    'A water bill that jumps with no change in use',
+                    'Low pressure at several taps',
+                    'Rusty water when a tap first opens',
+                    'Small stains on walls or ceilings',
+                    'Running water sound with everything off',
+                    'A water bill that jumps for no reason',
                 ],
             ],
             [
                 'p' => [
-                    'text' => 'The old pipe warning signs guide covers this in more detail.',
+                    'text' => 'More on this in old pipe warning signs',
                     'links' => [
                         [
                             'anchor' => 'old pipe warning signs',
                             'href' => '/resources/old-pipe-warning-signs-san-bruno',
-                            'pos' => 60,
+                            'pos' => 16,
                         ],
                     ],
                 ],
             ],
             [
-                'h2' => 'What to Do the Moment a Pipe Bursts',
-            ],
-            [
-                'h3' => '1. Shut Off the Main Water',
-            ],
-            [
-                'p' => 'In most San Bruno homes the main valve is near the front of the house, in the garage, or at the meter box near the sidewalk. Turn it clockwise until it stops.',
-            ],
-            [
-                'h3' => '2. Kill Power to Wet Areas',
-            ],
-            [
-                'p' => 'If water is near outlets, light fixtures or the electrical panel, switch off the breakers for those rooms, but only if you can reach the panel without standing in water.',
-            ],
-            [
-                'h3' => '3. Open Faucets',
-            ],
-            [
-                'p' => 'Open a low faucet to drain remaining water out of the lines and reduce pressure.',
-            ],
-            [
-                'h3' => '4. Move Belongings',
-            ],
-            [
-                'p' => 'Get electronics, rugs, papers and furniture out of the wet area.',
-            ],
-            [
-                'h3' => '5. Take Photos',
-            ],
-            [
-                'p' => 'Photograph the burst pipe, the water and the affected rooms before cleanup starts.',
-            ],
-            [
-                'h3' => '6. Call for Cleanup',
-            ],
-            [
-                'p' => 'Call (650) 822-6798. A crew is dispatched immediately to start extraction and drying.',
-            ],
-            [
-                'h2' => 'Broken Pipe Cleanup in San Bruno, CA: What the Crew Does',
-            ],
-            [
-                'p' => 'Broken pipe cleanup in San Bruno, CA follows a clear process:',
+                'h2' => 'What to do the moment a pipe bursts',
             ],
             [
                 'ul' => [
-                    'Confirm the water is off and make the area safe',
-                    'Extract standing water from floors, carpet and crawl spaces',
-                    'Map moisture in walls, ceilings, cabinets and subfloors',
-                    'Remove materials that cannot be dried, like soaked pad or swollen baseboards',
-                    'Set up air movers and dehumidifiers with daily moisture readings',
-                    'Treat affected areas to prevent mold',
-                    'Repair drywall, flooring and finishes once everything is dry',
+                    'Close the main valve, usually in the garage, near the front wall or at the meter box. Turn it clockwise until it stops.',
+                    'Switch off breakers for wet rooms if the panel is dry to reach.',
+                    'Open a low faucet to drain what is left in the lines.',
+                    'Move electronics, rugs and papers out.',
+                    'Photograph the pipe and every wet room.',
+                    'Call (650) 822-6798.',
                 ],
             ],
             [
-                'h2' => 'Where Pipes Burst in San Bruno Homes',
+                'h2' => 'What the cleanup crew does',
             ],
             [
-                'h3' => 'Under Raised Floors',
+                'ul' => [
+                    'Confirms the water is off and the area is safe',
+                    'Extracts water from floors, carpet and crawl spaces',
+                    'Maps moisture in walls, ceilings, cabinets and subfloor',
+                    'Removes soaked pad and swollen baseboards',
+                    'Sets up drying with daily readings',
+                    'Treats wet areas against mold',
+                    'Repairs drywall, flooring and finishes once dry',
+                ],
+            ],
+            [
+                'p' => 'The pipe itself is fixed by your plumber. Drying can start right away while that is arranged.',
+            ],
+            [
+                'h2' => 'Where pipes burst in San Bruno homes',
             ],
             [
                 'p' => [
-                    'text' => 'In raised ranch homes in Crestmoor and Rollingwood, supply lines run through the crawl space. A failure there can soak the soil and framing long before anyone notices. See crawl space water damage.',
+                    'text' => 'Under raised floors. Supply lines run through crawl spaces in Crestmoor and Rollingwood, and a leak there soaks soil and framing unseen. See crawl space water damage',
                     'links' => [
                         [
                             'anchor' => 'crawl space water damage',
                             'href' => '/crawl-space-water-damage',
-                            'pos' => 197,
+                            'pos' => 141,
                         ],
                     ],
                 ],
             ],
             [
-                'h3' => 'Inside Walls',
+                'p' => 'Inside walls. A slow leak between bathrooms can soak drywall and insulation for days.',
             ],
             [
-                'p' => 'Pipes inside exterior walls and between bathrooms can leak for days, soaking drywall and insulation from the inside.',
-            ],
-            [
-                'h3' => 'Above Ceilings',
-            ],
-            [
-                'p' => 'Two-story homes and condos in Shelter Creek and around Tanforan often have supply lines above ceilings. A burst there brings water down through light fixtures and drywall.',
-            ],
-            [
-                'h3' => 'Under Slabs',
+                'p' => 'Above ceilings. In two-story homes and Shelter Creek condos, water comes through light fixtures and drywall.',
             ],
             [
                 'p' => [
-                    'text' => 'Homes on slabs in the flats can have pipe failures under the floor. These show up as warm spots, cracks or wet flooring. See slab leak water damage.',
+                    'text' => 'Under slabs. In the flats, a slab leak shows up as warm spots or wet flooring. See slab leak water damage',
                     'links' => [
                         [
                             'anchor' => 'slab leak water damage',
                             'href' => '/slab-leak-hidden-leak-water-damage',
-                            'pos' => 148,
+                            'pos' => 83,
                         ],
                     ],
                 ],
             ],
             [
-                'h3' => 'At Fixtures and Appliances',
-            ],
-            [
-                'p' => 'Supply hoses on toilets, sinks, washing machines and refrigerators fail often, especially rubber hoses that are more than a few years old.',
-            ],
-            [
-                'h2' => 'Galvanized, Copper and PEX: What Fails Most',
+                'h2' => 'The first 48 hours',
             ],
             [
                 'ul' => [
-                    'Galvanized steel: common in homes built before the 1960s. Rusts from the inside and fails at threaded joints.',
-                    'Copper: used from the 1960s on. Lasts longer but can develop pinhole leaks, especially near fittings.',
-                    'Plastic supply hoses: under sinks and toilets. Cheap ones crack or burst with age.',
-                    'PEX: newer and flexible. Failures usually happen at fittings or where it was damaged during installation.',
+                    'First hour: water spreads and soaks pad, baseboards and the bottom of drywall.',
+                    'Hours 1 to 6: drywall wicks upward and water reaches the ceiling below or the crawl space. This is when extraction saves the most.',
+                    'Hours 6 to 24: pad is soaked, cabinet particleboard swells, paint bubbles.',
+                    'Days 1 to 2: without drying, hardwood cups and mold can start.',
                 ],
             ],
             [
-                'p' => 'If your home has had more than one pipe failure, a plumber can tell you whether a full repipe makes sense. That decision is yours, but drying and repairs come first.',
-            ],
-            [
-                'h2' => 'Insurance and Burst Pipes',
-            ],
-            [
-                'p' => 'Most homeowners policies cover sudden and accidental pipe bursts. Damage from a slow leak that went on for a long time is often excluded. Every policy is different, so check yours. The crew documents every job with photos and moisture logs to support your claim.',
-            ],
-            [
-                'h2' => 'Burst Pipes in Condos and Rentals',
+                'h2' => 'Is a burst pipe covered by insurance?',
             ],
             [
                 'p' => [
-                    'text' => 'In a condo, a burst pipe can damage your unit and the one below. In a rental, the landlord and tenant both need clear information. Moisture records help everyone see what was affected. More on condos is on the condo water damage page.',
+                    'text' => 'Sudden pipe bursts usually are. Damage from a leak that went on for a long time often is not. Your policy decides. The crew records photos and daily moisture readings to back up your claim. Condo owners can also read condo water damage',
                     'links' => [
                         [
                             'anchor' => 'condo water damage',
                             'href' => '/condo-water-damage',
-                            'pos' => 234,
+                            'pos' => 217,
                         ],
                     ],
                 ],
             ],
             [
-                'h2' => 'Burst Pipe FAQs',
+                'h2' => 'Burst pipe FAQs',
             ],
             [
                 'faq' => [
-                    'q' => 'How fast do I need to act after a pipe bursts?',
+                    'q' => 'How fast do I need to act?',
                     'a' => [
-                        'Right away. Shut off the water and call. Water spreads into walls and floors within minutes, and mold can start in 24 to 72 hours.',
+                        'Right away. Water moves into walls within minutes and mold can start in 24 to 72 hours.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'Can hardwood floors be saved after a burst pipe?',
+                    'q' => 'Can my hardwood be saved?',
                     'a' => [
                         [
-                            'text' => 'Often, yes, if drying starts quickly. Floor drying mats pull water out of the boards before they cup. See hardwood floor water damage.',
+                            'text' => 'Often, if drying starts early. Floor mats pull water out before the boards cup. See hardwood floor water damage',
                             'links' => [
                                 [
                                     'anchor' => 'hardwood floor water damage',
                                     'href' => '/hardwood-floor-water-damage',
-                                    'pos' => 134,
+                                    'pos' => 84,
                                 ],
                             ],
                         ],
@@ -1816,9 +1781,9 @@ $PAGE_CONTENT = [
             ],
             [
                 'faq' => [
-                    'q' => 'Do you repair the pipe itself?',
+                    'q' => 'Do you fix the pipe?',
                     'a' => [
-                        'The focus is on the water damage: extraction, drying and repairs. For the pipe repair, a local plumber handles the fix, and drying can start right away.',
+                        'We handle the water damage. A plumber fixes the pipe, and drying starts without waiting for them.',
                     ],
                 ],
             ],
@@ -1826,286 +1791,267 @@ $PAGE_CONTENT = [
                 'faq' => [
                     'q' => 'How long does cleanup take?',
                     'a' => [
-                        'Extraction usually takes a few hours. Drying takes three to five days in most homes. Repairs follow once everything is dry.',
+                        'A few hours for extraction, three to five days of drying, then repairs.',
                     ],
                 ],
             ],
             [
-                'h2' => 'The First 48 Hours After a Burst Pipe',
-            ],
-            [
-                'p' => 'Knowing what happens in the first two days helps you understand why speed matters so much.',
-            ],
-            [
-                'h3' => 'The First Hour',
-            ],
-            [
-                'p' => 'Water spreads across floors and starts soaking into carpet pad, baseboards and the bottom of drywall. Shutting off the main valve and calling for help are the most important steps.',
-            ],
-            [
-                'h3' => 'Hours 1 to 6',
-            ],
-            [
-                'p' => 'Drywall wicks water upward. Wood floors begin to absorb water at the edges. Water may reach the ceiling below or the crawl space. Extraction during this window saves the most material.',
-            ],
-            [
-                'h3' => 'Hours 6 to 24',
-            ],
-            [
-                'p' => 'Carpet pad is usually saturated. Particleboard in cabinets may start to swell. Paint can bubble. Odors begin. Drying equipment should be running by now.',
-            ],
-            [
-                'h3' => 'Days 1 to 2',
-            ],
-            [
-                'p' => 'Without drying, hardwood begins to cup and mold can start on wet drywall and wood. With drying underway, readings should be dropping each day.',
-            ],
-            [
-                'h2' => 'Questions to Ask Your Plumber After a Pipe Bursts',
-            ],
-            [
-                'p' => 'Once the water is under control, a plumber repairs the pipe. These questions help you decide what comes next:',
-            ],
-            [
-                'ul' => [
-                    'What caused the pipe to fail: age, corrosion, a bad fitting or pressure?',
-                    'Is the rest of the pipe in that area in similar condition?',
-                    'How much original galvanized plumbing is left in the house?',
-                    'Would a pressure regulator help protect the pipes?',
-                    'Do you recommend a repair now and a repipe later, or a repipe now?',
+                'faq' => [
+                    'q' => 'How do I stop the next burst?',
+                    'a' => [
+                        'Swap rubber supply hoses for braided steel, have water pressure checked, look in the crawl space each season and ask a plumber how much galvanized pipe is left.',
+                    ],
                 ],
             ],
             [
-                'p' => 'The answers help you avoid another burst in a different spot a few months later.',
-            ],
-            [
-                'h2' => 'Protecting Your Home From the Next Burst Pipe',
-            ],
-            [
-                'p' => 'A few habits make a big difference in older San Bruno homes:',
-            ],
-            [
-                'ul' => [
-                    'Know where your main shutoff is, and make sure it turns easily',
-                    'Replace rubber supply hoses on toilets, sinks and washers with braided steel',
-                    'Have water pressure checked; pressure that is too high stresses old pipes',
-                    'Look in the crawl space or garage once a season for rust, drips and damp spots',
-                    'Install leak sensors near water heaters, washers and under sinks',
-                    'Turn off the main water when you leave home for more than a few days',
+                'p' => [
+                    'text' => 'Water still running across the floor? Close the main valve and call (650) 822-6798, and a San Bruno crew is on the way. See the full water damage restoration in San Bruno process.',
+                    'links' => [
+                        [
+                            'anchor' => 'water damage restoration in San Bruno',
+                            'href' => '/',
+                            'pos' => 133,
+                        ],
+                    ],
                 ],
-            ],
-            [
-                'p' => 'These steps take little time and can prevent thousands of dollars in damage, and they matter most in homes where the original plumbing has never been replaced.',
-            ],
-            [
-                'h2' => 'Call for Burst Pipe Water Damage Help in San Bruno',
-            ],
-            [
-                'p' => 'A burst pipe does the most damage in the first few hours. For burst pipe water damage in San Bruno and fast broken pipe cleanup in San Bruno, CA, call (650) 822-6798 and a crew is dispatched immediately.',
             ],
         ],
-        'eyebrow' => 'BURST PIPE WATER DAMAGE • SAN BRUNO, CALIFORNIA',
     ],
     '/sewage-backup-cleanup' => [
         'type' => 'service',
         'kind' => 'service',
-        'h1' => '24/7 Sewage Backup Cleanup in San Bruno, CA',
+        'h1' => 'Sewage Backup Cleanup in San Bruno, CA',
         'meta' => [
-            'title' => 'Sewage Backup Cleanup San Bruno | 24/7 Category 3 Response',
-            'description' => '24/7 sewage backup cleanup in San Bruno, CA 94066. Safe removal, disinfection and drying after sewer backups. Call (650) 822-6798 now.',
+            'title' => 'Sewage Backup Cleanup San Bruno, CA | 24/7 Crew',
+            'description' => 'Sewer backup in San Bruno, CA 94066? Sewage removed, rooms disinfected and dried by a crew in full protective gear. Call (650) 822-6798 day or night.',
+        ],
+        'kicker' => 'SEWAGE BACKUP CLEANUP • SAN BRUNO 94066',
+        'quick_answer' => 'Sewage backup cleanup in San Bruno means pumping out the sewage, cutting out the carpet, pad and drywall it touched, disinfecting every surface and drying the structure. The pipe behind most backups here is the private sewer lateral from your house to the street, and in San Bruno that pipe belongs to the owner. Call (650) 822-6798 and a crew in protective gear heads out now.',
+        'intro' => [
+            'It usually starts at the lowest drain in the house. The ground-floor shower fills with dark water, the garage floor drain gurgles, or the toilet in the in-law unit overflows when someone upstairs runs the washer. In older San Bruno homes the cause is almost always the same: a lateral that is decades old, cracked, and full of roots.',
+        ],
+        'trust' => [
+            'Sewage crews out day and night',
+            'Full suits, respirators and containment',
+            'Everything removed is photographed and listed',
+            'Works alongside your plumber on the lateral',
+        ],
+        'cta' => 'Sewage in the House? Call (650) 822-6798',
+        'schema' => [
+            'service_type' => 'Sewage backup cleanup',
+            'alt_name' => 'Sewage cleanup service',
+            'area_postal' => '94066',
         ],
         'blocks' => [
             [
-                'p' => 'Sewage coming up through a toilet, shower or floor drain is more than a mess. It carries bacteria and viruses that make people sick. Our sewage backup cleanup San Bruno crews arrive in protective gear, remove contaminated water and materials, disinfect, and dry everything properly. Call now and a crew is dispatched immediately.',
+                'h2' => 'Who is responsible for a sewer backup in San Bruno?',
             ],
             [
-                'h2' => 'Who is responsible for a sewer lateral backup in San Bruno?',
+                'p' => 'The property owner, when the blockage is in the private lateral. That is the pipe that carries everything from your toilets, sinks and showers out to the city main under the street. Repairs and replacement of that pipe are the owner\'s job. The city handles the public main.',
             ],
             [
-                'p' => 'The property owner. In San Bruno, the private sewer lateral running from your house to the city main is the owner\'s responsibility, including repairs and replacement.',
+                'p' => 'Many homes in San Bruno Park, Rollingwood, Crestmoor and around downtown were built in the 1940s and 1950s. Their laterals are often clay or cast iron, and the joints have had decades to crack, sag and let tree roots in. When the line chokes, sewage has nowhere to go but back up and out of the lowest drain.',
             ],
             [
-                'p' => 'That surprises a lot of homeowners. The lateral is the pipe that carries everything from your toilets, sinks and showers out to the public sewer in the street. In older San Bruno homes it is often clay or cast iron, decades old, and full of cracks where tree roots get in. When it clogs, sewage has nowhere to go but back up into the lowest drain in the house.',
-            ],
-            [
-                'h2' => 'What Causes a Sewer Backup in San Bruno, CA?',
-            ],
-            [
-                'p' => 'The most common causes of a sewer backup in San Bruno, CA:',
+                'h2' => 'Is it your lateral or the city main?',
             ],
             [
                 'ul' => [
-                    'Tree roots growing into old clay or cast iron laterals',
-                    'Cracked, sagging or broken lateral pipes',
-                    'Grease, wipes and paper products clogging the line',
-                    'Heavy storms overloading the sewer system',
-                    'High water in low areas near San Bruno Creek pushing water back through drains',
-                    'A blockage in the city main, which is the city\'s responsibility',
+                    'Only your home is backing up: the block is most likely in your lateral. Call a plumber to clear it and call us for the cleanup.',
+                    'Several neighbors backed up at the same time: the problem may be the public main. Report it to the City of San Bruno public works department, then call us for the cleanup inside your home.',
+                    'It only happens in heavy rain: storm water may be getting into the sewer system and overloading it. See the storm section below.',
                 ],
             ],
             [
-                'h2' => 'The Point-of-Sale Sewer Lateral Rule',
+                'h2' => 'San Bruno\'s point-of-sale sewer lateral rule',
             ],
             [
                 'p' => [
-                    'text' => 'San Bruno requires a sewer lateral inspection when a home is sold. If the inspection finds problems, the lateral has to be repaired or replaced, and the cost falls on the owner. If you are buying or selling an older home, this is worth planning for. The sewer lateral guide explains the rule in plain terms.',
+                    'text' => 'The City of San Bruno requires the private sewer lateral to be inspected, and repaired if it fails, when a home is sold. If you are buying or selling an older house, plan for it early, because a failed lateral can hold up the sale. If a backup happens while the house is on the market, the cleanup records and photos help show what was done. The city\'s Point of Sale Sewer Lateral page has the current rules. Our sewer lateral guide explains it in plain words.',
                     'links' => [
                         [
                             'anchor' => 'sewer lateral guide',
                             'href' => '/resources/san-bruno-sewer-lateral-inspection',
-                            'pos' => 307,
+                            'pos' => 413,
                         ],
                     ],
                 ],
             ],
             [
-                'h2' => 'Why Sewage Is Category 3 Water',
-            ],
-            [
-                'p' => 'The IICRC S500 standard classifies sewage as Category 3, the most contaminated type of water. It can carry E. coli, hepatitis, norovirus and other pathogens. Category 3 water cleanup follows strict rules:',
-            ],
-            [
-                'ul' => [
-                    'Porous materials it touched, like carpet, pad, drywall and insulation, are removed and bagged',
-                    'Hard surfaces are cleaned and disinfected',
-                    'Workers wear protective suits, gloves, boots and respirators',
-                    'The area is contained so contamination does not spread to clean rooms',
-                    'Drying happens only after contaminated materials are removed',
-                ],
-            ],
-            [
-                'h2' => 'Our Sewage Cleanup Process',
-            ],
-            [
-                'h3' => 'Safety First',
-            ],
-            [
-                'p' => 'The crew checks for electrical hazards, sets up containment and keeps people and pets away from the affected area.',
-            ],
-            [
-                'h3' => 'Removal of Sewage and Debris',
-            ],
-            [
-                'p' => 'Standing sewage is pumped out and solids are removed and disposed of properly.',
-            ],
-            [
-                'h3' => 'Removal of Contaminated Materials',
-            ],
-            [
-                'p' => 'Carpet, pad, baseboards, insulation and drywall below the contamination line are cut out and bagged.',
-            ],
-            [
-                'h3' => 'Cleaning and Disinfection',
-            ],
-            [
-                'p' => 'Floors, framing, concrete and hard surfaces are scrubbed and treated with disinfectant.',
-            ],
-            [
-                'h3' => 'Drying',
-            ],
-            [
-                'p' => 'Air movers and dehumidifiers dry the structure, with daily moisture readings.',
-            ],
-            [
-                'h3' => 'Odor Control',
-            ],
-            [
-                'p' => 'Air scrubbers with HEPA filters clean the air, and remaining odors are treated.',
-            ],
-            [
-                'h3' => 'Repairs',
-            ],
-            [
-                'p' => 'Once the area is clean and dry, drywall, flooring and trim are put back.',
-            ],
-            [
-                'h2' => 'Where Sewage Backups Happen in San Bruno Homes',
-            ],
-            [
-                'h3' => 'Ground-Floor Bathrooms and Laundry Rooms',
-            ],
-            [
-                'p' => 'The lowest drain in the house is usually where sewage shows up first.',
-            ],
-            [
-                'h3' => 'Crawl Spaces',
+                'h2' => 'Why sewage comes up during storms in Belle Air and near San Bruno Creek',
             ],
             [
                 'p' => [
-                    'text' => 'In raised homes, a broken drain line under the house can leak sewage directly onto the soil. It often goes unnoticed until the smell rises. See crawl space water damage.',
+                    'text' => 'In long winter storms, rain gets into old sewer pipes through cracks and loose joints. The system fills faster than it drains. In the low streets of Belle Air, Lomita Park and the blocks near San Bruno Creek, a high tide on top of that can push water back up through floor drains and low toilets. When outside water and sewage come in together, the job is handled as both a flood and a sewage cleanup. See storm and flood damage restoration',
                     'links' => [
                         [
-                            'anchor' => 'crawl space water damage',
-                            'href' => '/crawl-space-water-damage',
-                            'pos' => 169,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Garages and In-Law Units',
-            ],
-            [
-                'p' => 'Converted garages and ground-level units often sit on the lowest drains in the home.',
-            ],
-            [
-                'h3' => 'Low-Lying Neighborhoods',
-            ],
-            [
-                'p' => [
-                    'text' => 'In Belle Air and other areas near San Bruno Creek, heavy storms and high tides can push water back through floor drains. See storm and flood damage.',
-                    'links' => [
-                        [
-                            'anchor' => 'storm and flood damage',
+                            'anchor' => 'storm and flood damage restoration',
                             'href' => '/storm-flood-water-damage',
-                            'pos' => 148,
+                            'pos' => 406,
                         ],
                     ],
                 ],
             ],
             [
-                'h2' => 'Backwater Valves and Prevention',
+                'h2' => 'Why sewage cleanup is not a mop-and-bleach job',
             ],
             [
-                'p' => 'A backwater valve on the lateral lets sewage flow out but stops it from flowing back into the house. In low areas and older homes it is one of the best ways to prevent repeat backups. Other steps that help:',
-            ],
-            [
-                'ul' => [
-                    'Do not flush wipes, even ones labeled flushable',
-                    'Keep grease out of kitchen drains',
-                    'Have the lateral inspected with a camera if you have had slow drains or a past backup',
-                    'Know where your sewer cleanout is so a plumber can access it quickly',
-                ],
-            ],
-            [
-                'h2' => 'What to Do Right Now',
+                'p' => 'Under the IICRC S500 cleaning standard, sewage is Category 3 water, the most contaminated kind. It can carry E. coli, norovirus, hepatitis A and parasites. That changes the whole job:',
             ],
             [
                 'ul' => [
-                    'Stop using water in the house: no flushing, showers or laundry.',
-                    'Keep everyone, especially children and pets, away from the area.',
-                    'Do not touch sewage with bare hands.',
-                    'Turn off power to the area if it is safe to reach the panel.',
-                    'Open windows if it is safe, to reduce odors.',
-                    'Call (650) 822-6798.',
+                    'Carpet, pad, drywall and insulation it touched are cut out and bagged',
+                    'The work area is sealed off with plastic so clean rooms stay clean',
+                    'Crews wear suits, gloves, boots and respirators',
+                    'Every hard surface is scrubbed and disinfected',
+                    'Drying starts only after the contaminated materials are out',
                 ],
             ],
             [
-                'h2' => 'Sewage Backup FAQs',
+                'p' => 'Children, older adults, pregnant women and anyone with a weak immune system should stay out of the area. If anyone feels sick after contact with sewage, talk to a doctor.',
+            ],
+            [
+                'h2' => 'What to do in the first hour',
+            ],
+            [
+                'ul' => [
+                    'Stop running water: no flushing, showers, dishwasher or laundry',
+                    'Keep kids and pets out of the area',
+                    'Don\'t touch sewage or wet items without gloves and boots',
+                    'Turn off power to the room if the panel is dry and easy to reach',
+                    'Open windows if you can do it without walking through the water',
+                    'Take photos and video before anything is moved',
+                    'Call (650) 822-6798',
+                ],
+            ],
+            [
+                'h2' => 'How our sewage cleanup works',
+            ],
+            [
+                'ul' => [
+                    'Safety check for electrical hazards, then the area is sealed off.',
+                    'Standing sewage is pumped out and solids are removed and disposed of properly.',
+                    'Carpet, pad, baseboards, insulation and drywall below the contamination line are cut out and bagged.',
+                    'Floors, framing and concrete are scrubbed and disinfected.',
+                    [
+                        'text' => 'Air movers and dehumidifiers dry the structure, with readings every day. See water mitigation and structural drying',
+                        'links' => [
+                            [
+                                'anchor' => 'water mitigation and structural drying',
+                                'href' => '/structural-drying',
+                                'pos' => 77,
+                            ],
+                        ],
+                    ],
+                    'HEPA air scrubbers clean the air and the odor is treated at its source.',
+                    'Drywall, trim and flooring go back once the area tests clean and dry.',
+                ],
+            ],
+            [
+                'h2' => 'What can be saved after a sewage backup',
+            ],
+            [
+                'ul' => [
+                    'Usually saved: metal, glass, ceramic, sealed plastic and solid wood furniture, after cleaning and disinfecting',
+                    'Sometimes saved: clothes and fabrics that can go through a hot wash, depending on how long they sat in it',
+                    'Usually removed: carpet, pad, mattresses, upholstered furniture, cardboard boxes, drywall and insulation',
+                    'Always removed: food, medicine and cosmetics that touched sewage',
+                ],
+            ],
+            [
+                'p' => 'Everything removed is listed with photos for your insurance claim.',
+            ],
+            [
+                'h2' => 'Where sewage shows up first in San Bruno homes',
+            ],
+            [
+                'ul' => [
+                    'Ground-floor bathrooms and laundry rooms',
+                    [
+                        'text' => 'Garage floor drains and converted garages. See flooded garage and in-law unit cleanup',
+                        'links' => [
+                            [
+                                'anchor' => 'flooded garage and in-law unit cleanup',
+                                'href' => '/garage-in-law-unit-flooding',
+                                'pos' => 47,
+                            ],
+                        ],
+                    ],
+                    [
+                        'text' => 'Crawl spaces under raised homes, where a broken drain line can leak onto the soil for weeks before anyone smells it. See crawl space water damage',
+                        'links' => [
+                            [
+                                'anchor' => 'crawl space water damage',
+                                'href' => '/crawl-space-water-damage',
+                                'pos' => 121,
+                            ],
+                        ],
+                    ],
+                    [
+                        'text' => 'Ground-floor units in condo and apartment buildings, where one blocked main can reach several units. See condo water damage',
+                        'links' => [
+                            [
+                                'anchor' => 'condo water damage',
+                                'href' => '/condo-water-damage',
+                                'pos' => 105,
+                            ],
+                        ],
+                    ],
+                    [
+                        'text' => 'Restaurant kitchens and restrooms along El Camino Real and San Mateo Avenue. See commercial water damage',
+                        'links' => [
+                            [
+                                'anchor' => 'commercial water damage',
+                                'href' => '/commercial-water-damage',
+                                'pos' => 81,
+                            ],
+                        ],
+                    ],
+                ],
+            ],
+            [
+                'h2' => 'When the smell comes back',
+            ],
+            [
+                'p' => 'A sewage smell weeks after a cleanup means something contaminated was left behind, under flooring, inside a wall or in the crawl space. It can also be a dry drain trap or a bad wax ring letting sewer gas in. Call and have the area checked again. Covering the smell doesn\'t fix it.',
+            ],
+            [
+                'h2' => 'Stopping the next backup',
+            ],
+            [
+                'ul' => [
+                    'Have a plumber put a camera down the lateral if you have slow drains or had a backup before',
+                    'Ask about a backwater valve, especially in Belle Air, Lomita Park and other low streets',
+                    'Know where your sewer cleanout is so a plumber can get in fast',
+                    'Don\'t flush wipes, even the ones sold as flushable',
+                    'Keep cooking grease out of the kitchen sink',
+                    'If you plan to sell, get the lateral inspected before you list',
+                ],
+            ],
+            [
+                'h2' => 'Sewage backup FAQs',
             ],
             [
                 'faq' => [
-                    'q' => 'Is it safe to clean up sewage myself?',
+                    'q' => 'Who pays for a sewer backup in San Bruno?',
                     'a' => [
-                        'It is not recommended. Sewage carries harmful bacteria and viruses, and porous materials it touched must be removed, not just cleaned.',
+                        'If the blockage is in your private lateral, the repair is the owner\'s. If the city main is blocked, report it to the city. Your insurance may cover the cleanup inside the home, depending on your policy.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'Does homeowners insurance cover sewer backups?',
+                    'q' => 'Does homeowners insurance cover sewage backup?',
                     'a' => [
-                        'Many policies exclude sewer backup unless you have a specific endorsement for it. Check your policy. The crew documents everything for your claim either way.',
+                        'Many policies leave it out unless you added a sewer or water backup endorsement. Check your policy. The cleanup is photographed and logged either way.',
+                    ],
+                ],
+            ],
+            [
+                'faq' => [
+                    'q' => 'Can I clean up sewage myself?',
+                    'a' => [
+                        'It isn\'t safe. Sewage carries bacteria and viruses, and porous materials it touched have to be removed, not wiped down.',
                     ],
                 ],
             ],
@@ -2113,7 +2059,7 @@ $PAGE_CONTENT = [
                 'faq' => [
                     'q' => 'Can carpet be saved after a sewage backup?',
                     'a' => [
-                        'No. Carpet and pad that touched sewage have to be removed and disposed of.',
+                        'No. Carpet and pad that sewage touched are removed and thrown out.',
                     ],
                 ],
             ],
@@ -2121,280 +2067,161 @@ $PAGE_CONTENT = [
                 'faq' => [
                     'q' => 'How long does sewage cleanup take?',
                     'a' => [
-                        'Cleanup and disinfection usually take one to two days, followed by several days of drying before repairs.',
+                        'Removal and disinfection usually take one to two days. Drying takes a few more days before repairs start.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'Who fixes the sewer line?',
+                    'q' => 'Does the point-of-sale rule matter if I had a backup?',
                     'a' => [
-                        'A plumber repairs or replaces the lateral. The restoration crew handles the cleanup, disinfection, drying and repairs inside the home.',
+                        'A backup is often a sign the lateral needs work, and the lateral has to pass inspection when you sell. It is worth having it checked now rather than at the closing.',
                     ],
                 ],
-            ],
-            [
-                'h2' => 'Health Risks of Sewage Exposure',
-            ],
-            [
-                'p' => 'Sewage contains bacteria, viruses and parasites that can cause stomach illness, skin infections and other problems. Children, older adults, pregnant women and anyone with a weak immune system are most at risk. That is why it is important to keep people and pets away from the affected area until cleanup is done, and to avoid touching contaminated water or materials without gloves and boots. If anyone feels sick after contact with sewage, talk to a doctor.',
-            ],
-            [
-                'h2' => 'What Can Be Saved After a Sewage Backup',
-            ],
-            [
-                'p' => 'Not everything has to be thrown out. Here is a general guide:',
-            ],
-            [
-                'ul' => [
-                    'Usually saved: hard, non-porous items such as metal, glass, sealed plastic, ceramic tile and solid hardwood furniture that can be cleaned and disinfected',
-                    'Sometimes saved: clothing and fabrics that can be laundered in hot water, depending on how long they were exposed',
-                    'Usually removed: carpet, pad, mattresses, upholstered furniture, cardboard, paper, drywall and insulation that touched sewage',
-                    'Always removed: food, medicine and cosmetics that touched sewage',
-                ],
-            ],
-            [
-                'p' => 'The crew lists everything removed, with photos, for your insurance records.',
-            ],
-            [
-                'h2' => 'Sewer Backups in Rentals, Condos and Businesses',
             ],
             [
                 'p' => [
-                    'text' => 'In multi-unit buildings, a blocked main line can send sewage into several ground-floor units at once. In restaurants and other businesses, floor drains in kitchens and restrooms are common backup points. Each space is cleaned, disinfected and documented separately so owners, tenants, HOAs and property managers all have clear records. See condo water damage and commercial water damage.',
+                    'text' => 'Sewage coming up a drain in San Bruno right now? Stop the water, keep everyone out of the room and call (650) 822-6798. A crew in full protective gear is on the way. We cover San Bruno 94066 and nearby South San Francisco, Millbrae, Pacifica, Burlingame and Brisbane. For leaks and other water problems, see water damage restoration in San Bruno',
                     'links' => [
                         [
-                            'anchor' => 'condo water damage',
-                            'href' => '/condo-water-damage',
-                            'pos' => 359,
-                        ],
-                        [
-                            'anchor' => 'commercial water damage',
-                            'href' => '/commercial-water-damage',
-                            'pos' => 451,
+                            'anchor' => 'water damage restoration in San Bruno',
+                            'href' => '/',
+                            'pos' => 308,
                         ],
                     ],
                 ],
             ],
-            [
-                'h2' => 'How to Tell If the Problem Is Your Lateral or the City Main',
-            ],
-            [
-                'p' => 'If only your home is backing up, the blockage is most likely in your private lateral. If several neighbors are having backups at the same time, the problem may be in the public main, which the city handles. In that case, call the City of San Bruno\'s public works department to report it, then call for cleanup inside your home.',
-            ],
-            [
-                'h2' => 'Sewage Odor After Cleanup',
-            ],
-            [
-                'p' => 'A lingering smell after a sewage backup usually means contaminated material is still somewhere it should not be: under flooring, inside a wall cavity, or in the crawl space. It can also mean a dry drain trap or a damaged seal is letting sewer gas into the house. Proper cleanup removes the source of the odor, not just covers it. HEPA air scrubbers and odor treatment help clear the air once contaminated materials are out. If an odor returns weeks later, call to have the area checked again.',
-            ],
-            [
-                'h2' => 'Basements, Floor Drains and Low Bathrooms',
-            ],
-            [
-                'p' => 'The lowest drain in the house is where sewage appears first. In San Bruno, that is often a garage floor drain, a ground-floor shower or a bathroom in a converted garage. If your home has one of these, a backwater valve and regular lateral maintenance are worth considering.',
-            ],
-            [
-                'h2' => 'Call for Sewage Backup Cleanup in San Bruno Now',
-            ],
-            [
-                'p' => 'Do not wait with sewage in your home. For sewage backup cleanup in San Bruno and help with any sewer backup in San Bruno, CA, call (650) 822-6798. A crew is dispatched immediately.',
-            ],
         ],
-        'eyebrow' => 'SEWAGE BACKUP CLEANUP • SAN BRUNO, CALIFORNIA',
     ],
     '/crawl-space-water-damage' => [
         'type' => 'service',
         'kind' => 'service',
-        'h1' => 'Emergency Crawl Space Water Damage Cleanup in San Bruno',
+        'h1' => 'Crawl Space Water Damage Cleanup in San Bruno',
         'meta' => [
-            'title' => 'Crawl Space Water Damage San Bruno | Flooded Crawl Space Drying',
-            'description' => 'Crawl space water damage in San Bruno, CA 94066. Water pumped out, soil and framing dried, mold stopped early. Call (650) 822-6798 24/7.',
+            'title' => 'Crawl Space Water Damage San Bruno | Pump and Dry',
+            'description' => 'Water under your San Bruno house? Crawl space pumped out, soil and joists dried, mold stopped before it reaches your floors. Call (650) 822-6798.',
+        ],
+        'kicker' => 'CRAWL SPACE WATER • SAN BRUNO, CA',
+        'quick_answer' => 'A flooded crawl space is pumped out, wet insulation and torn vapor barrier are removed, and the soil and floor joists are dried with dehumidifiers, usually over three to seven days. In San Bruno, hillside runoff under raised 1950s homes is the most common cause. Call (650) 822-6798 to get it pumped and dried.',
+        'intro' => [
+            'Nobody goes under the house to check, so crawl space water can sit for weeks. The first sign is usually a musty smell, a soft spot in the floor or hardwood starting to cup. By then the joists may already be growing mold.',
+        ],
+        'trust' => [
+            'Submersible pumps for deep water',
+            'Photos from under the house',
+            'Vapor barrier and insulation removal',
+            'Daily readings until the joists are dry',
+        ],
+        'cta' => 'Water Under the House? Call (650) 822-6798',
+        'schema' => [
+            'service_type' => 'Crawl space water damage cleanup',
         ],
         'blocks' => [
             [
-                'p' => 'Water under the house is easy to miss and expensive to ignore. After heavy rain or a hidden pipe leak, crawl spaces in San Bruno\'s raised ranch homes can hold standing water for weeks. Our crawl space water damage San Bruno crews pump it out, dry the soil and framing, and stop mold before it reaches your floors. Call and a crew is dispatched immediately.',
+                'h2' => 'Why do crawl spaces flood in Crestmoor and Rollingwood?',
             ],
             [
-                'h2' => 'Why do crawl spaces flood in Crestmoor and Rollingwood homes after heavy rain?',
+                'p' => 'These homes sit on hillside lots over bare soil with a concrete perimeter foundation. Storm runoff soaks the slope and flows under the house, where it has nowhere to drain. A broken downspout, clogged foundation drain or leaking pipe makes it worse. Portola Highlands and homes along Skyline Boulevard see the same thing.',
             ],
             [
-                'p' => 'These mid-century homes sit on hillside lots over crawl spaces. Storm runoff flows downhill, soaks the soil around the foundation and seeps underneath, where it pools with nowhere to drain.',
-            ],
-            [
-                'p' => 'Many homes in Crestmoor, Rollingwood, Portola Highlands and along Skyline Boulevard were built in the 1950s and 1960s with raised floors over a concrete perimeter foundation. The space underneath is usually bare soil. When winter storms soak the hillside, water follows gravity under the house. Add a broken downspout, a clogged foundation drain or a leaking pipe, and the crawl space becomes a shallow pond.',
-            ],
-            [
-                'h2' => 'Signs of a Flooded Crawl Space in San Bruno, CA',
-            ],
-            [
-                'p' => 'You rarely see a flooded crawl space in San Bruno, CA directly. Instead, watch for:',
+                'h2' => 'Signs of water under your house',
             ],
             [
                 'ul' => [
-                    'A musty, earthy smell inside the house, especially after rain',
+                    'Musty smell indoors, worse after rain',
                     'Floors that feel soft, bouncy or cold',
-                    'Hardwood floors starting to cup or gap',
-                    'Higher humidity indoors, foggy windows or condensation',
-                    'More spiders, silverfish or other pests than usual',
-                    'Visible mold on the bottom of floor joists if you look through the access hatch',
-                    'A sump pump running constantly, or not running at all',
+                    'Hardwood cupping or gapping',
+                    'Foggy windows and damp indoor air',
+                    'More spiders, silverfish or other pests',
+                    'A sump pump that runs nonstop, or never runs',
                 ],
             ],
             [
-                'p' => 'If you notice any of these, a quick look through the crawl space hatch with a flashlight will often show standing water or wet soil.',
+                'p' => 'A look through the access hatch with a flashlight after heavy rain often shows standing water or wet soil. Don\'t crawl in if you see water near wiring or smell sewage.',
             ],
             [
-                'h2' => 'Why Crawl Space Water Is a Big Problem',
+                'h2' => 'Why it matters',
             ],
             [
-                'h3' => 'Mold on Framing',
+                'p' => 'Damp air under the house rises into the rooms above and brings mold spores and odor with it. Joists and sill plates that stay wet start to rot. Hardwood above buckles and carpet holds the smell. Wet crawl spaces also draw termites and rodents.',
             ],
             [
-                'p' => 'Wet soil keeps the air under the house humid. Floor joists, subfloor and sill plates absorb that moisture and grow mold, which can spread into the living space through gaps in the floor.',
+                'h2' => 'How crawl space cleanup works',
             ],
             [
-                'h3' => 'Wood Rot',
-            ],
-            [
-                'p' => 'Framing that stays damp for months starts to rot. This weakens the floor and can lead to costly structural repairs.',
-            ],
-            [
-                'h3' => 'Indoor Air Quality',
-            ],
-            [
-                'p' => 'Air from the crawl space rises into the home. Mold spores and musty odors come with it.',
-            ],
-            [
-                'h3' => 'Damaged Floors',
-            ],
-            [
-                'p' => 'Hardwood floors above a wet crawl space cup and buckle. Carpet and pad hold onto the musty smell.',
-            ],
-            [
-                'h3' => 'Pests',
-            ],
-            [
-                'p' => 'Damp crawl spaces attract termites, rodents and insects.',
-            ],
-            [
-                'h2' => 'How Crawl Space Water Damage Is Cleaned Up',
-            ],
-            [
-                'h3' => 'Inspection',
-            ],
-            [
-                'p' => 'The crew enters the crawl space with lights and meters to find the source and measure moisture in the soil, framing and subfloor.',
-            ],
-            [
-                'h3' => 'Water Removal',
-            ],
-            [
-                'p' => 'Standing water is pumped out with submersible pumps. Mud and debris are removed.',
-            ],
-            [
-                'h3' => 'Removal of Damaged Materials',
-            ],
-            [
-                'p' => 'Wet insulation between the joists, torn vapor barrier and anything contaminated are removed.',
-            ],
-            [
-                'h3' => 'Crawl Space Drying',
-            ],
-            [
-                'p' => 'Crawl space drying uses dehumidifiers and air movers set up under the house, often with the area sealed so the equipment works efficiently. Readings are taken daily until framing is back to normal levels.',
-            ],
-            [
-                'h3' => 'Antimicrobial Treatment',
-            ],
-            [
-                'p' => 'Joists, subfloor and other wood surfaces are treated to stop mold growth.',
-            ],
-            [
-                'h3' => 'Recommendations',
-            ],
-            [
-                'p' => 'Once dry, you get practical advice on keeping water out next time.',
-            ],
-            [
-                'h2' => 'Sewage Under the House',
+                'ul' => [
+                    'Inspection with lights and meters to find the source and measure soil, framing and subfloor.',
+                    'Pumping out standing water and removing mud and debris.',
+                    'Pulling out wet insulation and torn vapor barrier.',
+                    'Drying with dehumidifiers and air movers under the house, with daily readings.',
+                    'Treating joists and subfloor to stop mold.',
+                    'Advice on keeping water out next time.',
+                ],
             ],
             [
                 'p' => [
-                    'text' => 'If a drain line broke under the house, the crawl space may be contaminated with sewage. That is Category 3 water and needs protective gear, removal of contaminated soil and materials, and disinfection. See sewage backup cleanup.',
+                    'text' => 'If a drain line broke under the house, it is a sewage job with contaminated soil removal. See sewage backup cleanup',
                     'links' => [
                         [
                             'anchor' => 'sewage backup cleanup',
                             'href' => '/sewage-backup-cleanup',
-                            'pos' => 228,
+                            'pos' => 94,
                         ],
                     ],
                 ],
             ],
             [
-                'h2' => 'Keeping Water Out of Your Crawl Space',
-            ],
-            [
-                'p' => 'After the dry-out, these steps help stop the problem from coming back:',
-            ],
-            [
-                'ul' => [
-                    'Extend downspouts so roof water lands several feet from the foundation',
-                    'Clean gutters before the rainy season',
-                    'Grade soil around the house so it slopes away',
-                    'Install or repair a perimeter drain on uphill sides',
-                    'Add a sump pump with a battery backup in crawl spaces that flood often',
-                    'Put down a heavy vapor barrier over the soil',
-                    'Consider encapsulation for crawl spaces with ongoing moisture problems',
-                ],
-            ],
-            [
-                'h2' => 'Crawl Spaces and the Fog Belt',
+                'h2' => 'Why fog makes it worse',
             ],
             [
                 'p' => [
-                    'text' => 'Even without flooding, crawl spaces in the foggy northern and western parts of San Bruno stay damp. Vents bring in cool, wet marine air, and the soil rarely dries out. That is why a crawl space that took on water during a storm needs mechanical drying, not just time. More on fog and moisture is in the fog and mold guide.',
+                    'text' => 'Vents bring cool marine air under the house in the foggy north and west parts of town, and the soil rarely dries out by itself. A crawl space that took on storm water needs machines, not time. More in the fog and mold guide',
                     'links' => [
                         [
                             'anchor' => 'fog and mold guide',
                             'href' => '/resources/peninsula-fog-mold-prevention',
-                            'pos' => 322,
+                            'pos' => 205,
                         ],
                     ],
                 ],
             ],
             [
-                'h2' => 'Crawl Space FAQs',
+                'h2' => 'Keeping water out after the dry-out',
+            ],
+            [
+                'ul' => [
+                    'Extend downspouts several feet from the foundation',
+                    'Clean gutters before the rains',
+                    'Grade soil so it slopes away from the house',
+                    'Add a perimeter (French) drain on the uphill side',
+                    'Install a sump pump with battery backup if it floods often',
+                    'Lay a heavy vapor barrier with taped seams',
+                ],
+            ],
+            [
+                'h2' => 'Crawl space FAQs',
             ],
             [
                 'faq' => [
                     'q' => 'How do I know if my crawl space has water?',
                     'a' => [
-                        'Check for musty smells, soft floors and high indoor humidity. Look through the access hatch with a flashlight after heavy rain.',
+                        'A musty smell, soft floors and damp indoor air are the usual clues. Check through the hatch after heavy rain.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'Can water in the crawl space cause mold upstairs?',
+                    'q' => 'Can it cause mold upstairs?',
                     'a' => [
-                        'Yes. Moist air from under the house rises into the home and can lead to mold on floors, walls and furniture.',
+                        'Yes. Moist air rises from under the house into floors, walls and furniture.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'How long does crawl space drying take?',
+                    'q' => 'How long does drying take?',
                     'a' => [
-                        'Usually three to seven days, depending on how much water there was and how wet the soil and framing are.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'What is crawl space encapsulation?',
-                    'a' => [
-                        'It means sealing the crawl space with a heavy liner on the floor and walls and controlling humidity with a dehumidifier. It is a long-term fix for crawl spaces that stay damp.',
+                        'Three to seven days, depending on how wet the soil and framing are.',
                     ],
                 ],
             ],
@@ -2402,278 +2229,235 @@ $PAGE_CONTENT = [
                 'faq' => [
                     'q' => 'Is crawl space water covered by insurance?',
                     'a' => [
-                        'Water from a sudden pipe burst often is. Water from surface runoff or long-term seepage often is not. Check your policy.',
+                        'Water from a sudden pipe break often is. Runoff and long-term seepage often are not. Check your policy.',
                     ],
                 ],
             ],
             [
-                'h2' => 'Crawl Space Vapor Barriers Explained',
-            ],
-            [
-                'p' => 'A vapor barrier is a sheet of heavy plastic laid over the soil in a crawl space. It slows moisture rising from the ground into the air under your house. In many older San Bruno homes the original barrier is thin, torn, missing, or was never installed. After a flood, a damaged barrier usually has to be removed so the soil can dry, then replaced with a heavier one. Seams should be overlapped and taped, and the edges run up the foundation walls a few inches.',
-            ],
-            [
-                'h2' => 'Sump Pumps for San Bruno Crawl Spaces',
-            ],
-            [
-                'p' => 'If your crawl space takes on water in most heavy storms, a sump pump can remove it before it pools. A good setup includes:',
-            ],
-            [
-                'ul' => [
-                    'A sump pit at the lowest point of the crawl space',
-                    'A pump sized for the amount of water you get',
-                    'A discharge line that carries water well away from the foundation',
-                    'A battery backup so it keeps working if the power goes out in a storm',
-                    'An alarm or phone alert if the water level rises too high',
+                'faq' => [
+                    'q' => 'Will it show up when I sell?',
+                    'a' => [
+                        'Yes, inspectors check crawl spaces. Keep the drying records and photos to show buyers it was handled.',
+                    ],
                 ],
             ],
             [
-                'p' => 'Test the pump before the rainy season by pouring water into the pit and making sure it turns on.',
-            ],
-            [
-                'h2' => 'Crawl Space Water and Selling Your Home',
-            ],
-            [
-                'p' => 'Home inspectors check crawl spaces, and standing water, mold on joists or wood rot will show up in the report. If you plan to sell, dealing with crawl space water ahead of time is usually easier than negotiating repairs during escrow. Keep the drying records and photos from any crawl space cleanup so you can show buyers the problem was handled properly.',
-            ],
-            [
-                'h2' => 'Hillside Drainage and Crawl Spaces',
-            ],
-            [
-                'p' => 'On sloped lots in Crestmoor, Rollingwood and Portola Highlands, water often enters from the uphill side of the foundation. A perimeter drain, sometimes called a French drain, along that side can catch water underground and carry it around the house before it reaches the crawl space. It is one of the most effective long-term fixes for hillside homes.',
-            ],
-            [
-                'h2' => 'Should You Go Into a Wet Crawl Space Yourself?',
-            ],
-            [
-                'p' => 'It is fine to look through the access hatch with a flashlight. Going all the way in is a different matter. Wet crawl spaces can hide sewage, sharp debris, live wiring, mold and pests, and the tight space makes it hard to move. If you see standing water, smell sewage, or notice wiring near the water, stay out and call for help. The crew enters with protective gear, lights and meters, and can tell you exactly what is going on under your home with photos.',
-            ],
-            [
-                'h2' => 'How Often to Check Your Crawl Space',
-            ],
-            [
-                'p' => 'Check through the hatch at least once before the rainy season, again after the first big storm, and after any long run of storms. A quick look takes a few minutes and can catch water before it becomes a mold problem.',
-            ],
-            [
-                'h2' => 'Call About Crawl Space Water Damage in San Bruno',
-            ],
-            [
-                'p' => 'If you suspect a flooded crawl space in San Bruno, CA, do not wait for the smell to get worse. For crawl space water damage in San Bruno, call (650) 822-6798 and a crew is dispatched immediately.',
+                'p' => [
+                    'text' => 'Smell something musty after the last storm? Call (650) 822-6798 and a crew will check under your San Bruno home and pump it out. For everything else after a leak, see water damage restoration in San Bruno',
+                    'links' => [
+                        [
+                            'anchor' => 'water damage restoration in San Bruno',
+                            'href' => '/',
+                            'pos' => 167,
+                        ],
+                    ],
+                ],
             ],
         ],
-        'eyebrow' => 'CRAWL SPACE WATER DAMAGE • SAN BRUNO, CALIFORNIA',
     ],
     '/storm-flood-water-damage' => [
         'type' => 'service',
         'kind' => 'service',
-        'h1' => '24/7 Flood and Storm Damage Restoration in San Bruno, CA',
+        'h1' => 'Emergency Flood and Storm Damage Restoration in San Bruno',
         'meta' => [
-            'title' => 'Flood Damage Restoration San Bruno | 24/7 Storm Water Cleanup',
-            'description' => 'Flood damage restoration in San Bruno, CA 94066. Storm water pumped out, homes dried and sanitized, day or night. Call (650) 822-6798.',
+            'title' => 'Flood Damage Restoration San Bruno | Emergency Help',
+            'description' => 'Emergency flooding services in San Bruno, CA 94066. Storm water pumped out, homes cleaned, disinfected and dried. Call (650) 822-6798 day or night.',
+        ],
+        'kicker' => 'EMERGENCY FLOOD SERVICES • SAN BRUNO, CA',
+        'quick_answer' => 'Flood damage restoration in San Bruno starts with pumping out the water. Then mud and soaked materials are removed, every surface is disinfected and the structure is dried. Water from outside counts as Category 3, so carpet, pad and lower drywall usually come out. Call (650) 822-6798 and an emergency flood crew heads out, even in the middle of a storm.',
+        'intro' => [
+            'Rain coming under the front door, the garage filling up, a floor drain pushing water back into the house. When San Bruno floods, it usually happens at night and in the middle of a long storm. Our flood crews go out in that weather with pumps and protective gear so the water is out before it soaks further into the walls.',
+        ],
+        'trust' => [
+            'Flood crews out during storms, nights included',
+            'Pumps for garages, crawl spaces and lower rooms',
+            'Full protective gear for contaminated water',
+            'Photo and moisture records for your claim',
+        ],
+        'cta' => 'Flooded Right Now? Call (650) 822-6798',
+        'schema' => [
+            'service_type' => 'Flood damage restoration',
+            'alt_name' => 'Emergency flooding services',
         ],
         'blocks' => [
             [
-                'p' => 'When a winter storm pushes water under your door, into your garage or up through a floor drain, every hour counts. Our flood damage restoration San Bruno crews pump out the water, remove what cannot be saved, sanitize and dry your home or business. Call any time during a storm and a crew is dispatched immediately.',
+                'h2' => 'Which parts of San Bruno flood in winter storms?',
             ],
             [
-                'h2' => 'Which parts of San Bruno flood during winter storms?',
+                'p' => 'The risk is highest at both ends of town. Near the Bay, much of the city drains into San Bruno Creek, which empties close to SFO. When heavy rain meets a high tide the creek can\'t drain, and water backs up around Belle Air, 7th Avenue and SR-380. Up the hill, Crestmoor, Rollingwood, Portola Highlands and Pacific Heights shed runoff fast, and homes on the low side of the street get it in garages, in-law units and crawl spaces.',
             ],
             [
-                'p' => 'Low areas that drain to San Bruno Creek, especially Belle Air near SFO, see the most flooding. Downhill homes in hillside neighborhoods get runoff in garages and crawl spaces.',
-            ],
-            [
-                'p' => 'San Bruno\'s flooding comes from two directions. Near the Bay, stormwater from much of the city flows to San Bruno Creek, which empties into the Bay close to SFO. When heavy rain lines up with a high tide, the creek cannot drain, and water backs up into streets and homes around 7th Avenue and SR-380. Up in the hills, Crestmoor, Rollingwood, Portola Highlands and Pacific Heights send runoff downhill fast, flooding garages, in-law units and crawl spaces on the low side of the street.',
-            ],
-            [
-                'h2' => 'Common Types of Storm Water Damage in San Bruno, CA',
-            ],
-            [
-                'p' => 'Storm water damage in San Bruno, CA usually shows up in one of these ways:',
+                'h2' => 'How storm water gets into San Bruno homes',
             ],
             [
                 'ul' => [
-                    'Water coming under exterior doors and garage doors',
-                    'Runoff seeping through foundation walls into crawl spaces',
-                    'Floor drains and toilets backing up when the sewer system is overloaded',
-                    'Roof and window leaks from wind-driven rain',
-                    'Flooded garages, converted garages and in-law units at ground level',
-                    'Street water entering low homes and businesses during king tides and heavy rain',
+                    'Under front doors and garage doors',
+                    'Through foundation walls into crawl spaces',
+                    'Up floor drains and toilets when the sewer is overloaded',
+                    'Through roofs and windows in wind-driven rain',
+                    'Into converted garages and in-law units at street level',
+                    'From the street into low homes and shops during king tides',
                 ],
             ],
             [
-                'h2' => 'Why Floodwater Is Treated Differently',
+                'h2' => 'Why is outside floodwater handled differently?',
             ],
             [
-                'p' => 'Water that comes from outside is classified as Category 3, or black water. It can carry sewage, chemicals, oil from roads, animal waste and bacteria. That means flood cleanup is not just extraction and drying:',
+                'p' => 'Street and creek water carries sewage, road oil, chemicals and bacteria. That makes it Category 3 water under the IICRC S500 standard, and the cleanup goes further than pumping and drying:',
             ],
             [
                 'ul' => [
-                    'Carpet, pad and upholstered items that touched floodwater are removed',
-                    'Drywall and insulation are cut out above the water line',
-                    'All surfaces are cleaned and disinfected',
-                    'Workers wear full protective gear',
-                    'Drying only starts once contaminated materials are out',
+                    'Carpet, pad and upholstered items it touched are removed',
+                    'Drywall and insulation are cut out above the waterline',
+                    'Every surface is cleaned and disinfected',
+                    'The crew works in full protective gear',
+                    'Drying starts only after the contaminated materials are out',
                 ],
             ],
             [
-                'h2' => 'Our Flood Damage Restoration Process',
+                'h2' => 'Emergency flood cleanup, step by step',
             ],
             [
-                'h3' => '1. Rapid Response',
+                'ul' => [
+                    'You call (650) 822-6798 and a crew heads out with pumps, protective gear and a generator if the power is out.',
+                    'Power to flooded areas is shut off and the crew checks for electrical and structural danger.',
+                    'Submersible pumps and truck-mounted units pull the water out of rooms, garages and crawl spaces.',
+                    'Mud, silt and debris are shoveled out and hauled away.',
+                    'Drywall is cut a foot or more above the waterline. Wet insulation, carpet and pad come out.',
+                    'Framing, concrete and hard surfaces are cleaned and disinfected.',
+                    [
+                        'text' => 'Dehumidifiers and air movers run until readings are normal. See water mitigation and structural drying',
+                        'links' => [
+                            [
+                                'anchor' => 'water mitigation and structural drying',
+                                'href' => '/structural-drying',
+                                'pos' => 64,
+                            ],
+                        ],
+                    ],
+                    'Drywall, insulation, flooring and finishes go back in.',
+                ],
             ],
             [
-                'p' => 'You call (650) 822-6798 and a crew is dispatched immediately with pumps, generators if needed, and protective equipment.',
+                'h2' => 'Why back-to-back storms cause the worst flooding',
             ],
             [
-                'h3' => '2. Safety Check',
+                'p' => 'Most flooding here happens between November and March during atmospheric river storms. The first storm soaks the hills. By the second or third, the ground can\'t take any more, storm drains are full and the creek is high. That is when homes that stayed dry all season suddenly take on water.',
             ],
             [
-                'p' => 'Power is shut off to flooded areas, and the crew checks for structural and electrical hazards.',
+                'h2' => 'Flood risk by neighborhood',
             ],
             [
-                'h3' => '3. Water Removal',
-            ],
-            [
-                'p' => 'Submersible pumps and truck-mounted units remove standing water from rooms, garages and crawl spaces.',
-            ],
-            [
-                'h3' => '4. Mud and Debris Removal',
-            ],
-            [
-                'p' => 'Silt, mud and debris left behind by floodwater are shoveled out and hauled away.',
-            ],
-            [
-                'h3' => '5. Flood Cuts and Material Removal',
-            ],
-            [
-                'p' => 'Drywall is cut a foot or more above the water line, and wet insulation, carpet and pad are removed.',
-            ],
-            [
-                'h3' => '6. Cleaning and Disinfection',
-            ],
-            [
-                'p' => 'Framing, concrete and hard surfaces are cleaned and treated with disinfectant and antimicrobial products.',
-            ],
-            [
-                'h3' => '7. Structural Drying',
+                'p' => 'Belle Air and Lomita Park. Low, flat streets near SFO and the creek. Street water, garage flooding and drain backups at high tide.',
             ],
             [
                 'p' => [
-                    'text' => 'Air movers and dehumidifiers run until moisture readings reach normal levels. See structural drying.',
+                    'text' => 'Downtown and San Bruno Park. Older homes near San Mateo Avenue with old storm drains and sewer laterals. Drain backups in big storms. See sewage backup cleanup',
                     'links' => [
                         [
-                            'anchor' => 'structural drying',
-                            'href' => '/structural-drying',
-                            'pos' => 100,
+                            'anchor' => 'sewage backup cleanup',
+                            'href' => '/sewage-backup-cleanup',
+                            'pos' => 138,
                         ],
                     ],
                 ],
             ],
             [
-                'h3' => '8. Rebuild',
-            ],
-            [
-                'p' => 'Drywall, insulation, flooring and finishes are replaced once everything is dry.',
-            ],
-            [
-                'h2' => 'Atmospheric River Flooding and the Peninsula',
-            ],
-            [
-                'p' => 'Most of San Bruno\'s flooding happens between November and March, during atmospheric river flooding events that bring days of heavy rain off the Pacific. Storms like these saturate the hillsides, overwhelm storm drains, and raise creek levels at the same time. When several storms arrive back to back, the ground cannot absorb any more water, and homes that stayed dry in earlier storms suddenly take on water.',
-            ],
-            [
-                'h2' => 'Neighborhood Flood Risks in San Bruno',
-            ],
-            [
-                'h3' => 'Belle Air and Lomita Park',
-            ],
-            [
-                'p' => 'Low, flat streets near SFO and San Bruno Creek. Street flooding, garage flooding and drain backups during high tides and heavy rain.',
-            ],
-            [
-                'h3' => 'Downtown and San Bruno Park',
-            ],
-            [
-                'p' => 'Older homes near San Mateo Avenue with aging storm drains and sewer laterals. Drain backups are common in big storms.',
-            ],
-            [
-                'h3' => 'Crestmoor, Rollingwood and Portola Highlands',
-            ],
-            [
                 'p' => [
-                    'text' => 'Hillside streets that send runoff downhill. Garages, in-law units and crawl spaces on the low side take the water. See flooded garage cleanup.',
+                    'text' => 'Crestmoor, Rollingwood and Portola Highlands. Hillside runoff into garages, in-law units and crawl spaces. See flooded garage and in-law unit cleanup and crawl space water damage',
                     'links' => [
                         [
-                            'anchor' => 'flooded garage cleanup',
+                            'anchor' => 'flooded garage and in-law unit cleanup',
                             'href' => '/garage-in-law-unit-flooding',
-                            'pos' => 142,
+                            'pos' => 111,
+                        ],
+                        [
+                            'anchor' => 'crawl space water damage',
+                            'href' => '/crawl-space-water-damage',
+                            'pos' => 154,
                         ],
                     ],
                 ],
             ],
             [
-                'h3' => 'Commercial Areas',
-            ],
-            [
                 'p' => [
-                    'text' => 'Businesses along El Camino Real, near Tanforan and around Bayhill can see roof leaks and water entering through storefronts and loading areas. See commercial water damage.',
+                    'text' => 'El Camino Real, Tanforan and Bayhill. Roof leaks and water through storefronts and loading doors. See commercial water damage',
                     'links' => [
                         [
                             'anchor' => 'commercial water damage',
                             'href' => '/commercial-water-damage',
-                            'pos' => 171,
+                            'pos' => 102,
                         ],
                     ],
                 ],
             ],
             [
-                'h2' => 'Getting Ready Before the Storm',
+                'h2' => 'Storm damage or flood damage: why your insurer cares',
+            ],
+            [
+                'p' => 'A standard homeowners policy usually does not cover outside water rising from a creek or the street. That needs a separate flood policy. Rain coming through a storm-damaged roof, or a sewer backup with the right endorsement, may be covered under the homeowners policy. Your policy decides. The crew records where the water came in, with photos and daily readings, so your adjuster can see it.',
+            ],
+            [
+                'h2' => 'The first 24 hours after the water stops',
             ],
             [
                 'ul' => [
-                    'Clear gutters, downspouts and the storm drain in front of your home.',
-                    'Pick up sandbags early. The city has offered them behind Fire Station 51 at 555 El Camino Real.',
-                    'Move valuables off garage floors and onto shelves.',
-                    'Test your sump pump and keep a battery backup ready.',
-                    'Check that crawl space vents and foundation drains are clear.',
-                    'Know where your main water shutoff and electrical panel are.',
-                    'Sign up for local emergency alerts from San Mateo County.',
+                    'Stay out until the water stops rising and the power to wet rooms is off',
+                    'Photograph and video everything before it is moved',
+                    'Throw out food, medicine and cosmetics that touched floodwater',
+                    'Get important papers and photos into a dry room or a freezer bag',
+                    'Call for pump-out and drying before mold starts, usually within 24 to 72 hours',
+                ],
+            ],
+            [
+                'h2' => 'Before the next storm',
+            ],
+            [
+                'ul' => [
+                    'Clear gutters, downspouts and the storm drain in front of your house',
+                    'Get sandbags early. The city has handed them out at Fire Station 51 in past seasons, so check the city site for this year\'s spot',
+                    'Put garage belongings on shelves',
+                    'Test your sump pump and keep a battery backup charged',
+                    'Check that crawl space vents and foundation drains are open',
+                    'Sign up for San Mateo County emergency alerts',
                 ],
             ],
             [
                 'p' => [
-                    'text' => 'The Belle Air storm checklist goes into more detail.',
+                    'text' => 'More in the Belle Air storm checklist',
                     'links' => [
                         [
                             'anchor' => 'Belle Air storm checklist',
                             'href' => '/resources/belle-air-storm-flood-checklist',
-                            'pos' => 52,
+                            'pos' => 12,
                         ],
                     ],
                 ],
             ],
             [
-                'h2' => 'Flood Insurance and Storm Claims',
+                'h2' => 'Flood damage FAQs',
             ],
             [
-                'p' => 'Standard homeowners policies usually do not cover flooding from outside water such as rising creeks or street water. That generally needs a separate flood policy. Wind-driven rain through a damaged roof, or a sewer backup with the right endorsement, may be covered under a homeowners policy. Every policy is different. The crew documents all damage with photos and moisture readings so you have what you need for any claim.',
-            ],
-            [
-                'h2' => 'Flood Damage FAQs',
+                'faq' => [
+                    'q' => 'Do you offer emergency flooding services at night?',
+                    'a' => [
+                        'Yes. The phone is answered around the clock, and crews go out during storms, nights and weekends included.',
+                    ],
+                ],
             ],
             [
                 'faq' => [
                     'q' => 'How soon should flood cleanup start?',
                     'a' => [
-                        'As soon as the water stops rising and it is safe to enter. Mold can start within 24 to 72 hours, and contaminated water spreads bacteria the longer it sits.',
+                        'As soon as the water stops rising and it is safe to go in. Mold can start in 24 to 72 hours and bacteria spread the longer floodwater sits.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'Can furniture be saved after a flood?',
+                    'q' => 'Can my furniture be saved?',
                     'a' => [
-                        'Hard furniture like solid wood or metal can often be cleaned and disinfected. Upholstered furniture and mattresses that touched floodwater usually cannot be saved.',
+                        'Solid wood and metal pieces can often be cleaned and disinfected. Upholstered furniture and mattresses that sat in floodwater usually can\'t.',
                     ],
                 ],
             ],
@@ -2681,24 +2465,24 @@ $PAGE_CONTENT = [
                 'faq' => [
                     'q' => 'Do I need a separate flood policy?',
                     'a' => [
-                        'Outside floodwater is usually excluded from standard homeowners policies. If you live in a low area near San Bruno Creek, ask your agent about flood coverage.',
+                        'Outside floodwater is usually excluded from homeowners policies. If you live near San Bruno Creek, ask your agent about flood coverage.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'Is it safe to stay in the house during cleanup?',
+                    'q' => 'Can we stay in the house during cleanup?',
                     'a' => [
-                        'If only a garage or one area flooded and the power is safe, many families stay home. If living areas took floodwater, it is usually better to stay elsewhere until the area is clean and dry.',
+                        'If only the garage flooded and the power is safe, many families stay. If living areas took floodwater, it is better to stay elsewhere until it is clean and dry.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'What if my sewer backed up during the storm?',
+                    'q' => 'My sewer backed up during the storm. Is that the same job?',
                     'a' => [
                         [
-                            'text' => 'That is sewage and needs Category 3 cleanup. See sewage backup cleanup.',
+                            'text' => 'It is handled as sewage, with Category 3 cleanup and disinfection. See sewage backup cleanup',
                             'links' => [
                                 [
                                     'anchor' => 'sewage backup cleanup',
@@ -2711,634 +2495,289 @@ $PAGE_CONTENT = [
                 ],
             ],
             [
-                'h2' => 'Storm Damage vs Flood Damage: Why the Difference Matters',
-            ],
-            [
-                'p' => 'The words sound alike, but insurance companies and restoration crews treat them differently. Storm damage usually means water that got in because something broke: wind lifted shingles, a tree limb cracked the roof, or rain was driven through a damaged window. Flood damage usually means water that rose from outside, such as a creek overflowing, street water entering the garage, or groundwater coming up through the floor. Storm damage is often covered by a homeowners policy, while flood damage usually needs a separate flood policy. The cleanup also differs: rainwater through a roof may be Category 1 or 2, while rising floodwater is treated as Category 3.',
-            ],
-            [
-                'h2' => 'What the First 24 Hours After a Flood Look Like',
-            ],
-            [
-                'ul' => [
-                    'Hours 0 to 2: water stops rising; stay out until it is safe and power is off in wet areas',
-                    'Hours 2 to 6: the crew arrives, pumps out standing water and removes mud',
-                    'Hours 6 to 12: contaminated carpet, pad and soaked drywall come out; surfaces are cleaned and disinfected',
-                    'Hours 12 to 24: dehumidifiers and air movers are set up and first moisture readings are logged',
+                'p' => [
+                    'text' => 'Storm still going and water coming in? Call (650) 822-6798 and a San Bruno flood crew will head your way tonight. For leaks and other water problems, see water damage restoration in San Bruno',
+                    'links' => [
+                        [
+                            'anchor' => 'water damage restoration in San Bruno',
+                            'href' => '/',
+                            'pos' => 154,
+                        ],
+                    ],
                 ],
-            ],
-            [
-                'p' => 'Getting through these steps in the first day is what keeps a flood from turning into a mold problem.',
-            ],
-            [
-                'h2' => 'Protecting Important Papers and Valuables',
-            ],
-            [
-                'p' => 'In low areas that flood, keep documents, photos and valuables safe before storm season:',
-            ],
-            [
-                'ul' => [
-                    'Store birth certificates, passports, deeds and insurance policies in a waterproof container on an upper shelf',
-                    'Scan important papers and photos and keep digital copies',
-                    'Keep a home inventory with photos or video of rooms and belongings',
-                    'Move heirlooms and electronics out of garages and ground floors',
-                ],
-            ],
-            [
-                'p' => 'After a flood, those records make insurance claims much easier and protect what cannot be replaced.',
-            ],
-            [
-                'h2' => 'After the Storm: Checking for Hidden Damage',
-            ],
-            [
-                'p' => 'Even if water did not come inside, a big storm can leave hidden problems. Walk around the house and look for missing shingles, clogged gutters, soil washed away from the foundation and water marks on garage walls. Check the attic for damp insulation and the crawl space for standing water. Catching these early prevents slow leaks and mold from building up before the next storm arrives.',
-            ],
-            [
-                'h2' => 'Call for Flood Damage Restoration in San Bruno Now',
-            ],
-            [
-                'p' => 'Storm water does the most damage in the first day. For flood damage restoration in San Bruno and fast help with storm water damage in San Bruno, CA, call (650) 822-6798. A crew is dispatched immediately, day or night.',
             ],
         ],
-        'eyebrow' => 'FLOOD DAMAGE RESTORATION • SAN BRUNO, CALIFORNIA',
     ],
     '/garage-in-law-unit-flooding' => [
         'type' => 'service',
         'kind' => 'service',
-        'h1' => 'Emergency Flooded Garage and In-Law Unit Cleanup in San Bruno',
+        'h1' => 'Flooded Garage and In-Law Unit Cleanup in San Bruno',
+        'eyebrow' => 'FLOODED GARAGE CLEANUP • SAN BRUNO, CALIFORNIA',
         'meta' => [
-            'title' => 'Flooded Garage Cleanup San Bruno | In-Law Unit Water Damage 24/7',
-            'description' => 'Flooded garage cleanup and in-law unit water damage repair in San Bruno, CA 94066. Pump-out, drying and repairs. Call (650) 822-6798 24/7.',
+            'title' => 'Flooded Garage Cleanup San Bruno | In-Law Units',
+            'description' => 'Garage or in-law unit flooded in San Bruno? Water pumped out, belongings sorted, walls and floors dried and cleaned. Call (650) 822-6798, any hour.',
         ],
+        'quick_answer' => 'Downhill homes in San Bruno take street and driveway runoff into the garage first, because it sits lowest and at grade. Cleanup means pumping the water out, sorting belongings, cutting out wet drywall and insulation, disinfecting and drying. Converted garages and in-law units also need the floor and subfloor checked. Call (650) 822-6798.',
+        'intro' => [
+            'In Crestmoor, Rollingwood and Portola Highlands, a lot of houses have the garage on the low side, and many of those garages are now bedrooms or rentals. One heavy storm can put water across the slab, into the drywall and under the flooring of a unit someone lives in.',
+        ],
+        'trust' => [
+            'Pump-out for garages and ground-level units',
+            'Gas appliances and panels checked first',
+            'Belongings sorted and listed for your claim',
+            'Tenant-ready drying records',
+        ],
+        'cta' => 'Garage Flooded? Call (650) 822-6798',
         'blocks' => [
             [
-                'p' => 'On San Bruno\'s hillside streets, the garage or in-law unit at the bottom of the lot is the first place storm water goes. Our flooded garage cleanup San Bruno crews pump out the water, save what can be saved, dry walls and floors, and get converted spaces livable again. Call any time and a crew is dispatched immediately.',
-            ],
-            [
-                'h2' => 'Why do downhill homes in San Bruno get water in the garage during storms?',
-            ],
-            [
-                'p' => 'Garages and in-law units on downhill lots sit at the lowest point. Street runoff, driveway water and saturated hillside soil all flow toward them, entering under doors and through slab joints.',
-            ],
-            [
-                'p' => 'Much of San Bruno is built on slopes. In Crestmoor, Rollingwood, Portola Highlands and Pacific Heights, many homes have a garage under the house or at street level, with the living space above or behind. When a storm drops heavy rain on the hills, water runs down streets and driveways and finds the lowest opening. That is usually the garage door, a side door, or the seam where the slab meets the foundation wall.',
-            ],
-            [
-                'h2' => 'In-Law Unit Water Damage in San Bruno, CA',
-            ],
-            [
-                'p' => 'Converted garages and in-law units have become common across the Peninsula, but most were built inside spaces never designed to stay dry. In-law unit water damage in San Bruno, CA is especially hard because:',
+                'h2' => 'What gets damaged in a flooded garage?',
             ],
             [
                 'ul' => [
-                    'The floor is often a concrete slab right at ground level',
-                    'Walls may have been framed directly against the original garage walls',
-                    'There may be no gutters, drains or grading to steer water away',
-                    'Carpet and laminate over concrete trap moisture underneath',
-                    'Someone may be living there, so the work has to move quickly',
+                    'Boxes, tools, bikes and stored furniture',
+                    'The bottom of the drywall and the insulation behind it',
+                    'Water heaters and furnaces sitting on the floor',
+                    'Washers and dryers',
+                    'Carpet, laminate or vinyl in a converted space',
                 ],
             ],
             [
-                'p' => 'When water gets into a rented unit, the tenant needs a dry, safe place, and the owner needs clear records of what happened. The crew keeps photos and moisture logs for both.',
-            ],
-            [
-                'h2' => 'How Hillside Runoff Gets Into the House',
-            ],
-            [
-                'p' => 'Hillside runoff into the house usually comes through a few predictable paths:',
+                'h2' => 'How the cleanup works',
             ],
             [
                 'ul' => [
-                    'Under the garage door when the driveway slopes toward the house',
-                    'Through cracks and cold joints in the slab and foundation',
-                    'Through weep holes and vents near ground level',
-                    'From overflowing gutters dumping water right at the foundation',
-                    'Through window wells and below-grade windows',
-                    'Up through floor drains when the storm system backs up',
+                    'Gas, electrical panels and appliances near the water are made safe.',
+                    'Standing water is pumped out.',
+                    'Belongings are sorted: hard items cleaned, soaked cardboard and fabric listed and removed.',
+                    'Drywall and insulation are cut above the waterline.',
+                    'Surfaces are cleaned and disinfected, since runoff carries dirt and bacteria.',
+                    'Dehumidifiers dry the slab, framing and any subfloor.',
+                    'Repairs once readings are normal.',
                 ],
             ],
             [
-                'h2' => 'What Gets Damaged in a Flooded Garage',
+                'h2' => 'In-law units and rentals',
             ],
             [
-                'h3' => 'Stored Belongings',
+                'p' => 'A flooded in-law unit has a tenant waiting. Drying logs and photos show when the unit is safe to live in again, and give you and the tenant the same record. Converted garages often have flooring laid straight on the slab, so moisture from below is checked before new flooring goes in.',
             ],
             [
-                'p' => 'Boxes, papers, photos, clothing, tools and holiday decorations on the floor soak up water fast. Plastic bins and items on shelves usually survive.',
+                'h2' => 'Keeping runoff out',
             ],
             [
-                'h3' => 'Drywall and Insulation',
+                'ul' => [
+                    'A trench drain where the driveway meets the garage door',
+                    'Weatherstripping at the bottom of the door',
+                    'Downspouts carried away from the garage',
+                    'Shelves, not floor storage',
+                    'Sandbags at the door when a storm is forecast',
+                ],
             ],
             [
-                'p' => 'Finished garages with drywall wick water upward. Insulation behind it holds moisture against the framing.',
+                'h2' => 'Garage flooding FAQs',
             ],
             [
-                'h3' => 'Water Heaters and Furnaces',
+                'faq' => [
+                    'q' => 'Is my water heater safe after the garage flooded?',
+                    'a' => [
+                        'Don\'t relight it if water reached the burner or controls. Have it checked by a plumber or the gas company first.',
+                    ],
+                ],
             ],
             [
-                'p' => 'Many San Bruno homes have the water heater and furnace in the garage. Water touching gas appliances, burners or electrical parts needs to be checked before use.',
+                'faq' => [
+                    'q' => 'Will mold grow in the garage?',
+                    'a' => [
+                        'Yes, on drywall, cardboard and wood that stay damp. Drying and cleaning within a day or two prevents it.',
+                    ],
+                ],
             ],
             [
-                'h3' => 'Laundry Equipment',
+                'faq' => [
+                    'q' => 'Can my tenant stay in the in-law unit?',
+                    'a' => [
+                        'Not while floors are wet or floodwater was inside. Once readings are normal and repairs are done, the unit can be used again.',
+                    ],
+                ],
             ],
             [
-                'p' => 'Washers and dryers in the garage can be damaged if water reaches the motor or controls.',
-            ],
-            [
-                'h3' => 'Flooring in Converted Spaces',
-            ],
-            [
-                'p' => 'Carpet, laminate and vinyl plank over concrete hold water underneath and often need to be lifted.',
-            ],
-            [
-                'h2' => 'How a Flooded Garage Is Cleaned Up',
-            ],
-            [
-                'h3' => 'Pump-Out',
-            ],
-            [
-                'p' => 'Standing water is removed with submersible pumps and wet vacuums.',
-            ],
-            [
-                'h3' => 'Sorting Belongings',
-            ],
-            [
-                'p' => 'Items are moved out, sorted into what can be cleaned and what has to go, and photographed for your records.',
-            ],
-            [
-                'h3' => 'Removing Wet Materials',
-            ],
-            [
-                'p' => 'Wet drywall, insulation, carpet and pad are removed. In in-law units, flooring is lifted to dry the slab underneath.',
-            ],
-            [
-                'h3' => 'Cleaning and Disinfecting',
-            ],
-            [
-                'p' => 'Storm water is usually contaminated, so floors and walls are cleaned and disinfected.',
-            ],
-            [
-                'h3' => 'Drying',
+                'faq' => [
+                    'q' => 'Is garage flooding covered?',
+                    'a' => [
+                        'Runoff from outside is often excluded. A burst pipe or water heater failure in the garage is often covered. Check your policy.',
+                    ],
+                ],
             ],
             [
                 'p' => [
-                    'text' => 'Dehumidifiers and air movers dry the slab, framing and walls. See structural drying.',
+                    'text' => 'Water across the garage floor after last night\'s rain? Call (650) 822-6798 and a crew will pump it out today. For storm flooding elsewhere in the house, see storm and flood damage restoration or our main page on water damage restoration in San Bruno',
                     'links' => [
                         [
-                            'anchor' => 'structural drying',
-                            'href' => '/structural-drying',
-                            'pos' => 84,
+                            'anchor' => 'storm and flood damage restoration',
+                            'href' => '/storm-flood-water-damage',
+                            'pos' => 157,
+                        ],
+                        [
+                            'anchor' => 'water damage restoration in San Bruno',
+                            'href' => '/',
+                            'pos' => 212,
                         ],
                     ],
                 ],
-            ],
-            [
-                'h3' => 'Repairs',
-            ],
-            [
-                'p' => 'Drywall, baseboards and flooring are replaced so the space is usable again.',
-            ],
-            [
-                'h2' => 'Keeping Water Out Next Time',
-            ],
-            [
-                'ul' => [
-                    'Install a trench drain across the bottom of a sloped driveway',
-                    'Add or repair weatherstripping at the bottom of the garage door',
-                    'Extend downspouts away from the garage',
-                    'Seal cracks in the slab and at the foundation joint',
-                    'Store belongings on shelves or in sealed plastic bins, not on the floor',
-                    'Raise water heaters and appliances on platforms',
-                    'Keep sandbags on hand for storm warnings',
-                ],
-            ],
-            [
-                'h2' => 'Garage Flooding and Mold',
-            ],
-            [
-                'p' => [
-                    'text' => 'A garage that floods and dries slowly in San Bruno\'s damp climate is a prime spot for mold. Mold grows on drywall paper, cardboard boxes and wood framing within a few days. If you smell mustiness after a garage flood, the area may need mold remediation.',
-                    'links' => [
-                        [
-                            'anchor' => 'mold remediation',
-                            'href' => '/mold-remediation',
-                            'pos' => 253,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h2' => 'Flooded Garage FAQs',
-            ],
-            [
-                'faq' => [
-                    'q' => 'Is a flooded garage covered by insurance?',
-                    'a' => [
-                        'Water from outside runoff is often excluded from homeowners policies, while a burst pipe or failed water heater in the garage is often covered. Check your policy.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Can a converted garage be dried without tearing everything out?',
-                    'a' => [
-                        'Sometimes. If water was shallow and caught quickly, flooring can be lifted, the slab dried and walls dried with injection. Contaminated water usually means more removal.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Should my tenant leave during cleanup?',
-                    'a' => [
-                        'If the unit\'s floor and walls are wet, it is usually best for the tenant to stay elsewhere until drying is done, typically a few days.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Is it safe to use my water heater after the garage flooded?',
-                    'a' => [
-                        'Not until it is checked. If water reached the burner, controls or electrical parts, have it inspected before using it.',
-                    ],
-                ],
-            ],
-            [
-                'h2' => 'Gas Appliances and Electrical Panels in a Flooded Garage',
-            ],
-            [
-                'p' => 'Garages in San Bruno often hold the water heater, the furnace, the washer and dryer, and sometimes the main electrical panel. Water and these systems are a dangerous mix. If water has reached any of them:',
-            ],
-            [
-                'ul' => [
-                    'Do not turn on or relight a gas water heater or furnace until it has been checked',
-                    'Do not touch the electrical panel if you are standing in water',
-                    'Have a qualified technician inspect gas controls, burners and wiring that got wet',
-                    'Replace electrical outlets and switches that were submerged',
-                ],
-            ],
-            [
-                'p' => 'The restoration crew can shut off power to wet areas and work around these systems safely, but the appliances themselves should be checked by the right trade before use.',
-            ],
-            [
-                'h2' => 'Sorting Belongings After a Garage Flood',
-            ],
-            [
-                'p' => 'Garages are where families store the things they do not use every day: photos, holiday decorations, tools, paperwork, sports gear. Sorting them quickly saves more.',
-            ],
-            [
-                'h3' => 'Usually Saved',
-            ],
-            [
-                'p' => 'Metal tools, plastic bins with lids, glass, ceramic and sealed containers can be cleaned and disinfected.',
-            ],
-            [
-                'h3' => 'Often Saved With Care',
-            ],
-            [
-                'p' => 'Photos and important papers can sometimes be saved if they are frozen or air-dried quickly. Wooden furniture can often be cleaned and dried.',
-            ],
-            [
-                'h3' => 'Usually Discarded',
-            ],
-            [
-                'p' => 'Cardboard boxes, mattresses, upholstered items, carpet remnants and anything soft that soaked in storm water.',
-            ],
-            [
-                'h2' => 'Renting Out an In-Law Unit After Water Damage',
-            ],
-            [
-                'p' => 'If you rent out a converted garage or in-law unit, water damage affects your tenant right away. Make sure the unit is fully dried, cleaned and clear of mold before anyone moves back in. Keep the drying logs and photos with your rental records. They show the space was restored properly, which protects both you and your tenant.',
-            ],
-            [
-                'h2' => 'Garage Floor Coatings and Water',
-            ],
-            [
-                'p' => 'Epoxy and other floor coatings make garage floors easier to clean and help water sit on top of the slab rather than soaking in. They do not stop water from entering under the door, but they make cleanup faster and reduce staining and odors. If your garage floods often, a coating combined with a trench drain at the driveway and better door seals can make each storm much less of a problem.',
-            ],
-            [
-                'h2' => 'Converted Garages and Moisture From Below',
-            ],
-            [
-                'p' => 'Even without a flood, converted garages can feel damp because the slab sits right on the ground with no barrier underneath. Flooring laid directly on the slab can trap that moisture and grow mold. A moisture test on the slab before new flooring goes down, and a proper vapor barrier or underlayment, help keep a converted space dry for the long term.',
-            ],
-            [
-                'h2' => 'Garage Flooding FAQ for Landlords',
-            ],
-            [
-                'faq' => [
-                    'q' => 'Who pays when a rented in-law unit floods?',
-                    'a' => [
-                        'It depends on the cause, the lease and your insurance. Building repairs are usually the owner\'s responsibility, while tenants often need renters insurance for their belongings.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'How soon can a tenant move back in?',
-                    'a' => [
-                        'Usually once drying is complete, materials are back to normal moisture levels, and any contaminated materials have been removed and replaced, which often takes several days to a week.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'What records should I keep?',
-                    'a' => [
-                        'Photos, moisture logs, a list of removed materials and the repair scope. These help with insurance and show the unit was restored properly.',
-                    ],
-                ],
-            ],
-            [
-                'h2' => 'Call for Flooded Garage Cleanup in San Bruno',
-            ],
-            [
-                'p' => 'For fast flooded garage cleanup in San Bruno and help with in-law unit water damage in San Bruno, CA, call (650) 822-6798. A crew is dispatched immediately, day or night.',
             ],
         ],
-        'eyebrow' => 'FLOODED GARAGE CLEANUP • SAN BRUNO, CALIFORNIA',
     ],
     '/roof-leak-ceiling-water-damage' => [
         'type' => 'service',
         'kind' => 'service',
-        'h1' => 'Emergency Ceiling and Roof Leak Water Damage in San Bruno',
+        'h1' => 'Ceiling and Roof Leak Water Damage in San Bruno',
+        'eyebrow' => 'CEILING WATER DAMAGE • SAN BRUNO, CALIFORNIA',
         'meta' => [
-            'title' => 'Ceiling Water Damage San Bruno | 24/7 Roof Leak Cleanup',
-            'description' => 'Ceiling water damage in San Bruno, CA 94066 from roof leaks, pipes or units above. Fast drying and repairs. Call (650) 822-6798 24/7.',
+            'title' => 'Ceiling Water Damage San Bruno | Roof Leak Cleanup',
+            'description' => 'Wet, stained or sagging ceiling in San Bruno? Attic insulation removed, ceiling dried and repaired after roof or bathroom leaks. Call (650) 822-6798.',
         ],
+        'quick_answer' => 'In San Bruno, most ceiling leaks come from wind-driven rain off the western hills getting past old shingles, flashing and skylights, or from a bathroom above. If the ceiling sags, keep people out of the room and poke a small hole in the lowest point over a bucket. Then call (650) 822-6798 to remove wet insulation and dry the attic and ceiling.',
+        'intro' => [
+            'A brown ring on the ceiling usually means more water above it than you can see. Attic insulation soaks it up, drywall softens, and plaster in older homes can let go without warning.',
+        ],
+        'trust' => [
+            'Attic and ceiling moisture checks',
+            'Wet insulation pulled and replaced',
+            'Plaster and drywall ceilings repaired',
+            'Emergency tarping arranged after storms',
+        ],
+        'cta' => 'Ceiling Dripping? Call (650) 822-6798',
         'blocks' => [
             [
-                'p' => 'A brown stain spreading across the ceiling, drywall sagging, water dripping through a light fixture. Our ceiling water damage San Bruno crews find where the water went, dry the attic and ceiling, prevent mold and repair the damage. Call now and a crew is dispatched immediately.',
-            ],
-            [
-                'h2' => 'What causes ceilings to leak in San Bruno during wind-driven rain?',
-            ],
-            [
-                'p' => 'Strong storm winds off the Pacific push rain sideways under shingles, around flashing, vents and chimneys, and through gaps that stay dry in normal rain.',
-            ],
-            [
-                'p' => 'San Bruno sits just east of the coastal hills, and winter storms often arrive with strong southwest winds. Rain that would normally run off a roof gets driven up under shingles and into joints. Older composition roofs, worn flashing around chimneys and skylights, and clogged gutters are the usual weak spots. Water then soaks into attic insulation and spreads across the top of the ceiling drywall before it ever shows below.',
-            ],
-            [
-                'h2' => 'Other Sources of Ceiling Water Damage',
-            ],
-            [
-                'p' => 'Not every wet ceiling is a roof leak. Common sources in San Bruno homes and condos include:',
+                'h2' => 'Warning signs',
             ],
             [
                 'ul' => [
-                    'A bathroom or kitchen above: leaking shower pans, toilet seals or supply lines',
-                    'A unit above in a condo or apartment building',
-                    'Supply pipes running through the ceiling',
-                    'HVAC condensation lines and drip pans in the attic',
-                    'Water heaters in attics or upper closets',
-                    'Ice maker and refrigerator lines on an upper floor',
+                    'Brown or yellow rings on the ceiling',
+                    'Bubbling paint or a soft spot',
+                    'Drips from a light fixture or vent',
+                    'A damp, musty attic',
+                    'Daylight or wet wood around the chimney or skylight',
                 ],
             ],
             [
-                'p' => 'Finding the true source matters, because drying a ceiling that keeps getting wet just wastes time.',
+                'h2' => 'Is a sagging ceiling dangerous?',
             ],
             [
-                'h2' => 'Warning Signs of Roof Leak Water Damage in San Bruno, CA',
+                'p' => 'Yes. Wet drywall is heavy and can fall without warning. Keep people and pets out, turn off lights in that room and don\'t push on the bulge.',
             ],
             [
-                'p' => 'Watch for these signs of roof leak water damage in San Bruno, CA:',
+                'h2' => 'How it is fixed',
             ],
             [
                 'ul' => [
-                    'A water stain on ceiling drywall, often with a brown ring',
-                    'Paint bubbling or peeling on the ceiling or upper walls',
-                    'Drywall that sags or feels soft',
-                    'Dripping from light fixtures, vents or smoke detectors',
-                    'A musty smell in upstairs rooms or closets',
-                    'Damp or matted insulation in the attic',
-                    'Mold spots on the ceiling, especially in corners',
+                    'Find the source: roof, flashing, skylight, plumbing or a bathroom above.',
+                    'Stop more water with a tarp or by shutting off the line.',
+                    'Pull wet attic insulation.',
+                    'Dry the attic and ceiling with dehumidifiers.',
+                    'Cut out drywall that sagged, crumbled or grew mold.',
+                    'Treat for mold, then hang, texture and paint.',
                 ],
             ],
             [
-                'h2' => 'Is a Sagging Ceiling Dangerous?',
+                'h2' => 'Older plaster ceilings',
             ],
             [
-                'p' => 'Yes. Drywall holding water can collapse without warning, bringing down wet insulation and debris. If a ceiling is bulging:',
+                'p' => 'Many San Bruno homes from the 1940s and 1950s still have plaster ceilings. Plaster holds water longer than drywall and can lose its grip on the lath above. It is checked carefully before anyone decides what stays.',
             ],
             [
-                'ul' => [
-                    'Keep everyone out of the room',
-                    'Turn off power to lights and fans in that area',
-                    'Put a bucket under the lowest point',
-                    'Do not poke it unless you are sure of what you are doing, and stand to the side if you do',
-                    'Call (650) 822-6798',
-                ],
-            ],
-            [
-                'h2' => 'How Ceiling Water Damage Is Repaired',
-            ],
-            [
-                'h3' => 'Find the Source',
-            ],
-            [
-                'p' => 'The crew traces the water with moisture meters and thermal imaging from the ceiling up to the attic, roof or unit above.',
-            ],
-            [
-                'h3' => 'Stop Further Water',
-            ],
-            [
-                'p' => 'A temporary tarp is set on the roof if needed, or the plumbing source is shut off until a repair is made.',
-            ],
-            [
-                'h3' => 'Remove Wet Insulation',
-            ],
-            [
-                'p' => 'Soaked insulation in the attic is removed so the ceiling and framing can dry.',
-            ],
-            [
-                'h3' => 'Dry the Ceiling and Attic',
-            ],
-            [
-                'p' => 'Dehumidifiers and air movers dry the drywall, joists and roof sheathing. Small holes may be drilled to release trapped water.',
-            ],
-            [
-                'h3' => 'Remove Damaged Drywall',
-            ],
-            [
-                'p' => 'Drywall that has sagged, crumbled or grown mold is cut out.',
-            ],
-            [
-                'h3' => 'Treat for Mold',
-            ],
-            [
-                'p' => 'Affected areas are treated with antimicrobial products.',
-            ],
-            [
-                'h3' => 'Repair and Paint',
-            ],
-            [
-                'p' => 'New drywall is hung, textured to match and painted.',
-            ],
-            [
-                'h2' => 'Ceilings in Condos and Multi-Unit Buildings',
+                'h2' => 'Ceiling leaks in condos and rentals',
             ],
             [
                 'p' => [
-                    'text' => 'In Shelter Creek and other multi-unit buildings, a wet ceiling usually means water from the unit above. The source unit, your unit and sometimes common areas all need to be checked. Who pays often depends on the HOA rules and where the leak started. See condo water damage.',
+                    'text' => 'When the water comes from the unit above, both units are checked and both get a moisture record. See condo water damage',
                     'links' => [
                         [
                             'anchor' => 'condo water damage',
                             'href' => '/condo-water-damage',
-                            'pos' => 273,
+                            'pos' => 101,
                         ],
                     ],
                 ],
             ],
             [
-                'h2' => 'Plaster Ceilings in Older Homes',
-            ],
-            [
-                'p' => 'Some older homes near downtown and in San Bruno Park still have plaster ceilings. Plaster holds water differently than drywall and can lose its bond to the lath above. These ceilings need careful drying and checking before repairs.',
-            ],
-            [
-                'h2' => 'Preventing Roof Leaks',
-            ],
-            [
-                'ul' => [
-                    'Clean gutters and downspouts before the rainy season',
-                    'Have the roof checked every few years, and after big storms',
-                    'Replace cracked or missing shingles and worn flashing',
-                    'Keep trees trimmed back from the roof',
-                    'Check attic insulation for damp spots after heavy rain',
-                    'Make sure attic vents and bath fans vent outside, not into the attic',
-                ],
-            ],
-            [
-                'h2' => 'Ceiling Water Damage FAQs',
+                'h2' => 'Ceiling water damage FAQs',
             ],
             [
                 'faq' => [
-                    'q' => 'Can a water-stained ceiling be dried instead of replaced?',
+                    'q' => 'Will the stain go away when it dries?',
                     'a' => [
-                        'Often, yes. If the drywall is still solid and caught early, it can be dried, sealed with stain-blocking primer and repainted.',
+                        'The stain stays. Once readings are normal it is sealed with stain-blocking primer and repainted.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'How do I know if it is a roof leak or a plumbing leak?',
+                    'q' => 'Can the ceiling be dried without replacing it?',
                     'a' => [
-                        'If it only leaks during rain, it is usually the roof. If it leaks any time, or when a fixture above is used, it is usually plumbing.',
+                        'Often, if it isn\'t sagging and the water was clean. Sagging or moldy sections are replaced.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'Will insurance pay for a roof leak?',
+                    'q' => 'Do you fix the roof?',
                     'a' => [
-                        'Sudden damage from a storm is often covered. Leaks from an old, worn roof are often excluded as maintenance. Check your policy.',
+                        'Emergency tarping is arranged right away. Your roofer does the permanent repair while drying goes ahead.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'How long does ceiling repair take?',
+                    'q' => 'Does insurance cover a roof leak?',
                     'a' => [
-                        'Drying takes a few days. Drywall repair, texture and paint usually take another one to three days.',
+                        'Storm damage to the roof is often covered. Leaks from an old, worn roof often aren\'t. Check your policy.',
                     ],
                 ],
             ],
             [
-                'h2' => 'Attic Moisture and Hidden Roof Leaks',
-            ],
-            [
-                'p' => 'Not every roof leak shows up as a stain right away. In many homes, water first soaks into attic insulation, which acts like a sponge. It can hold water for weeks before the drywall below finally shows a stain. By then, roof sheathing, rafters and ceiling joists may have mold. If you have had a big storm and notice a musty smell upstairs, or see a faint ring on the ceiling, check the attic with a flashlight. Look for dark or damp insulation, water marks on the underside of the roof, and rusty nail tips poking through the sheathing.',
-            ],
-            [
-                'h2' => 'Temporary Roof Tarping After a Storm',
-            ],
-            [
-                'p' => 'When a storm damages the roof, the first goal is to stop more water from getting in. A temporary tarp, secured over the damaged area, buys time until a roofer can make a permanent repair. A good tarp:',
-            ],
-            [
-                'ul' => [
-                    'Covers well past the damaged area on all sides',
-                    'Is secured with boards, not just nails through the tarp',
-                    'Runs over the ridge so water cannot get under the top edge',
-                    'Is checked after each new storm',
-                ],
-            ],
-            [
-                'p' => 'Never climb onto a wet or steep roof yourself during a storm. Call for help.',
-            ],
-            [
-                'h2' => 'Skylights, Chimneys and Flashing',
-            ],
-            [
-                'p' => 'The most common leak points on Peninsula roofs are where something passes through or meets the roof. Skylights have seals that dry out and crack. Chimneys have flashing that pulls away as mortar ages. Vent pipes have rubber boots that split in the sun. Valleys where two roof slopes meet carry a lot of water and can leak if debris builds up. If your ceiling stain is near one of these spots, that is the first place to check.',
-            ],
-            [
-                'h2' => 'Ceiling Water Damage in Rentals',
-            ],
-            [
-                'p' => 'If you rent and see a ceiling stain or drip, tell your landlord or property manager in writing right away and take photos. Fast reporting helps get the leak fixed before it spreads and protects you if belongings are damaged.',
-            ],
-            [
-                'h2' => 'Ceiling Leaks From Bathrooms Above',
-            ],
-            [
-                'p' => 'One of the most common causes of ceiling stains that are not roof related is a bathroom on the floor above. Leaks usually come from:',
-            ],
-            [
-                'ul' => [
-                    'A worn wax ring under the toilet',
-                    'Cracked grout or failed caulk around the tub or shower',
-                    'A leaking shower valve inside the wall',
-                    'A cracked or poorly sloped shower pan',
-                    'Overflow from a tub or sink',
-                ],
-            ],
-            [
-                'p' => 'These leaks often show up only when the fixture is used, so if a stain grows after showers, start there. Fixing the source and drying the ceiling cavity prevents mold above the drywall.',
-            ],
-            [
-                'h2' => 'More Questions About Wet Ceilings',
-            ],
-            [
-                'faq' => [
-                    'q' => 'Should I drill a hole in a bulging ceiling?',
-                    'a' => [
-                        'Only if you are confident it is safe. A small hole at the lowest point can release water into a bucket and reduce the chance of collapse, but stand to the side and turn off power to nearby lights first. If unsure, wait for the crew.',
+                'p' => [
+                    'text' => 'Water dripping through the ceiling tonight? Call (650) 822-6798 and a crew will stop the spread and start drying. More on storms in storm and flood damage restoration and on the main water damage restoration in San Bruno page.',
+                    'links' => [
+                        [
+                            'anchor' => 'storm and flood damage restoration',
+                            'href' => '/storm-flood-water-damage',
+                            'pos' => 132,
+                        ],
+                        [
+                            'anchor' => 'water damage restoration in San Bruno',
+                            'href' => '/',
+                            'pos' => 183,
+                        ],
                     ],
                 ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Can mold grow above the ceiling?',
-                    'a' => [
-                        'Yes. Wet insulation and the top side of drywall can grow mold where you cannot see it. Drying the ceiling cavity and checking the attic prevents that.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Will the stain come back after painting?',
-                    'a' => [
-                        'If the ceiling is fully dry and sealed with a stain-blocking primer first, water stains should not bleed through new paint.',
-                    ],
-                ],
-            ],
-            [
-                'h2' => 'Call About Ceiling Water Damage in San Bruno',
-            ],
-            [
-                'p' => 'For fast help with ceiling water damage in San Bruno or roof leak water damage in San Bruno, CA, call (650) 822-6798. A crew is dispatched immediately.',
             ],
         ],
-        'eyebrow' => 'CEILING WATER DAMAGE • SAN BRUNO, CALIFORNIA',
     ],
     '/slab-leak-hidden-leak-water-damage' => [
         'type' => 'service',
         'kind' => 'service',
         'h1' => 'Slab Leak and Hidden Leak Water Damage in San Bruno',
         'meta' => [
-            'title' => 'Slab Leak Water Damage San Bruno | Hidden Leak Help 24/7',
-            'description' => 'Slab leak water damage in San Bruno, CA 94066. Hidden leaks located, floors and walls dried, repairs handled. Call (650) 822-6798 24/7.',
+            'title' => 'Slab Leak Water Damage San Bruno | Hidden Leak Help',
+            'description' => 'Warm floor spots, a high water bill or water you can hear running? Slab and hidden leak water damage dried and repaired in San Bruno. (650) 822-6798.',
+        ],
+        'quick_answer' => 'Signs of a hidden leak under a San Bruno floor are warm spots, damp or lifting flooring, a running-water sound with every tap closed and a water bill that jumps. Turn off all water and watch the meter for 30 to 60 minutes. If it moves, call a plumber to find the leak and call (650) 822-6798 to dry the slab and floors.',
+        'trust' => [
+            'Moisture mapping through floors and walls',
+            'Slab and subfloor drying',
+            'Hardwood saved where possible',
+            'Works alongside your plumber',
+        ],
+        'closing_cta' => [
+            'text' => 'Meter still moving with everything turned off? Call (650) 822-6798 and a crew will find out how far the water spread. See water damage restoration in San Bruno.',
+            'links' => [
+                [
+                    'anchor' => 'water damage restoration in San Bruno',
+                    'href' => '/',
+                    'pos' => 122,
+                ],
+            ],
         ],
         'blocks' => [
             [
@@ -3551,7 +2990,7 @@ $PAGE_CONTENT = [
                 'h3' => 'Repipe',
             ],
             [
-                'p' => 'If several leaks have happened or the pipes are old galvanized, replacing the entire water supply system may be the most lasting fix. It costs more up front but removes the source of future leaks.',
+                'p' => 'If several leaks have happened or the pipes are old galvanized, replacing the entire water supply system may be the most lasting fix. It removes the source of future leaks.',
             ],
             [
                 'p' => 'Whichever option you choose, the water damage around the leak still needs to be dried, and damaged flooring and drywall repaired.',
@@ -3607,306 +3046,144 @@ $PAGE_CONTENT = [
     '/water-heater-appliance-leak' => [
         'type' => 'service',
         'kind' => 'service',
-        'h1' => '24/7 Water Heater and Appliance Leak Cleanup in San Bruno',
+        'h1' => 'Water Heater and Appliance Leak Cleanup in San Bruno',
+        'eyebrow' => 'WATER HEATER LEAK CLEANUP • SAN BRUNO, CALIFORNIA',
         'meta' => [
-            'title' => 'Water Heater Leak Cleanup San Bruno | 24/7 Appliance Leak Help',
-            'description' => 'Water heater leak cleanup and appliance leak drying in San Bruno, CA 94066. Fast extraction and repairs. Call (650) 822-6798 24/7.',
+            'title' => 'Water Heater Leak Cleanup San Bruno | Appliance Leaks',
+            'description' => 'Water heater, washer, dishwasher or fridge line leak in San Bruno? Water extracted, cabinets and floors dried, repairs done. Call (650) 822-6798.',
         ],
+        'quick_answer' => 'If a water heater is leaking, close the cold-water valve on top, switch the gas to pilot or turn off the breaker for an electric unit, and keep clear of hot water. Then call (650) 822-6798. The crew extracts the water and dries the floor, cabinets and walls before the slow damage underneath turns into mold.',
+        'intro' => [
+            'A water heater lets go in the garage, a washer hose splits on the second floor, or a fridge line drips behind the cabinet for weeks. Appliance leaks look small on top and are often much bigger underneath.',
+        ],
+        'trust' => [
+            'Under-cabinet and subfloor drying',
+            'Moisture mapping behind appliances',
+            'Garage and upstairs laundry leaks',
+            'Records for your claim',
+        ],
+        'cta' => 'Appliance Leaking? Call (650) 822-6798',
         'blocks' => [
             [
-                'p' => 'A water heater tank gives out in the garage. A washing machine hose bursts while you are at work. A dishwasher leaks under the cabinets for weeks. Our water heater leak cleanup San Bruno crews extract the water, dry floors, cabinets and walls, and get your home back to normal. Call now and a crew is dispatched immediately.',
-            ],
-            [
-                'h2' => 'What should you do when a water heater leaks in a San Bruno garage or closet?',
-            ],
-            [
-                'p' => 'Shut off the cold water valve on top of the tank, turn off the gas or breaker, keep clear of hot water, and call (650) 822-6798 for extraction and drying.',
-            ],
-            [
-                'p' => 'Most San Bruno homes keep the water heater in the garage, a hall closet or a utility area. A typical tank holds 40 to 50 gallons, and once it fails, the cold water line keeps refilling it. That means a leaking tank can keep putting water on your floor until the supply is shut off.',
-            ],
-            [
-                'h2' => 'How to Shut Down a Leaking Water Heater',
-            ],
-            [
-                'h3' => '1. Turn Off the Water',
-            ],
-            [
-                'p' => 'Find the cold water inlet valve on the pipe at the top of the tank and turn it clockwise until it stops. If you cannot reach it, shut the main water valve to the house.',
-            ],
-            [
-                'h3' => '2. Turn Off the Energy Source',
-            ],
-            [
-                'p' => 'For a gas heater, turn the gas control knob to "off" or "pilot." For an electric heater, switch off its breaker.',
-            ],
-            [
-                'h3' => '3. Stay Safe',
-            ],
-            [
-                'p' => 'Water from the tank can be scalding. Keep children and pets away and let it cool before touching anything.',
-            ],
-            [
-                'h3' => '4. Take Photos',
-            ],
-            [
-                'p' => 'Photograph the tank, the leak and the wet area.',
-            ],
-            [
-                'h3' => '5. Call for Help',
-            ],
-            [
-                'p' => 'Call (650) 822-6798 to start extraction and drying.',
-            ],
-            [
-                'h2' => 'Common Appliance Leak Sources in San Bruno, CA',
-            ],
-            [
-                'p' => 'An appliance leak in San Bruno, CA usually comes from one of these:',
+                'h2' => 'Common leak sources in San Bruno homes',
             ],
             [
                 'ul' => [
-                    'Water heaters: corroded tanks, failed relief valves, loose fittings',
-                    'Washing machines: burst or cracked supply hoses, drain hose leaks, a washing machine overflow from a clogged drain',
-                    'Dishwashers: worn door seals, loose drain lines, failed inlet valves',
-                    'Refrigerators: cracked ice maker lines, clogged defrost drains',
-                    'Garbage disposals: cracked housings and loose connections under the sink',
-                    'HVAC systems: clogged condensate lines and overflowing drip pans',
-                    'Water softeners and filtration systems: loose fittings and failed valves',
+                    'Water heaters in garages, closets and hallways',
+                    'Washing machine hoses, especially old rubber ones',
+                    'Dishwasher supply lines and door seals',
+                    'Refrigerator and ice maker lines',
+                    'AC and furnace condensate lines',
                 ],
             ],
             [
-                'h2' => 'Why Slow Appliance Leaks Cause Big Damage',
+                'h2' => 'Why slow leaks do more damage',
             ],
             [
-                'p' => 'A burst hose is obvious. A slow leak is not. Dishwashers and refrigerators leak under cabinets and flooring where you cannot see. By the time a floor lifts or a cabinet base swells, water may have soaked the subfloor for weeks. In San Bruno\'s cool, damp climate, that is plenty of time for mold to start.',
+                'p' => 'A dishwasher or fridge line that drips for weeks soaks the subfloor and cabinet base without showing on the floor. By the time the floor lifts or smells musty, mold has often started.',
             ],
             [
-                'h2' => 'How Appliance Leak Damage Is Cleaned Up',
+                'h2' => 'How it is cleaned up',
             ],
             [
-                'h3' => 'Extraction',
+                'ul' => [
+                    'Extraction of standing water.',
+                    'Moisture mapping under cabinets, appliances and flooring.',
+                    'Cabinet drying through small holes in the toe kick.',
+                    'Flooring lifted where needed so the subfloor can dry.',
+                    'Walls dried and treated.',
+                    'Repairs once readings are normal.',
+                ],
+            ],
+            [
+                'h2' => 'Preventing the next one',
+            ],
+            [
+                'ul' => [
+                    'Replace rubber hoses with braided steel',
+                    'Put a drain pan under water heaters and washers',
+                    'Install leak sensors and an automatic shutoff valve',
+                    'Have the water heater checked as it ages',
+                ],
+            ],
+            [
+                'h2' => 'Appliance leak FAQs',
+            ],
+            [
+                'faq' => [
+                    'q' => 'Can cabinets be saved?',
+                    'a' => [
+                        'Often, if they are plywood and dried quickly. Swollen particleboard usually has to be replaced.',
+                    ],
+                ],
+            ],
+            [
+                'faq' => [
+                    'q' => 'Is a water heater leak covered by insurance?',
+                    'a' => [
+                        'Sudden failures often are. The tank itself usually isn\'t, only the water damage.',
+                    ],
+                ],
+            ],
+            [
+                'faq' => [
+                    'q' => 'Should I pull out the fridge or dishwasher myself?',
+                    'a' => [
+                        'Turn off the water and power first. The crew can move them safely to dry underneath.',
+                    ],
+                ],
+            ],
+            [
+                'faq' => [
+                    'q' => 'How long does drying take?',
+                    'a' => [
+                        'Three to five days for most kitchens and laundry rooms.',
+                    ],
+                ],
             ],
             [
                 'p' => [
-                    'text' => 'Standing water is removed from floors and carpet. See emergency water extraction.',
+                    'text' => 'Water heater or washer just flooded the floor? Call (650) 822-6798 to get it out before it reaches the subfloor. See also slab and hidden leaks and water damage restoration in San Bruno',
                     'links' => [
                         [
-                            'anchor' => 'emergency water extraction',
-                            'href' => '/emergency-water-extraction',
-                            'pos' => 81,
+                            'anchor' => 'slab and hidden leaks',
+                            'href' => '/slab-leak-hidden-leak-water-damage',
+                            'pos' => 122,
+                        ],
+                        [
+                            'anchor' => 'water damage restoration in San Bruno',
+                            'href' => '/',
+                            'pos' => 148,
                         ],
                     ],
                 ],
-            ],
-            [
-                'h3' => 'Moisture Mapping',
-            ],
-            [
-                'p' => 'Meters and thermal cameras show how far water moved under cabinets, flooring and into walls.',
-            ],
-            [
-                'h3' => 'Cabinet Drying',
-            ],
-            [
-                'p' => 'Toe kicks are removed and dry air is forced under cabinets. Particleboard that has swollen is replaced.',
-            ],
-            [
-                'h3' => 'Floor and Subfloor Drying',
-            ],
-            [
-                'p' => 'Flooring is lifted where needed so the subfloor can dry.',
-            ],
-            [
-                'h3' => 'Wall Drying',
-            ],
-            [
-                'p' => 'Drywall behind appliances is dried with air movers, or cut and replaced if it is soaked.',
-            ],
-            [
-                'h3' => 'Mold Prevention',
-            ],
-            [
-                'p' => 'Areas that stayed wet are treated with antimicrobial products.',
-            ],
-            [
-                'h3' => 'Repairs',
-            ],
-            [
-                'p' => 'Flooring, cabinets, baseboards and drywall are repaired once dry.',
-            ],
-            [
-                'h2' => 'Water Heaters in Garages',
-            ],
-            [
-                'p' => [
-                    'text' => 'When a water heater fails in a garage, the water spreads across the slab, into stored boxes, and under drywall. Garage walls may need to be cut a few inches up to dry the framing. See flooded garage cleanup.',
-                    'links' => [
-                        [
-                            'anchor' => 'flooded garage cleanup',
-                            'href' => '/garage-in-law-unit-flooding',
-                            'pos' => 207,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h2' => 'Water Heaters in Closets and Upper Floors',
-            ],
-            [
-                'p' => [
-                    'text' => 'A water heater in an interior closet or upper floor can send water through the ceiling below and into multiple rooms. These leaks need fast extraction and drying of walls and ceilings. See ceiling water damage.',
-                    'links' => [
-                        [
-                            'anchor' => 'ceiling water damage',
-                            'href' => '/roof-leak-ceiling-water-damage',
-                            'pos' => 210,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h2' => 'Preventing Appliance Leaks',
-            ],
-            [
-                'ul' => [
-                    'Replace rubber washing machine hoses with braided steel hoses every five years',
-                    'Install a drain pan under the water heater and washer',
-                    'Add water leak sensors near appliances that alert your phone',
-                    'Check under the sink and dishwasher every few months',
-                    'Flush the water heater once a year to reduce sediment',
-                    'Replace water heaters that are 10 to 15 years old before they fail',
-                    'Keep refrigerator ice maker lines from kinking or rubbing',
-                ],
-            ],
-            [
-                'h2' => 'Water Heater and Appliance Leak FAQs',
-            ],
-            [
-                'faq' => [
-                    'q' => 'How long does a water heater last?',
-                    'a' => [
-                        'Most tank water heaters last 8 to 12 years. Rust at the base, rusty hot water or popping noises can mean it is near the end.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Is a leaking water heater dangerous?',
-                    'a' => [
-                        'The main risks are scalding water, electrical hazards and gas appliances getting wet. Shut it down and keep clear until it is checked.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Does insurance cover appliance leaks?',
-                    'a' => [
-                        'Sudden leaks are often covered. Slow leaks over time and the appliance itself are often excluded. Check your policy.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Can my kitchen cabinets be saved?',
-                    'a' => [
-                        'Solid wood cabinets often can be dried in place. Particleboard bases that have swollen usually need replacing.',
-                    ],
-                ],
-            ],
-            [
-                'h2' => 'Tank vs Tankless Water Heater Leaks',
-            ],
-            [
-                'p' => 'Tank water heaters usually fail at the bottom, where sediment builds up and the tank rusts through. When they go, they can release the full tank and keep refilling until the cold supply is shut off. Tankless water heaters do not store water, so a failure rarely floods a room, but their fittings, pressure relief valves and condensate lines can still leak slowly inside walls or closets. Both types should have their connections checked once a year.',
-            ],
-            [
-                'h2' => 'Washing Machine Overflow: What Gets Damaged',
-            ],
-            [
-                'p' => 'A washing machine overflow can put a lot of water on the floor fast, especially if a supply hose bursts while nobody is home. In a garage, water spreads across the slab and into stored items. In an interior laundry room, it soaks flooring, baseboards and the bottom of drywall, and can reach the ceiling below on a second floor. Laundry water is usually treated as Category 2 because it carries soap, lint and organic matter, so cleanup includes sanitizing as well as drying.',
-            ],
-            [
-                'h2' => 'Leak Sensors and Automatic Shutoff Valves',
-            ],
-            [
-                'p' => 'Two simple devices can turn a disaster into a minor cleanup:',
-            ],
-            [
-                'ul' => [
-                    'Water leak sensors: small battery-powered pucks placed under sinks, behind toilets and next to water heaters and washers; they sound an alarm or send a phone alert when they detect water',
-                    'Automatic shutoff valves: installed on the main water line or on individual appliances, they close automatically when a leak is detected',
-                ],
-            ],
-            [
-                'p' => 'For homes that sit empty during the day, or second homes and rentals, these devices are some of the best protection you can buy.',
-            ],
-            [
-                'h2' => 'Refrigerator and Ice Maker Line Leaks',
-            ],
-            [
-                'p' => 'The thin plastic or copper line that feeds an ice maker or water dispenser is easy to kink or crack when the fridge is moved. A slow drip behind the refrigerator can soak the subfloor for weeks before the flooring lifts. If you see warping in front of the fridge, pull it out and check the line.',
-            ],
-            [
-                'h2' => 'Dishwasher Leaks Under Kitchen Cabinets',
-            ],
-            [
-                'p' => 'Dishwasher leaks are easy to miss because water spreads under the machine and the cabinets beside it. Signs include:',
-            ],
-            [
-                'ul' => [
-                    'Flooring that lifts or darkens in front of the dishwasher',
-                    'A musty smell when you open the sink cabinet',
-                    'Swollen toe kicks or cabinet bottoms',
-                    'Water on the floor after a wash cycle',
-                ],
-            ],
-            [
-                'p' => 'The fix starts with repairing the dishwasher connection or door seal. Then the cabinets, subfloor and nearby walls are dried, often by removing toe kicks and forcing dry air underneath.',
-            ],
-            [
-                'h2' => 'More Questions About Appliance Leaks',
-            ],
-            [
-                'faq' => [
-                    'q' => 'How do I know if my water heater is leaking or just condensing?',
-                    'a' => [
-                        'Condensation forms small drops on the outside of the tank, often when it first heats cold water. A real leak keeps growing, leaves rust stains, or comes from fittings, the relief valve or the bottom of the tank.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Should I replace my washing machine hoses?',
-                    'a' => [
-                        'Yes, if they are rubber or more than five years old. Braided steel hoses last longer and are far less likely to burst.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Can a refrigerator leak damage the floor below?',
-                    'a' => [
-                        'Yes. Slow leaks from ice maker lines can soak the subfloor and, on upper floors or in condos, reach the ceiling below.',
-                    ],
-                ],
-            ],
-            [
-                'h2' => 'Call for Water Heater Leak Cleanup in San Bruno',
-            ],
-            [
-                'p' => 'For fast water heater leak cleanup in San Bruno and help with any appliance leak in San Bruno, CA, call (650) 822-6798. A crew is dispatched immediately.',
             ],
         ],
-        'eyebrow' => 'WATER HEATER LEAK CLEANUP • SAN BRUNO, CALIFORNIA',
     ],
     '/mold-remediation' => [
         'type' => 'service',
         'kind' => 'service',
         'h1' => 'Professional Mold Remediation in San Bruno, CA',
         'meta' => [
-            'title' => 'Mold Remediation San Bruno | Mold Removal After Water Damage',
-            'description' => 'Mold remediation in San Bruno, CA 94066. Containment, removal and moisture control for foggy Peninsula homes. Call (650) 822-6798.',
+            'title' => 'Mold Remediation San Bruno, CA | After Water Damage',
+            'description' => 'Mold remediation in San Bruno, CA 94066. Mold contained, removed and the moisture fixed, with HEPA air cleaning. Call (650) 822-6798 to book.',
+        ],
+        'quick_answer' => 'Mold remediation means closing off the moldy area, cleaning the air with HEPA scrubbers, removing moldy drywall and insulation, treating the framing and fixing the moisture that caused it. In San Bruno\'s fog belt, mold often follows a leak or flooded crawl space within a few days. Call (650) 822-6798.',
+        'trust' => [
+            'Containment so spores don\'t spread',
+            'HEPA air scrubbers during the work',
+            'The leak or damp source fixed, not just the mold',
+            'Photos before and after',
+        ],
+        'closing_cta' => [
+            'text' => 'Seeing spots on the walls or smelling must after a leak? Call (650) 822-6798 and a crew will look at it and plan the removal. See water damage restoration in San Bruno.',
+            'links' => [
+                [
+                    'anchor' => 'water damage restoration in San Bruno',
+                    'href' => '/',
+                    'pos' => 130,
+                ],
+            ],
         ],
         'blocks' => [
             [
@@ -3942,7 +3219,16 @@ $PAGE_CONTENT = [
                 'h2' => 'Mold After Water Damage',
             ],
             [
-                'p' => 'Mold after water damage is the most common reason for remediation. Mold can begin growing on wet drywall, wood and carpet within 24 to 72 hours. If a leak, flood or sewage backup was not dried properly, mold may be growing inside walls or under floors even if you cannot see it. This is why every water damage job includes moisture readings until materials are fully dry.',
+                'p' => [
+                    'text' => 'Mold after water damage is the most common reason for remediation. Mold can begin growing on wet drywall, wood and carpet within 24 to 72 hours. If a leak, flood or sewage backup was not dried properly, mold may be growing inside walls or under floors even if you cannot see it. This is why every water damage job includes moisture readings until materials are fully dry. See water mitigation and structural drying.',
+                    'links' => [
+                        [
+                            'anchor' => 'water mitigation and structural drying',
+                            'href' => '/structural-drying',
+                            'pos' => 376,
+                        ],
+                    ],
+                ],
             ],
             [
                 'h2' => 'Our Mold Remediation Process',
@@ -4141,12 +3427,6 @@ $PAGE_CONTENT = [
                 'p' => 'Window sill mold is one of the most common complaints in foggy San Bruno neighborhoods. Condensation runs down the glass every morning and soaks the sill and frame. Small surface spots can be cleaned with soap and water and dried well. Wiping condensation each morning, keeping blinds open for airflow, and running a dehumidifier in the room help stop it from coming back. If the wood under the paint is soft or the mold returns quickly, the sill may have hidden damage that needs attention.',
             ],
             [
-                'h2' => 'Call for Mold Remediation in San Bruno',
-            ],
-            [
-                'p' => 'For mold remediation in San Bruno and mold removal in San Bruno, CA that stops the problem at the source, call (650) 822-6798. A crew is dispatched immediately.',
-            ],
-            [
                 'h2' => 'Mold Remediation FAQs',
             ],
             [
@@ -4187,459 +3467,203 @@ $PAGE_CONTENT = [
     '/condo-water-damage' => [
         'type' => 'service',
         'kind' => 'service',
-        'h1' => 'Emergency Condo and Apartment Water Damage Restoration in San Bruno',
+        'h1' => 'Condo Water Damage Restoration in San Bruno',
+        'eyebrow' => 'CONDO WATER DAMAGE • SAN BRUNO, CALIFORNIA',
         'meta' => [
-            'title' => 'Condo Water Damage San Bruno | Unit-to-Unit Leak Cleanup 24/7',
-            'description' => 'Condo water damage in San Bruno, CA 94066. Unit-to-unit leaks traced, dried and documented for owners and HOAs. Call (650) 822-6798 24/7.',
+            'title' => 'Condo Water Damage Restoration San Bruno | 24/7',
+            'description' => 'Condo water damage restoration in San Bruno, CA. Unit-to-unit leaks traced, every affected unit dried, records for owners and the HOA. Call (650) 822-6798.',
         ],
+        'quick_answer' => 'Who pays when water comes from the condo above depends on where the leak started and your HOA\'s rules. A pipe inside a unit is usually that owner\'s responsibility, while common pipes are usually the HOA\'s. What everyone needs is a clear record of the source and every affected unit. Call (650) 822-6798 and the crew checks the units above, below and beside.',
+        'intro' => [
+            'In Shelter Creek and other San Bruno buildings, water rarely stays in one unit. It runs down through ceilings, along joists and into the walls next door. Fast tracing keeps a one-unit leak from becoming a three-unit job.',
+        ],
+        'trust' => [
+            'Every affected unit checked',
+            'One record shared with owners, tenants and the HOA',
+            'Ceiling and wall drying between floors',
+            'Renters and landlords both covered',
+        ],
+        'cta' => 'Leak From Upstairs? Call (650) 822-6798',
         'blocks' => [
             [
-                'p' => 'Water does not stay in one unit. A leak upstairs comes through your ceiling, a burst pipe in a shared wall soaks two homes, a water heater floods the unit below. Our condo water damage San Bruno crews trace the source, dry every affected unit, and keep clear records for owners, tenants and HOAs. Call any time and a crew is dispatched immediately.',
-            ],
-            [
-                'h2' => 'Who pays when water leaks from the condo above in San Bruno?',
-            ],
-            [
-                'p' => 'It depends on where the leak started and your HOA\'s governing documents. Generally, the unit owner covers their unit\'s interior, and the HOA covers common elements like shared pipes and roofs.',
-            ],
-            [
-                'p' => 'In most California condo associations, responsibility follows the source. If water comes from a fixture or appliance inside one unit, that owner\'s policy (often called an HO-6 policy) usually handles the damage. If it comes from a common element like the roof, a main riser or shared plumbing, the HOA\'s master policy usually applies. Your HOA\'s CC&Rs spell out the details, so read them or ask your property manager. The crew does not decide responsibility, but the photos and moisture logs make it much easier for everyone to sort out.',
-            ],
-            [
-                'h2' => 'Common Sources of Condo and Apartment Water Damage in San Bruno, CA',
-            ],
-            [
-                'p' => 'Apartment water damage in San Bruno, CA usually starts with:',
+                'h2' => 'Common sources',
             ],
             [
                 'ul' => [
-                    'A washing machine, dishwasher or water heater in the unit above',
-                    'Overflowing toilets, showers or tubs upstairs',
-                    'Burst or leaking supply lines inside shared walls',
-                    'Roof leaks reaching top-floor units',
-                    'Sewer backups affecting ground-floor units',
-                    'Sprinkler line breaks in common areas',
-                    'HVAC condensate leaks above ceilings',
+                    'Washers, dishwashers and toilets in the unit above',
+                    'Water heater closets leaking into hallways',
+                    'Shower pans and tub drains',
+                    'Pipes in shared walls and ceilings',
+                    'Sprinkler lines in common areas',
                 ],
             ],
             [
-                'h2' => 'Why Unit-to-Unit Leaks Are Complicated',
-            ],
-            [
-                'p' => 'A unit-to-unit leak affects more than one home. Water can travel through floor and ceiling cavities, along pipes and into neighboring walls. Each unit may have different owners, tenants and insurance. That means:',
+                'h2' => 'How condo water damage is handled',
             ],
             [
                 'ul' => [
-                    'Every affected unit has to be checked, not just the one with visible damage',
-                    'Access needs to be coordinated with several people',
-                    'Drying in one unit may depend on drying in another',
-                    'Clear records are needed for each owner and the HOA',
+                    'Find the source and stop it.',
+                    'Check units above, below and beside for hidden moisture.',
+                    'Extract and dry each unit.',
+                    'Record source, affected areas, daily readings and removed materials.',
+                    'Repair ceilings, walls and floors once dry.',
                 ],
             ],
             [
-                'h2' => 'How Condo Water Damage Is Handled',
+                'h2' => 'What to do right now',
             ],
             [
-                'h3' => 'Find the Source',
+                'ul' => [
+                    'Tell the neighbor above and the building manager',
+                    'Put a bucket under drips and move valuables',
+                    'Turn off lights if water is near fixtures',
+                    'Photograph your ceiling, walls and belongings',
+                ],
             ],
             [
-                'p' => 'The crew traces moisture with meters and thermal imaging, working from the visible damage back to the source unit.',
+                'h2' => 'For renters and landlords',
             ],
             [
-                'h3' => 'Stop the Water',
+                'p' => 'Tenants should tell the landlord right away and take photos. Renter\'s insurance usually covers the tenant\'s belongings, and the owner\'s policy covers the building. The same drying record goes to both.',
             ],
             [
-                'p' => 'The source is shut off. In some buildings this means shutting off water to a stack or section.',
+                'h2' => 'Condo FAQs',
             ],
             [
-                'h3' => 'Check Every Affected Unit',
+                'faq' => [
+                    'q' => 'Who pays for damage from the unit above?',
+                    'a' => [
+                        'It depends on the source and your HOA documents. The record shows where the water came from.',
+                    ],
+                ],
             ],
             [
-                'p' => 'Units above, below and beside the source are checked for hidden moisture.',
+                'faq' => [
+                    'q' => 'Do you work with HOAs and property managers?',
+                    'a' => [
+                        'Yes. Everyone gets the same photos and readings.',
+                    ],
+                ],
             ],
             [
-                'h3' => 'Extract and Dry',
+                'faq' => [
+                    'q' => 'What if no one is home in the unit above?',
+                    'a' => [
+                        'Call the building manager or HOA to get access and shut off the water.',
+                    ],
+                ],
             ],
             [
-                'p' => 'Standing water is removed and drying equipment is set up in each affected unit.',
-            ],
-            [
-                'h3' => 'Document',
-            ],
-            [
-                'p' => 'Photos, moisture readings and drying logs are kept for each unit separately.',
-            ],
-            [
-                'h3' => 'Repair',
-            ],
-            [
-                'p' => 'Drywall, ceilings, flooring and finishes are restored once dry.',
-            ],
-            [
-                'h2' => 'Shelter Creek and San Bruno Condos',
-            ],
-            [
-                'p' => 'Shelter Creek in Crestmoor is one of San Bruno\'s largest condominium communities, and there are many other multi-unit buildings around Tanforan, along El Camino Real and near downtown. Common issues in these buildings include water heaters in closets, stacked bathrooms where a leak in one unit reaches several below, and older plumbing in shared walls.',
-            ],
-            [
-                'h2' => 'For Renters and Landlords',
-            ],
-            [
-                'p' => 'If you rent, report water damage to your landlord or property manager right away. They are usually responsible for repairs to the building, while your renters insurance may cover your belongings. For landlords, quick drying protects the property and helps tenants get back to normal. The crew works with property managers and keeps records that can be shared with all parties.',
-            ],
-            [
-                'h2' => 'Ceilings and Walls in Multi-Unit Buildings',
+                'faq' => [
+                    'q' => 'Can I stay in my unit during drying?',
+                    'a' => [
+                        'Usually, yes. Drying areas are closed off with plastic.',
+                    ],
+                ],
             ],
             [
                 'p' => [
-                    'text' => 'Water from above often shows up first on ceilings. See ceiling water damage for more on how wet ceilings are dried and repaired. If mold has started, see mold remediation.',
+                    'text' => 'Water coming through your condo ceiling? Call (650) 822-6798 and the crew will check your unit and the one above it. See ceiling water damage and water damage restoration in San Bruno',
                     'links' => [
                         [
                             'anchor' => 'ceiling water damage',
                             'href' => '/roof-leak-ceiling-water-damage',
-                            'pos' => 76,
+                            'pos' => 121,
                         ],
                         [
-                            'anchor' => 'mold remediation',
-                            'href' => '/mold-remediation',
-                            'pos' => 247,
+                            'anchor' => 'water damage restoration in San Bruno',
+                            'href' => '/',
+                            'pos' => 146,
                         ],
                     ],
                 ],
             ],
-            [
-                'h2' => 'What to Do Right Now',
-            ],
-            [
-                'ul' => [
-                    'If water is coming from upstairs, knock on your neighbor\'s door or call building management.',
-                    'If you can find it, shut off the water valve for your unit.',
-                    'Turn off power to wet areas if it is safe.',
-                    'Photograph damage in your unit before anything is moved.',
-                    'Notify your HOA or property manager in writing.',
-                    'Call (650) 822-6798 to start drying.',
-                ],
-            ],
-            [
-                'h2' => 'Condo Water Damage FAQs',
-            ],
-            [
-                'faq' => [
-                    'q' => 'What is an HO-6 policy?',
-                    'a' => [
-                        'An HO-6 policy is condo owners insurance. It usually covers the interior of your unit and your belongings, while the HOA master policy covers the building structure and common areas.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'What if my neighbor will not let the crew in?',
-                    'a' => [
-                        'Contact your HOA or property manager. Most CC&Rs give the association access rights to stop ongoing damage.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Can you work with our property manager?',
-                    'a' => [
-                        'Yes. The crew coordinates with property managers, HOA boards and owners, and shares the same records with everyone involved.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'How long does drying take in a condo?',
-                    'a' => [
-                        'Usually three to five days per unit, sometimes longer when water traveled through several floors.',
-                    ],
-                ],
-            ],
-            [
-                'h2' => 'Documentation Checklist for Owners and HOAs',
-            ],
-            [
-                'p' => 'When water moves between units, good records make every conversation easier. Here is what owners, tenants and HOA boards usually need:',
-            ],
-            [
-                'h3' => 'Source Information',
-            ],
-            [
-                'p' => 'Where the water came from, which unit it started in, and what failed, such as a supply line, toilet seal or water heater.',
-            ],
-            [
-                'h3' => 'Affected Areas',
-            ],
-            [
-                'p' => 'A list of every unit and common area that took on water, with photos before cleanup began.',
-            ],
-            [
-                'h3' => 'Moisture Records',
-            ],
-            [
-                'p' => 'Daily moisture readings for each affected unit, showing when each area reached normal levels.',
-            ],
-            [
-                'h3' => 'Removed Materials',
-            ],
-            [
-                'p' => 'A list of materials removed from each unit, such as drywall, carpet pad or baseboards, with photos.',
-            ],
-            [
-                'h3' => 'Scope of Repairs',
-            ],
-            [
-                'p' => 'A written scope of repairs for each unit, so owners and the HOA can see exactly what is being restored.',
-            ],
-            [
-                'p' => 'The crew keeps these records separately for each unit, so nobody has to sort through someone else\'s information.',
-            ],
-            [
-                'h2' => 'Common Areas, Hallways and Parking Garages',
-            ],
-            [
-                'p' => 'Water damage in a building does not always stay inside units. Hallway carpet, stairwells, laundry rooms, elevators and underground parking can all take on water. These spaces are usually the HOA\'s responsibility. Drying them quickly keeps the building usable for everyone and prevents mold from spreading into walls shared with units.',
-            ],
-            [
-                'h2' => 'Preventing Leaks in Multi-Unit Buildings',
-            ],
-            [
-                'ul' => [
-                    'Replace rubber washing machine hoses with braided steel',
-                    'Put drain pans under water heaters and washers, especially on upper floors',
-                    'Install leak sensors in water heater closets and under sinks',
-                    'Inspect toilet supply lines and shower pans every few years',
-                    'Make sure every owner knows where their unit\'s water shutoff is',
-                    'Schedule roof and gutter checks before the rainy season',
-                ],
-            ],
-            [
-                'h2' => 'Water Heater Closets in Condos',
-            ],
-            [
-                'p' => 'Many San Bruno condos keep the water heater in a small closet inside the unit or off a balcony. When a tank fails, water spreads into hallways, carpet and the unit below before anyone notices, especially if the owner is at work. A drain pan with a line to a floor drain, a leak sensor, and replacing tanks before they reach the end of their life are the best protection. If your building has several units with water heaters of the same age, the HOA may want to plan replacements together.',
-            ],
-            [
-                'h2' => 'When the Leak Comes From a Unit Nobody Is In',
-            ],
-            [
-                'p' => 'Vacant units, units for sale and units whose owners travel can leak for days unnoticed. If water is coming from a unit that nobody answers, contact building management right away. Most HOAs have emergency access rights to stop damage to other units and common areas. Shutting off water to that unit or stack quickly limits how far the damage spreads.',
-            ],
-            [
-                'h2' => 'Rebuilding After a Unit-to-Unit Leak',
-            ],
-            [
-                'p' => 'Once every affected unit is dry, repairs begin. In multi-unit buildings, rebuild work often needs to match existing finishes, follow HOA rules on working hours and materials, and be coordinated so units above and below are not disturbed more than necessary. Clear scopes for each unit keep owners, tenants and the HOA on the same page.',
-            ],
-            [
-                'h2' => 'More Condo Water Damage Questions',
-            ],
-            [
-                'faq' => [
-                    'q' => 'Do I need to tell my HOA about a leak inside my unit?',
-                    'a' => [
-                        'Yes, especially if it could affect other units or common areas. Report it in writing with photos so there is a clear record.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Can drying equipment run in an occupied unit?',
-                    'a' => [
-                        'Usually yes. Equipment is noisy and adds some warmth, but most residents stay home during drying unless sewage or extensive demolition is involved.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'What if my unit is affected but I am not home?',
-                    'a' => [
-                        'Give the HOA or property manager a way to reach you and permission for access if needed. Fast access means faster drying and less damage.',
-                    ],
-                ],
-            ],
-            [
-                'h2' => 'Call About Condo Water Damage in San Bruno',
-            ],
-            [
-                'p' => 'For condo water damage in San Bruno and help with apartment water damage in San Bruno, CA, call (650) 822-6798. A crew is dispatched immediately.',
-            ],
         ],
-        'eyebrow' => 'CONDO WATER DAMAGE • SAN BRUNO, CALIFORNIA',
     ],
     '/commercial-water-damage' => [
         'type' => 'service',
         'kind' => 'service',
-        'h1' => '24/7 Commercial Water Damage Restoration in San Bruno',
+        'h1' => 'Commercial Water Damage Restoration in San Bruno',
+        'eyebrow' => 'COMMERCIAL WATER DAMAGE • SAN BRUNO, CALIFORNIA',
         'meta' => [
-            'title' => 'Commercial Water Damage San Bruno | 24/7 Business Flood Cleanup',
-            'description' => 'Commercial water damage restoration in San Bruno, CA 94066 for offices, shops, restaurants and hotels. After-hours crews. Call (650) 822-6798.',
+            'title' => 'Commercial Water Damage San Bruno | After-Hours Crews',
+            'description' => 'Commercial water damage restoration in San Bruno for shops, restaurants, offices and hotels. Drying in sections so you stay open. Call (650) 822-6798.',
         ],
+        'quick_answer' => 'Most San Bruno businesses can stay partly open after a water loss. The wet area is closed off with plastic, drying runs in sections and loud work is done overnight or on weekends. Daily moisture logs and equipment records go to your adjuster. Call (650) 822-6798 to get a crew in tonight.',
+        'intro' => [
+            'A sprinkler line breaks above the sales floor, a dishwasher floods the kitchen during dinner, or a winter storm comes in under the storefront. For a business, the floor is only part of the damage. The rest is closed doors.',
+        ],
+        'trust' => [
+            'After-hours and weekend work',
+            'Drying in sections to keep you open',
+            'Equipment logs for the adjuster',
+            'Kitchens cleaned for health inspection',
+        ],
+        'cta' => 'Business Flooded? Call (650) 822-6798',
         'blocks' => [
             [
-                'p' => 'When water hits a business, the damage is not just to floors and walls. It is lost sales, closed doors and unhappy customers. Our commercial water damage San Bruno crews work around your hours, dry your space in sections, and keep detailed records so you can reopen as soon as possible. Call any time and a crew is dispatched immediately.',
-            ],
-            [
-                'h2' => 'How do San Bruno businesses keep operating after a water loss?',
-            ],
-            [
-                'p' => 'By containing the wet area, drying in sections, scheduling work after hours, and keeping clear moisture records, many San Bruno businesses stay partly open during restoration.',
-            ],
-            [
-                'p' => 'A water loss does not have to mean closing for a week. When the crew arrives, the first goal is to stop the water and protect the parts of the space that are still dry. Wet areas are sectioned off with plastic containment, drying equipment is placed where it will not block customers, and noisy or disruptive work is scheduled overnight or on weekends. Many offices, shops and restaurants keep serving customers while drying happens behind the scenes.',
-            ],
-            [
-                'h2' => 'Types of Commercial Properties We Serve',
+                'h2' => 'Businesses we work with',
             ],
             [
                 'ul' => [
-                    'Retail shops along San Mateo Avenue and in downtown San Bruno',
-                    'Restaurants and cafes along El Camino Real and San Bruno Avenue',
-                    'Offices at Bayhill and around the city',
-                    'Stores and businesses near Tanforan and the San Bruno BART station',
-                    'Hotels and airport-area businesses near SFO',
+                    'Shops on San Mateo Avenue and downtown',
+                    'Restaurants on El Camino Real and San Bruno Avenue',
+                    'Offices at Bayhill',
+                    'Stores near Tanforan and the BART station',
+                    'Hotels and airport businesses near SFO',
                     'Medical and dental offices',
-                    'Warehouses and light industrial spaces',
-                    'Apartment buildings and multi-unit properties',
-                    'Schools, churches and community buildings',
+                    'Warehouses and apartment buildings',
                 ],
             ],
             [
-                'h2' => 'Common Causes of Business Flood Cleanup in San Bruno, CA',
-            ],
-            [
-                'p' => 'Most calls for business flood cleanup in San Bruno, CA come from:',
+                'h2' => 'Common causes',
             ],
             [
                 'ul' => [
-                    'Fire sprinkler line breaks',
+                    'Fire sprinkler breaks',
                     'Burst pipes in ceilings and walls',
-                    'Roof leaks during winter storms',
-                    'Restaurant kitchen leaks from dishwashers, ice machines and floor drains',
+                    'Roof leaks in winter storms',
+                    'Kitchen floor drains, dishwashers and ice machines',
                     'Restroom overflows and sewer backups',
-                    'Water heater and boiler failures',
-                    'Storm water entering storefronts and loading areas',
                     'HVAC condensate leaks above drop ceilings',
                 ],
             ],
             [
-                'h2' => 'Restaurant Water Damage',
+                'h2' => 'Restaurants',
             ],
             [
                 'p' => [
-                    'text' => 'Restaurant water damage needs special care. Kitchens have floor drains that back up, dishwashers and ice machines that leak, and grease that makes cleanup harder. Food safety rules also apply. The crew works to get kitchens cleaned, sanitized and dried quickly so you can pass inspection and reopen. Sewage backups in restaurants are treated as Category 3 water and handled with full protective gear. See sewage backup cleanup.',
+                    'text' => 'Kitchens have floor drains that back up, ice machines that leak and grease that makes cleanup harder. They are cleaned, sanitized and dried so you can pass inspection and reopen. Sewage in a kitchen is handled as Category 3. See sewage backup cleanup',
                     'links' => [
                         [
                             'anchor' => 'sewage backup cleanup',
                             'href' => '/sewage-backup-cleanup',
-                            'pos' => 427,
+                            'pos' => 229,
                         ],
                     ],
                 ],
             ],
             [
-                'h2' => 'Our Commercial Water Damage Process',
-            ],
-            [
-                'h3' => 'Emergency Response',
-            ],
-            [
-                'p' => 'You call (650) 822-6798 and a crew is dispatched immediately with equipment sized for commercial spaces.',
-            ],
-            [
-                'h3' => 'Assessment',
-            ],
-            [
-                'p' => 'The crew stops the source, checks electrical and safety hazards, and maps moisture through floors, walls and ceilings.',
-            ],
-            [
-                'h3' => 'Business Continuity Plan',
-            ],
-            [
-                'p' => 'You get a clear plan for which areas need to close, which can stay open, and when work will happen.',
-            ],
-            [
-                'h3' => 'Extraction',
-            ],
-            [
-                'p' => 'Truck-mounted units remove water from large floor areas quickly.',
-            ],
-            [
-                'h3' => 'Drying',
-            ],
-            [
-                'p' => 'Commercial dehumidifiers and air movers dry the structure, with daily moisture readings.',
-            ],
-            [
-                'h3' => 'Documentation',
-            ],
-            [
-                'p' => 'Photos, moisture logs and equipment records are kept for your insurance claim and your records.',
-            ],
-            [
-                'h3' => 'Repairs',
-            ],
-            [
-                'p' => 'Drywall, ceiling tiles, flooring and finishes are restored.',
-            ],
-            [
-                'h2' => 'Commercial Water Damage: Key Facts',
-            ],
-            [
-                'p' => 'Here are the basics every business owner should know:',
+                'h2' => 'How the job runs',
             ],
             [
                 'ul' => [
-                    'Commercial water damage is any water loss in a business property, from a small leak to a full flood.',
-                    'Most commercial property policies cover sudden water damage, but not flooding from outside water without separate coverage.',
-                    'Business interruption coverage may help with lost income while you are closed. Check your policy.',
-                    'Mold can start growing within 24 to 72 hours, so drying should start right away.',
-                    'Drop ceilings, carpet tiles and drywall are the materials most often damaged.',
-                    'Documenting damage before cleanup protects your claim.',
+                    'Source stopped and safety checked.',
+                    'A plan for which areas close and which stay open.',
+                    'Truck-mounted extraction.',
+                    'Commercial dehumidifiers with daily readings.',
+                    'Photos, moisture logs and equipment records.',
+                    'Ceiling tiles, drywall and flooring repaired.',
                 ],
             ],
             [
-                'h2' => 'Water Damage in Offices and Server Rooms',
-            ],
-            [
-                'p' => 'Water near computers, servers and electrical equipment needs extra care. Power to affected areas is shut down, equipment is moved out of wet areas, and drying is planned so dust and humidity do not harm sensitive electronics.',
-            ],
-            [
-                'h2' => 'Multi-Unit and Mixed-Use Buildings',
-            ],
-            [
-                'p' => [
-                    'text' => 'Mixed-use buildings with shops below and apartments above, and apartment complexes across San Bruno, need coordination between owners, tenants and property managers. See condo water damage.',
-                    'links' => [
-                        [
-                            'anchor' => 'condo water damage',
-                            'href' => '/condo-water-damage',
-                            'pos' => 189,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h2' => 'Preventing Commercial Water Damage',
-            ],
-            [
-                'ul' => [
-                    'Have sprinkler systems inspected on schedule',
-                    'Inspect roofs before the rainy season',
-                    'Install leak sensors near water heaters, ice machines and restrooms',
-                    'Train staff to find and use water shutoff valves',
-                    'Keep floor drains clear, especially in kitchens',
-                    'Keep stock and equipment off the floor in storage rooms',
-                ],
-            ],
-            [
-                'h2' => 'Commercial Water Damage FAQs',
+                'h2' => 'Commercial FAQs',
             ],
             [
                 'faq' => [
-                    'q' => 'Can work be done after hours?',
+                    'q' => 'Can the work happen after hours?',
                     'a' => [
-                        'Yes. Extraction, removal and repairs can be scheduled overnight and on weekends to limit disruption.',
+                        'Yes. Extraction, removal and repairs can run overnight and on weekends.',
                     ],
                 ],
             ],
@@ -4647,1386 +3671,454 @@ $PAGE_CONTENT = [
                 'faq' => [
                     'q' => 'Do you work with property managers?',
                     'a' => [
-                        'Yes. The crew works with owners, tenants and property managers, and shares the same records with everyone.',
+                        'Yes. Owners, tenants and managers get the same records.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'How long will my business be affected?',
+                    'q' => 'How long will we be affected?',
                     'a' => [
-                        'Small losses are often handled in a few days. Larger losses can take longer, but drying in sections usually lets part of the business stay open.',
+                        'Small losses take a few days. Larger ones take longer, but sectioned drying usually keeps part of the space open.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'Do you handle large spaces?',
+                    'q' => 'Does insurance cover lost income?',
                     'a' => [
-                        'Yes. Truck-mounted extraction and commercial drying equipment are used for large retail, office and warehouse spaces.',
+                        'Business interruption coverage may. Check your commercial policy.',
                     ],
                 ],
-            ],
-            [
-                'h2' => 'Commercial Water Damage by Industry',
-            ],
-            [
-                'h3' => 'Retail Stores',
-            ],
-            [
-                'p' => 'Inventory on the floor and in back rooms is the first concern. Wet stock is moved and documented, and sales floors are dried in sections so the store can stay open.',
-            ],
-            [
-                'h3' => 'Restaurants',
-            ],
-            [
-                'p' => 'Kitchens need cleaning, sanitizing and drying to meet health standards. Walk-in coolers, floor drains and dish areas are common leak points.',
-            ],
-            [
-                'h3' => 'Offices',
-            ],
-            [
-                'p' => 'Carpet tiles, drop ceilings, cubicle walls and electronics are the main concerns. Work is often done overnight so staff can return in the morning.',
-            ],
-            [
-                'h3' => 'Hotels',
-            ],
-            [
-                'p' => 'Room-by-room moisture logs help managers return rooms to service as each one dries, instead of waiting for the whole floor.',
-            ],
-            [
-                'h3' => 'Medical and Dental Offices',
-            ],
-            [
-                'p' => 'Clean, controlled conditions matter. Containment and air filtration keep dust and moisture away from treatment areas.',
-            ],
-            [
-                'h3' => 'Warehouses and Light Industrial',
-            ],
-            [
-                'p' => 'Large floor areas, high ceilings and stored goods need high-capacity extraction and drying equipment.',
-            ],
-            [
-                'h2' => 'Working With Your Insurance Adjuster',
-            ],
-            [
-                'p' => 'Commercial claims move faster when the adjuster has clear information early. The crew helps by providing:',
-            ],
-            [
-                'ul' => [
-                    'Photos of the source and every affected area before work begins',
-                    'Moisture maps and daily readings',
-                    'Equipment logs showing what ran, where and for how long',
-                    'Lists of removed materials and damaged contents',
-                    'A written scope for repairs',
-                ],
-            ],
-            [
-                'p' => 'You stay in charge of the claim, and your adjuster makes coverage decisions, but complete records reduce back-and-forth.',
-            ],
-            [
-                'h2' => 'Planning Ahead: A Water Emergency Plan for Your Business',
-            ],
-            [
-                'p' => 'Every business should know who to call and what to do before water hits. Keep the main water shutoff location posted, train key staff on how to use it, store (650) 822-6798 in your emergency contacts, and keep a list of critical equipment that must be protected first.',
-            ],
-            [
-                'h2' => 'Sprinkler Line Breaks',
-            ],
-            [
-                'p' => 'Fire sprinkler systems hold water under pressure, and when a pipe or head breaks, water comes out fast and keeps coming until the system is shut down. Breaks happen from accidental impact, corrosion, or freezing in rare cold spots. The building\'s fire sprinkler contractor should handle shutting down and restoring the system. Once the water is off, extraction and drying begin right away, often across several rooms or floors at once.',
-            ],
-            [
-                'h2' => 'Drop Ceilings and Carpet Tiles',
-            ],
-            [
-                'p' => 'Offices often have suspended ceiling tiles and carpet tiles. Wet ceiling tiles usually sag and stain and are replaced. Carpet tiles can sometimes be lifted, cleaned and dried individually, which is faster than dealing with broadloom carpet. The space above the drop ceiling and under raised floors also needs to be checked for trapped moisture.',
-            ],
-            [
-                'h2' => 'Getting Back to Business',
-            ],
-            [
-                'p' => 'Once drying is complete, the focus shifts to repairs and reopening. Repairs can often be scheduled in phases, so finished areas return to use while others are still being worked on. Keeping customers, staff and tenants informed about which areas are open helps the transition go smoothly.',
-            ],
-            [
-                'h2' => 'More Commercial Water Damage Questions',
-            ],
-            [
-                'faq' => [
-                    'q' => 'Can you work around our customers?',
-                    'a' => [
-                        'Yes. Wet areas are sectioned off and equipment is placed out of customer paths. Noisy work can be scheduled after hours.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Do you handle water damage in restaurant kitchens?',
-                    'a' => [
-                        'Yes. Kitchens are cleaned, sanitized and dried, with attention to floor drains, coolers and equipment.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'What if water reaches our inventory?',
-                    'a' => [
-                        'Wet inventory is moved to a dry area, photographed and documented for your claim before any decisions are made about it.',
-                    ],
-                ],
-            ],
-            [
-                'h2' => 'Call for Commercial Water Damage Help in San Bruno',
-            ],
-            [
-                'p' => 'For commercial water damage in San Bruno and fast business flood cleanup in San Bruno, CA, call (650) 822-6798. A crew is dispatched immediately, day or night.',
-            ],
-        ],
-        'eyebrow' => 'COMMERCIAL WATER DAMAGE • SAN BRUNO, CALIFORNIA',
-    ],
-    '/hardwood-floor-water-damage' => [
-        'type' => 'service',
-        'kind' => 'service',
-        'h1' => 'Emergency Hardwood Floor Water Damage Drying in San Bruno',
-        'meta' => [
-            'title' => 'Hardwood Floor Water Damage San Bruno | Wet Floor Drying 24/7',
-            'description' => 'Hardwood floor water damage in San Bruno, CA 94066. Wet floors dried in place before they cup or buckle. Call (650) 822-6798 24/7.',
-        ],
-        'blocks' => [
-            [
-                'p' => 'Many San Bruno homes still have the original oak floors put in after the war. They are worth saving. Our hardwood floor water damage San Bruno crews pull water out of the boards with specialized drying mats before they cup, buckle or lift. Call now and a crew is dispatched immediately.',
-            ],
-            [
-                'h2' => 'Can original oak floors in San Bruno\'s post-war homes be saved after a leak?',
-            ],
-            [
-                'p' => 'Often, yes. Solid oak floors caught within a day or two of a clean-water leak can usually be dried in place with floor mats and dehumidifiers.',
-            ],
-            [
-                'p' => 'Homes built in the 1940s and 1950s in neighborhoods like Mills Park, Huntington Park, San Bruno Park and Crestmoor were often finished with solid oak strip flooring. Solid hardwood is thick enough to be dried and refinished, unlike many modern engineered or laminate floors. The key is speed: the longer wood sits wet, the more it swells, cups and separates from the subfloor.',
-            ],
-            [
-                'h2' => 'Signs of Hardwood Floor Water Damage',
-            ],
-            [
-                'ul' => [
-                    'Cupping hardwood floors, where board edges rise higher than the centers',
-                    'Crowning, where centers rise higher than edges (often from sanding a cupped floor too soon)',
-                    'Buckling, where boards lift off the subfloor',
-                    'Dark stains or gray discoloration',
-                    'Gaps between boards after drying',
-                    'Soft or spongy spots',
-                    'A musty smell from the floor',
-                ],
-            ],
-            [
-                'h2' => 'How Wet Hardwood Floor Drying Works in San Bruno, CA',
-            ],
-            [
-                'p' => 'Wet hardwood floor drying in San Bruno, CA uses a few specialized tools:',
-            ],
-            [
-                'h3' => 'Floor Drying Mats',
-            ],
-            [
-                'p' => 'Panels are sealed to the floor surface and connected to a vacuum system. They pull moisture up through the boards and out of the wood.',
-            ],
-            [
-                'h3' => 'Dehumidifiers',
-            ],
-            [
-                'p' => 'Low-grain dehumidifiers dry the air above the floor so the wood can release moisture.',
-            ],
-            [
-                'h3' => 'Subfloor Drying',
             ],
             [
                 'p' => [
-                    'text' => 'In raised homes, drying equipment is placed in the crawl space to dry the subfloor from below. See crawl space water damage.',
+                    'text' => 'Water in your store, kitchen or office? Call (650) 822-6798 and a commercial crew will plan around your hours. See also water damage restoration in San Bruno',
                     'links' => [
                         [
-                            'anchor' => 'crawl space water damage',
-                            'href' => '/crawl-space-water-damage',
-                            'pos' => 124,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Moisture Readings',
-            ],
-            [
-                'p' => 'Pin and pinless meters measure moisture in the boards and subfloor each day, compared to dry areas of the same floor.',
-            ],
-            [
-                'h2' => 'Why Fast Action Matters for Hardwood',
-            ],
-            [
-                'p' => 'Wood absorbs water through its edges and bottom first. Within hours, boards start to swell. Within a day or two, cupping begins. If drying starts early, many floors return close to flat as they dry. If they sit wet for a week, they may need to be replaced, and mold may start underneath.',
-            ],
-            [
-                'h2' => 'What Can and Cannot Be Saved',
-            ],
-            [
-                'h3' => 'Usually Saved',
-            ],
-            [
-                'p' => 'Solid hardwood soaked with clean water and dried quickly. Minor cupping often settles as the floor dries.',
-            ],
-            [
-                'h3' => 'Sometimes Saved',
-            ],
-            [
-                'p' => 'Engineered hardwood, depending on its thickness and core. Floors with moderate cupping may need sanding and refinishing after drying.',
-            ],
-            [
-                'h3' => 'Usually Replaced',
-            ],
-            [
-                'p' => 'Floors soaked by sewage or floodwater. Laminate with swollen cores. Boards that have split, buckled badly or grown mold.',
-            ],
-            [
-                'h2' => 'Don\'t Sand Too Soon',
-            ],
-            [
-                'p' => 'A common mistake is sanding a cupped floor before it is fully dry. As the wood keeps drying, the edges shrink and the centers end up higher, which is called crowning. Wait until moisture readings match normal levels before refinishing.',
-            ],
-            [
-                'h2' => 'Sources of Hardwood Floor Damage in San Bruno Homes',
-            ],
-            [
-                'ul' => [
-                    [
-                        'text' => 'Burst pipes and supply lines. See burst pipe water damage.',
-                        'links' => [
-                            [
-                                'anchor' => 'burst pipe water damage',
-                                'href' => '/burst-pipe-water-damage',
-                                'pos' => 58,
-                            ],
-                        ],
-                    ],
-                    'Dishwasher and refrigerator leaks in kitchens',
-                    [
-                        'text' => 'Slab or hidden leaks under the floor. See slab leak water damage.',
-                        'links' => [
-                            [
-                                'anchor' => 'slab leak water damage',
-                                'href' => '/slab-leak-hidden-leak-water-damage',
-                                'pos' => 65,
-                            ],
-                        ],
-                    ],
-                    'Crawl space moisture rising into the subfloor',
-                    'Pet accidents and plant overwatering over time',
-                    'Storm water entering through doors',
-                ],
-            ],
-            [
-                'h2' => 'Protecting Hardwood Floors',
-            ],
-            [
-                'ul' => [
-                    'Use mats at entry doors during the rainy season',
-                    'Put trays under plants and pet water bowls',
-                    'Keep indoor humidity between 35 and 55 percent',
-                    'Check the crawl space after heavy storms',
-                    'Wipe up spills right away',
-                    'Install leak sensors near the dishwasher and refrigerator',
-                ],
-            ],
-            [
-                'h2' => 'Hardwood Floor FAQs',
-            ],
-            [
-                'faq' => [
-                    'q' => 'How long does it take to dry a hardwood floor?',
-                    'a' => [
-                        'Usually three to seven days, depending on how wet it got, the type of wood and whether the subfloor is also wet.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Will my floor go back to flat?',
-                    'a' => [
-                        'Minor cupping often flattens out as the wood dries. Heavier cupping may need sanding and refinishing once the floor is fully dry.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Can engineered hardwood be dried?',
-                    'a' => [
-                        'Sometimes. Thicker engineered floors with plywood cores dry better than thin ones with fiberboard cores.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Does insurance cover water-damaged hardwood?',
-                    'a' => [
-                        'Sudden water damage is often covered. Damage from long-term leaks is often excluded. Check your policy.',
-                    ],
-                ],
-            ],
-            [
-                'h2' => 'Types of Wood Floors in San Bruno Homes',
-            ],
-            [
-                'h3' => 'Solid Oak Strip Flooring',
-            ],
-            [
-                'p' => 'The most common original floor in post-war San Bruno homes. Narrow boards, usually three-quarters of an inch thick, nailed to a wood subfloor. Solid oak is the most forgiving after water damage because it can be dried and sanded several times over its life.',
-            ],
-            [
-                'h3' => 'Engineered Hardwood',
-            ],
-            [
-                'p' => 'A real wood top layer glued to a plywood or fiberboard core. Common in remodels. Thicker products with plywood cores can often be dried; thin products with fiberboard cores often swell and must be replaced.',
-            ],
-            [
-                'h3' => 'Laminate and Luxury Vinyl Plank',
-            ],
-            [
-                'p' => 'Not real wood, but often installed in place of it. Laminate has a fiberboard core that swells when wet and usually cannot be saved. Vinyl plank resists water on top, but water underneath it can be trapped against the subfloor and must be dried.',
-            ],
-            [
-                'h2' => 'Refinishing After Water Damage',
-            ],
-            [
-                'p' => 'Once a solid hardwood floor is fully dry, minor cupping often settles on its own. Remaining unevenness can be sanded flat and refinished. A few tips:',
-            ],
-            [
-                'ul' => [
-                    'Wait until moisture readings match dry areas of the same floor before sanding',
-                    'Give the floor time to acclimate after drying, usually a couple of weeks',
-                    'Expect some color difference if only part of the floor is refinished; many owners refinish the whole room for an even look',
-                    'Replace only the boards that split, buckled badly or grew mold',
-                ],
-            ],
-            [
-                'h2' => 'Hardwood Over Crawl Spaces vs Slabs',
-            ],
-            [
-                'p' => 'In raised homes, hardwood sits on a wood subfloor over a crawl space. Water can be dried from both above, with floor mats, and below, with equipment in the crawl space. This often makes raised floors easier to save. In homes on concrete slabs, hardwood is usually glued or nailed to a wood layer on top of the slab, and water trapped between the wood and the concrete is harder to reach. Slab homes may need some boards lifted to dry properly.',
-            ],
-            [
-                'h2' => 'Why Some Floors Gap After Drying',
-            ],
-            [
-                'p' => 'As boards dry, they shrink back. Floors that were very wet can end up with small gaps between boards, especially in winter when indoor air is drier. Many gaps close again as seasons change. Large or permanent gaps can be filled or the affected boards replaced during refinishing.',
-            ],
-            [
-                'h2' => 'Hardwood Under Rugs and Furniture',
-            ],
-            [
-                'p' => 'Rugs and heavy furniture slow drying. Water trapped under a rug keeps the boards below wet long after the rest of the floor looks dry, and the rug itself can stain the wood. After a leak, lift rugs and move furniture off wet areas as soon as you can. Put foil or blocks under furniture legs you cannot move so they do not leave rust or stain marks on wet wood.',
-            ],
-            [
-                'h2' => 'Hardwood Floors in Kitchens and Bathrooms',
-            ],
-            [
-                'p' => 'Kitchens and bathrooms see more water than any other rooms, from dishwashers, sinks, refrigerators, toilets and showers. Hardwood in these rooms is especially vulnerable to slow leaks that soak the edges of boards under cabinets and around fixtures. Check these areas regularly for dark spots, raised edges and soft boards, and fix leaks right away.',
-            ],
-            [
-                'h2' => 'Matching Boards During Repairs',
-            ],
-            [
-                'p' => 'When some boards must be replaced, matching old oak can be tricky. Species, width, thickness and color all have to line up. Sometimes boards from a closet or under built-in cabinets are used to patch the main floor, and new wood goes in the hidden spot. A full sanding and refinish of the room usually blends old and new boards together.',
-            ],
-            [
-                'h2' => 'Engineered Floors Over Radiant Heat',
-            ],
-            [
-                'p' => 'Some remodeled homes have engineered wood over radiant floor heating. Leaks in these systems need careful drying, and the heating should not be used to speed drying unless the flooring manufacturer and installer agree it is safe.',
-            ],
-            [
-                'h2' => 'When to Call About a Wet Floor',
-            ],
-            [
-                'p' => 'Call right away if water has been on hardwood for more than an hour, if boards have started to cup or lift, if the water came from a dishwasher or refrigerator that may have been leaking for a while, or if the floor sits over a crawl space that may also be wet. The sooner drying mats go down, the better the chance of saving the original floor.',
-            ],
-            [
-                'h2' => 'Call About Hardwood Floor Water Damage in San Bruno',
-            ],
-            [
-                'p' => 'For fast hardwood floor water damage help in San Bruno and wet hardwood floor drying in San Bruno, CA, call (650) 822-6798. A crew is dispatched immediately.',
-            ],
-        ],
-        'eyebrow' => 'HARDWOOD FLOOR WATER DAMAGE • SAN BRUNO, CALIFORNIA',
-    ],
-    '/south-san-francisco-ca' => [
-        'type' => 'area',
-        'kind' => 'area',
-        'h1' => '24/7 Water Damage Restoration in South San Francisco, CA 94080',
-        'meta' => [
-            'title' => '24/7 Water Damage Restoration South San Francisco, CA 94080',
-            'description' => 'Water damage restoration in South San Francisco, CA 94080. Floods, pipes, sewage and mold, 24/7. Call (650) 822-6798 for help now.',
-        ],
-        'blocks' => [
-            [
-                'p' => 'Burst pipes in Westborough, storm water in a Sunshine Gardens garage, a sewer backup in an older home near Grand Avenue, a sprinkler break in an office east of 101. Our water damage restoration South San Francisco crews handle extraction, drying, sewage cleanup, mold and repairs across 94080. Call now and a crew is dispatched immediately.',
-            ],
-            [
-                'h2' => 'What causes the most water damage in South San Francisco homes?',
-            ],
-            [
-                'p' => 'Aging pipes in post-war homes, sewer lateral backups, storm runoff on hillside streets, and creek-related flooding in low areas near Colma Creek cause most South San Francisco water damage calls.',
-            ],
-            [
-                'p' => 'South San Francisco is a city of contrasts. West of El Camino Real, neighborhoods like Westborough, Serra Highlands and Avalon Park climb into the hills, with mid-century homes on sloped lots. Between El Camino and 101, older neighborhoods around Grand Avenue, Sunshine Gardens and Mission Road sit on flatter ground, closer to the creek. East of 101, the city turns into one of the Bay Area\'s biggest commercial and research districts. Each part of the city has its own water damage patterns, and knowing them helps the crew find moisture faster.',
-            ],
-            [
-                'h2' => 'South San Francisco Neighborhoods and Their Water Damage Risks',
-            ],
-            [
-                'h3' => 'Westborough and Serra Highlands',
-            ],
-            [
-                'p' => 'These hillside neighborhoods west of I-280 and along Skyline Boulevard are known for late-1950s ranch homes on sloped lots. Fog rolls in often from the ocean side, and many homes sit over crawl spaces. Common calls: crawl space water after storms, burst galvanized pipes, and mold in closets and bathrooms on cold exterior walls.',
-            ],
-            [
-                'h3' => 'Sunshine Gardens, Buri Buri and Winston Manor',
-            ],
-            [
-                'p' => 'Well-established neighborhoods with homes from the 1940s through the 1960s. Water damage here usually comes from older plumbing, slab and hidden leaks, failing water heaters in garages, and sewer laterals that roots have worked into over the decades.',
-            ],
-            [
-                'h3' => 'Downtown and Grand Avenue',
-            ],
-            [
-                'p' => 'The historic downtown core around Grand Avenue has some of the city\'s oldest buildings, including mixed-use properties with shops below and apartments above. Sewer backups, old supply lines and unit-to-unit leaks are the main concerns.',
-            ],
-            [
-                'h3' => 'Paradise Valley and Sign Hill Area',
-            ],
-            [
-                'p' => 'Homes on and below Sign Hill deal with runoff coming down steep streets during storms. Garages and lower-level rooms on the downhill side take the water.',
-            ],
-            [
-                'h3' => 'Avalon Park and Country Club Park',
-            ],
-            [
-                'p' => 'Mixed housing on rolling terrain. Roof leaks during wind-driven storms and crawl space moisture are common.',
-            ],
-            [
-                'h3' => 'Areas Near Colma Creek',
-            ],
-            [
-                'p' => 'Colma Creek runs through the middle of the city to the Bay. Low streets near the creek channel can see standing water and drain backups during heavy rain, especially when storms line up with high tides.',
-            ],
-            [
-                'h3' => 'East of 101: Commercial and Research Districts',
-            ],
-            [
-                'p' => 'The area around Oyster Point and the business parks east of 101 is packed with offices, labs, warehouses and hotels. Sprinkler breaks, roof leaks and restroom overflows in large buildings need fast, large-scale drying.',
-            ],
-            [
-                'h2' => 'Water Damage Restoration Services in South San Francisco',
-            ],
-            [
-                'p' => 'Every service is available across 94080, for homes, condos and businesses.',
-            ],
-            [
-                'h3' => 'Emergency Water Extraction in South San Francisco',
-            ],
-            [
-                'p' => [
-                    'text' => 'Truck-mounted and portable pumps pull standing water out of floors, carpet, garages and crawl spaces so drying can start the same visit. Details on emergency water extraction.',
-                    'links' => [
-                        [
-                            'anchor' => 'emergency water extraction',
-                            'href' => '/emergency-water-extraction',
-                            'pos' => 175,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Structural Drying in South San Francisco',
-            ],
-            [
-                'p' => [
-                    'text' => 'Air movers and dehumidifiers dry walls, subfloors and framing, with daily moisture readings. The foggy climate west of El Camino makes dehumidification especially important. See structural drying.',
-                    'links' => [
-                        [
-                            'anchor' => 'structural drying',
-                            'href' => '/structural-drying',
-                            'pos' => 196,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Burst Pipe Cleanup in South San Francisco',
-            ],
-            [
-                'p' => [
-                    'text' => 'Old galvanized lines in post-war homes split without warning. The crew extracts, dries and repairs. See burst pipe water damage.',
-                    'links' => [
-                        [
-                            'anchor' => 'burst pipe water damage',
-                            'href' => '/burst-pipe-water-damage',
-                            'pos' => 128,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Sewage Backup Cleanup in South San Francisco',
-            ],
-            [
-                'p' => [
-                    'text' => 'Root-blocked and cracked laterals in older neighborhoods send sewage back into homes. Category 3 cleanup with full protective gear and disinfection. See sewage backup cleanup.',
-                    'links' => [
-                        [
-                            'anchor' => 'sewage backup cleanup',
-                            'href' => '/sewage-backup-cleanup',
-                            'pos' => 175,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Crawl Space Water Damage in South San Francisco',
-            ],
-            [
-                'p' => [
-                    'text' => 'Raised homes in Westborough and the hills collect water underneath after heavy rain. See crawl space water damage.',
-                    'links' => [
-                        [
-                            'anchor' => 'crawl space water damage',
-                            'href' => '/crawl-space-water-damage',
-                            'pos' => 114,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Storm and Flood Cleanup in South San Francisco',
-            ],
-            [
-                'p' => [
-                    'text' => 'Flood cleanup South San Francisco homeowners need most often follows winter storms: water entering garages, low rooms and storefronts. See storm and flood damage.',
-                    'links' => [
-                        [
-                            'anchor' => 'storm and flood damage',
-                            'href' => '/storm-flood-water-damage',
-                            'pos' => 162,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Flooded Garage and In-Law Unit Cleanup in South San Francisco',
-            ],
-            [
-                'p' => [
-                    'text' => 'Downhill garages and converted units below street level take on runoff from steep streets. See flooded garage cleanup.',
-                    'links' => [
-                        [
-                            'anchor' => 'flooded garage cleanup',
-                            'href' => '/garage-in-law-unit-flooding',
-                            'pos' => 118,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Roof Leak and Ceiling Water Damage in South San Francisco',
-            ],
-            [
-                'p' => [
-                    'text' => 'Wind-driven rain finds gaps in older roofs and stains ceilings. See ceiling water damage.',
-                    'links' => [
-                        [
-                            'anchor' => 'ceiling water damage',
-                            'href' => '/roof-leak-ceiling-water-damage',
-                            'pos' => 89,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Slab Leak and Hidden Leak Water Damage in South San Francisco',
-            ],
-            [
-                'p' => [
-                    'text' => 'Warm floors, rising water bills and musty smells point to leaks under slabs and inside walls. See slab leak water damage.',
-                    'links' => [
-                        [
-                            'anchor' => 'slab leak water damage',
-                            'href' => '/slab-leak-hidden-leak-water-damage',
-                            'pos' => 121,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Water Heater and Appliance Leaks in South San Francisco',
-            ],
-            [
-                'p' => [
-                    'text' => 'Failed water heaters, washing machine hoses and dishwasher leaks. See water heater leak cleanup.',
-                    'links' => [
-                        [
-                            'anchor' => 'water heater leak cleanup',
-                            'href' => '/water-heater-appliance-leak',
-                            'pos' => 96,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Mold Remediation in South San Francisco',
-            ],
-            [
-                'p' => [
-                    'text' => 'Containment, removal and moisture control for homes where fog and leaks combine. See mold remediation.',
-                    'links' => [
-                        [
-                            'anchor' => 'mold remediation',
-                            'href' => '/mold-remediation',
-                            'pos' => 102,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Condo and Apartment Water Damage in South San Francisco',
-            ],
-            [
-                'p' => [
-                    'text' => 'Unit-to-unit leaks in condos and apartment buildings, with records for owners, tenants and HOAs. See condo water damage.',
-                    'links' => [
-                        [
-                            'anchor' => 'condo water damage',
-                            'href' => '/condo-water-damage',
+                            'anchor' => 'water damage restoration in San Bruno',
+                            'href' => '/',
                             'pos' => 120,
                         ],
                     ],
                 ],
             ],
+        ],
+    ],
+    '/hardwood-floor-water-damage' => [
+        'type' => 'service',
+        'kind' => 'service',
+        'h1' => 'Hardwood Floor Water Damage Drying in San Bruno',
+        'eyebrow' => 'HARDWOOD FLOOR WATER DAMAGE • SAN BRUNO, CALIFORNIA',
+        'meta' => [
+            'title' => 'Hardwood Floor Water Damage San Bruno | Dry in Place',
+            'description' => 'Wet hardwood in San Bruno? Floor drying mats pull water out of oak boards before they cup or buckle. Call (650) 822-6798 to save your floor.',
+        ],
+        'quick_answer' => 'Wet hardwood can often be saved if drying starts within a day or two. Floor drying mats pull water up through the boards, dehumidifiers dry the room and the subfloor is checked from below. Don\'t sand or refinish until readings are normal, which can take one to three weeks. Call (650) 822-6798.',
+        'intro' => [
+            'Many post-war San Bruno homes still have their original solid oak strip floors. They are worth saving, and with the right drying many of them can be.',
+        ],
+        'trust' => [
+            'Floor mat drying systems',
+            'Subfloor drying from the crawl space',
+            'Daily readings until boards are dry',
+            'Solid oak, engineered and plank floors',
+        ],
+        'cta' => 'Save Your Floor: (650) 822-6798',
+        'blocks' => [
             [
-                'h3' => 'Commercial Water Damage in South San Francisco',
-            ],
-            [
-                'p' => [
-                    'text' => 'Offices, labs, warehouses, hotels and restaurants, with after-hours work and drying in sections. See commercial water damage.',
-                    'links' => [
-                        [
-                            'anchor' => 'commercial water damage',
-                            'href' => '/commercial-water-damage',
-                            'pos' => 125,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Hardwood Floor Drying in South San Francisco',
-            ],
-            [
-                'p' => [
-                    'text' => 'Original oak floors in older homes dried in place with specialized mats. See hardwood floor water damage.',
-                    'links' => [
-                        [
-                            'anchor' => 'hardwood floor water damage',
-                            'href' => '/hardwood-floor-water-damage',
-                            'pos' => 105,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h2' => 'Commercial Water Damage East of 101',
-            ],
-            [
-                'p' => 'The commercial district east of 101 is one of the busiest business areas on the Peninsula. Water losses here are often large: a sprinkler line breaking above a lab, a roof leak over a warehouse, or a restroom overflow on an upper office floor. Commercial water damage repair South San Francisco CA businesses need starts with protecting equipment and inventory, sectioning off wet areas, and drying fast enough to limit downtime. The crew can work overnight, coordinate with property managers and facility teams, and keep detailed moisture and equipment logs for insurance and compliance.',
-            ],
-            [
-                'p' => 'Sensitive spaces like labs, server rooms and clean rooms need extra care. Power to wet areas is shut down, equipment is moved or protected, and drying is planned to control dust and humidity.',
-            ],
-            [
-                'h2' => 'Colma Creek Flooding and Winter Storms',
-            ],
-            [
-                'p' => 'Colma Creek collects runoff from a large part of the city and from the hills to the west. During long winter storms, the creek channel rises fast. When high tides in the Bay slow its flow, Colma Creek flooding can back water into storm drains and low streets nearby. Homes and businesses close to the creek, and along low parts of the flats, are most at risk.',
-            ],
-            [
-                'p' => 'Before storm season:',
+                'h2' => 'Signs of water in hardwood',
             ],
             [
                 'ul' => [
-                    'Clear the storm drain in front of your property and keep gutters flowing.',
-                    'Move belongings off garage floors.',
-                    'Know where your main water shutoff and electrical panel are.',
-                    'Sign up for San Mateo County emergency alerts.',
+                    'Boards cupping, with edges higher than the middle',
+                    'Crowning, with the middle higher',
+                    'Dark stains or gray spots',
+                    'Gaps or lifting boards',
+                    'A musty smell from below',
                 ],
             ],
             [
-                'p' => 'If water does get in, call right away. Storm water from outside is treated as contaminated, so porous materials it touched usually need to be removed, and everything else is cleaned and disinfected before drying.',
+                'h2' => 'How the drying works',
             ],
             [
-                'h2' => 'Fog, Hills and Slow Drying',
+                'p' => 'Floor mats seal to the surface and pull water up through the wood. Dehumidifiers keep the room air dry. In raised homes, the subfloor is also dried from the crawl space. Readings are taken every day.',
             ],
             [
-                'p' => 'Neighborhoods west of El Camino, especially Westborough, sit in the fog belt. The air is cool and damp much of the year. That means a wet wall or subfloor does not dry by itself, and mold can start sooner. Proper drying here relies on dehumidifiers and daily readings, not open windows. Homes on the sunny, eastern side of the city still benefit from the same measured approach, since hidden moisture behind walls and under floors behaves the same way.',
+                'h2' => 'What can be saved',
             ],
             [
-                'h2' => 'What to Do in the First Hour',
+                'ul' => [
+                    'Usually saved: solid oak caught early with clean water',
+                    'Sometimes saved: engineered hardwood, depending on the core',
+                    'Usually replaced: laminate, and any floor soaked by sewage or floodwater',
+                ],
             ],
             [
-                'p' => 'Shut off the main water valve if the source is a pipe or fixture.',
+                'h2' => 'Don\'t sand too soon',
             ],
             [
-                'p' => 'Turn off power to wet rooms if you can reach the panel safely.',
+                'p' => 'Boards often flatten as they dry. Sanding a floor that is still wet leaves it crowned later. Wait until readings match the rest of the house.',
             ],
             [
-                'p' => 'Move valuables, documents and electronics to a dry place.',
+                'h2' => 'Hardwood FAQs',
             ],
             [
-                'p' => 'Take photos and video before anything is moved.',
+                'faq' => [
+                    'q' => 'How long does hardwood take to dry?',
+                    'a' => [
+                        'Usually one to three weeks, depending on how wet it got and the subfloor.',
+                    ],
+                ],
             ],
             [
-                'p' => 'Keep children and pets away from sewage and floodwater.',
+                'faq' => [
+                    'q' => 'Will the floor go back to flat?',
+                    'a' => [
+                        'Often, if drying starts early. Some floors need a light sand and refinish after.',
+                    ],
+                ],
             ],
             [
-                'p' => 'Call (650) 822-6798.',
+                'faq' => [
+                    'q' => 'Can you match boards that have to be replaced?',
+                    'a' => [
+                        'Matching species and width is usually possible for oak strip floors.',
+                    ],
+                ],
             ],
             [
-                'h2' => 'How Much Does Water Damage Repair in South San Francisco Cost?',
+                'faq' => [
+                    'q' => 'Is it worse over a crawl space or a slab?',
+                    'a' => [
+                        'Over a crawl space, moisture can come from below too, so the crawl space is dried as well.',
+                    ],
+                ],
             ],
             [
                 'p' => [
-                    'text' => 'Water damage repair South San Francisco CA homeowners pay for depends on the size of the wet area, the type of water, how long drying takes, and what needs to be rebuilt. Clean water from a supply line caught early costs far less than sewage or floodwater that soaked through drywall and flooring. You get a written scope before major work begins. For typical ranges and the factors behind them, see the water damage cost guide.',
+                    'text' => 'Oak floor wet after a leak? Call (650) 822-6798 so drying starts before the boards cup. See also crawl space water damage and water damage restoration in San Bruno',
                     'links' => [
                         [
-                            'anchor' => 'water damage cost guide',
-                            'href' => '/resources/water-damage-restoration-cost-san-bruno',
-                            'pos' => 428,
+                            'anchor' => 'crawl space water damage',
+                            'href' => '/crawl-space-water-damage',
+                            'pos' => 97,
+                        ],
+                        [
+                            'anchor' => 'water damage restoration in San Bruno',
+                            'href' => '/',
+                            'pos' => 126,
                         ],
                     ],
                 ],
             ],
+        ],
+    ],
+    '/south-san-francisco-ca' => [
+        'type' => 'area',
+        'kind' => 'area',
+        'h1' => 'Water Damage Restoration in South San Francisco, CA 94080',
+        'eyebrow' => 'WATER DAMAGE RESTORATION • SOUTH SAN FRANCISCO, CALIFORNIA',
+        'meta' => [
+            'title' => 'Water Damage Restoration South San Francisco | 24/7',
+            'description' => 'Water damage restoration in South San Francisco, CA 94080. Burst pipes, Colma Creek flooding, sewer backups and mold. Call (650) 822-6798 any hour.',
+        ],
+        'quick_answer' => 'Most water damage in South San Francisco comes from aging pipes in post-war homes, sewer lateral backups, runoff on hillside streets and flooding near Colma Creek. Restoration means extracting the water, drying walls and floors to normal readings, and repairing what was removed. Call (650) 822-6798.',
+        'intro' => [
+            'A burst pipe in Westborough, storm water in a Sunshine Gardens garage, a sewer backup in an older house near Grand Avenue, or a sprinkler break in a lab east of 101. Our crews work all of 94080 from San Bruno, just to the south.',
+        ],
+        'trust' => [
+            'Homes, condos and biotech offices',
+            'Colma Creek storm response',
+            'Sewer lateral backups cleaned and disinfected',
+            'Records for owners, tenants and adjusters',
+        ],
+        'cta' => 'Help in South SF: (650) 822-6798',
+        'blocks' => [
             [
-                'h2' => 'Insurance and Documentation',
+                'h2' => 'Neighborhoods and their water problems',
             ],
             [
-                'p' => 'Most homeowners and commercial policies cover sudden water damage like a burst pipe. Outside flooding usually needs separate flood coverage, and sewer backups often need a specific endorsement. Every policy is different. The crew records photos, moisture readings, removed materials and the full scope of work so you have clear documentation to share with your adjuster.',
-            ],
-            [
-                'h2' => 'Frequently Asked Questions About Water Damage in South San Francisco',
-            ],
-            [
-                'faq' => [
-                    'q' => 'How fast can a crew reach my home in South San Francisco?',
-                    'a' => [
-                        'A crew is dispatched immediately after you call (650) 822-6798, at any hour. South San Francisco borders San Bruno, so crews are close by.',
-                    ],
+                'ul' => [
+                    'Westborough and Serra Highlands: hillside runoff and crawl spaces',
+                    'Sunshine Gardens, Buri Buri and Winston Manor: original galvanized pipes and garage flooding',
+                    'Downtown and Grand Avenue: old sewer laterals and drain backups',
+                    'Paradise Valley and Sign Hill: steep-street runoff',
+                    'Avalon Park and Country Club Park: slab and hidden leaks',
+                    'Near Colma Creek: street and creek flooding in big storms',
+                    'East of 101: offices, labs and warehouses',
                 ],
             ],
             [
-                'faq' => [
-                    'q' => 'Do you serve businesses east of 101?',
-                    'a' => [
-                        'Yes. Offices, labs, warehouses, hotels and restaurants across the commercial district are covered, with after-hours scheduling.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Do you handle sewage backups in older South San Francisco homes?',
-                    'a' => [
-                        'Yes. Sewage is cleaned up as Category 3 water, with protective gear, removal of contaminated materials and disinfection.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Can mold start quickly in South San Francisco homes?',
-                    'a' => [
-                        'Yes. In foggy neighborhoods like Westborough, mold can start within 24 to 72 hours on wet drywall and wood, so drying should begin right away.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'What ZIP codes do you cover?',
-                    'a' => [
-                        'All of South San Francisco, including 94080, plus neighboring San Bruno, Millbrae, Pacifica, Burlingame and Brisbane.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Do you work with condo HOAs and property managers?',
-                    'a' => [
-                        'Yes. The crew coordinates with owners, tenants, HOAs and property managers and shares the same records with everyone.',
-                    ],
-                ],
-            ],
-            [
-                'h2' => 'Nearby Areas We Also Serve',
+                'h2' => 'Services in South San Francisco',
             ],
             [
                 'p' => [
-                    'text' => 'If you live near the South San Francisco border, the same crews cover San Bruno, Brisbane, Pacifica and Millbrae.',
+                    'text' => 'Emergency water extraction , structural drying , burst pipes , sewage backups , storm flooding , crawl spaces , mold remediation and commercial water damage',
                     'links' => [
                         [
-                            'anchor' => 'San Bruno',
-                            'href' => '/',
+                            'anchor' => 'Emergency water extraction',
+                            'href' => '/emergency-water-extraction',
+                            'pos' => 0,
+                        ],
+                        [
+                            'anchor' => 'structural drying',
+                            'href' => '/structural-drying',
+                            'pos' => 29,
+                        ],
+                        [
+                            'anchor' => 'burst pipes',
+                            'href' => '/burst-pipe-water-damage',
+                            'pos' => 49,
+                        ],
+                        [
+                            'anchor' => 'sewage backups',
+                            'href' => '/sewage-backup-cleanup',
+                            'pos' => 63,
+                        ],
+                        [
+                            'anchor' => 'storm flooding',
+                            'href' => '/storm-flood-water-damage',
                             'pos' => 80,
                         ],
                         [
-                            'anchor' => 'Brisbane',
-                            'href' => '/brisbane-ca',
-                            'pos' => 135,
+                            'anchor' => 'crawl spaces',
+                            'href' => '/crawl-space-water-damage',
+                            'pos' => 97,
                         ],
                         [
-                            'anchor' => 'Pacifica',
-                            'href' => '/pacifica-ca',
-                            'pos' => 202,
+                            'anchor' => 'mold remediation',
+                            'href' => '/mold-remediation',
+                            'pos' => 112,
                         ],
                         [
-                            'anchor' => 'Millbrae',
-                            'href' => '/millbrae-ca',
-                            'pos' => 272,
+                            'anchor' => 'commercial water damage',
+                            'href' => '/commercial-water-damage',
+                            'pos' => 133,
                         ],
                     ],
                 ],
             ],
             [
-                'h2' => 'Apartments and Condos in South San Francisco',
+                'h2' => 'First hour after water gets in',
             ],
             [
-                'p' => 'South San Francisco has a growing number of apartment and condo buildings, from newer complexes near the BART and Caltrain stations to older buildings near downtown and along El Camino Real. In these buildings, a leak in one unit often shows up in the unit below or next door. The crew checks every unit that may be affected, dries each one, and keeps separate records for owners, tenants, HOAs and property managers. Responsibility usually follows the source of the leak and the building\'s governing documents.',
+                'ul' => [
+                    'Shut the main valve if a pipe or fixture is the source',
+                    'Turn off power to wet rooms if the panel is dry',
+                    'Move valuables and photograph everything',
+                    'Keep kids and pets away from sewage or floodwater',
+                    'Call (650) 822-6798',
+                ],
             ],
             [
-                'h2' => 'Older Sewer Laterals in South San Francisco Homes',
+                'h2' => 'South San Francisco FAQs',
             ],
             [
-                'p' => 'Many South San Francisco homes were built in the decades after World War II, and their sewer laterals are now 60 or more years old. Clay and cast iron laterals crack, sag and let roots in, especially under mature trees. The result is slow drains, gurgling toilets and, eventually, sewage coming up through the lowest drain in the house. If you notice those warning signs, have the line inspected with a camera before it backs up. If sewage has already come into the home, it needs Category 3 cleanup with full protective gear and disinfection.',
+                'faq' => [
+                    'q' => 'Do you cover all of 94080?',
+                    'a' => [
+                        'Yes, from Westborough to the business parks east of 101.',
+                    ],
+                ],
             ],
             [
-                'h2' => 'Call for Water Damage Restoration in South San Francisco Now',
+                'faq' => [
+                    'q' => 'Does Colma Creek flooding count as flood damage?',
+                    'a' => [
+                        'Yes. Creek and street water is Category 3, so it is cleaned and disinfected, and it usually needs flood coverage.',
+                    ],
+                ],
             ],
             [
-                'p' => 'Water spreads further every hour it sits. For water damage restoration in South San Francisco, from a single leak to a whole-floor flood, call (650) 822-6798. A crew is dispatched immediately anywhere in 94080.',
+                'faq' => [
+                    'q' => 'Can you work in labs and offices after hours?',
+                    'a' => [
+                        'Yes. Work is planned around your operations.',
+                    ],
+                ],
+            ],
+            [
+                'faq' => [
+                    'q' => 'Who is responsible for a sewer lateral backup?',
+                    'a' => [
+                        'The private lateral from the house to the main is usually the owner\'s.',
+                    ],
+                ],
+            ],
+            [
+                'p' => [
+                    'text' => 'Water damage in South San Francisco? Call (650) 822-6798 and a crew from next door in San Bruno heads over now. See also water damage restoration in San Bruno',
+                    'links' => [
+                        [
+                            'anchor' => 'water damage restoration in San Bruno',
+                            'href' => '/',
+                            'pos' => 121,
+                        ],
+                    ],
+                ],
             ],
         ],
-        'eyebrow' => 'WATER DAMAGE RESTORATION • SOUTH SAN FRANCISCO, CALIFORNIA',
     ],
     '/millbrae-ca' => [
         'type' => 'area',
         'kind' => 'area',
-        'h1' => 'Emergency Water Damage Restoration in Millbrae, CA 94030',
+        'h1' => 'Water Damage Restoration in Millbrae, CA 94030',
+        'eyebrow' => 'WATER DAMAGE RESTORATION • MILLBRAE, CALIFORNIA',
         'meta' => [
-            'title' => 'Emergency Water Damage Restoration Millbrae, CA 94030 | 24/7',
-            'description' => 'Emergency water damage restoration in Millbrae, CA 94030. Leaks, floods, sewage and mold. Call (650) 822-6798 and get help now.',
+            'title' => 'Water Damage Restoration Millbrae, CA 94030 | 24/7',
+            'description' => 'Water damage restoration in Millbrae, CA 94030. Hillside garages, crawl spaces, condo leaks near the station and sewer backups. Call (650) 822-6798.',
         ],
+        'quick_answer' => 'When water damage hits a Millbrae home, shut the main valve, cut power to wet rooms if it is safe, move valuables, take photos and call (650) 822-6798. The crew extracts the water and dries the house with daily readings. Hillside homes, older homes near Broadway and condos by the station each tend to have their own kind of leak.',
+        'intro' => [
+            'A supply line bursting in a Millbrae Highlands kitchen, runoff in a downhill garage off Magnolia Avenue, water from the unit above in a condo near the station. Millbrae sits right next to San Bruno, so a crew is close.',
+        ],
+        'trust' => [
+            'Millbrae Highlands to the bayside flats',
+            'Condo and HOA records',
+            'Hillside crawl space drying',
+            'Businesses on El Camino Real and Broadway',
+        ],
+        'cta' => 'Millbrae Water Damage: (650) 822-6798',
         'blocks' => [
             [
-                'p' => 'A supply line bursts in a Millbrae Highlands kitchen. Runoff floods a downhill garage off Magnolia Avenue. Water from the unit above soaks a condo ceiling near the station. Our water damage restoration Millbrae crews handle extraction, drying, sewage cleanup, mold and repairs anywhere in 94030. Call now and a crew is dispatched immediately.',
+                'h2' => 'What we see by home type',
             ],
             [
-                'h2' => 'What should Millbrae homeowners do first when water damage hits?',
+                'p' => 'Hillside ranches in Millbrae Highlands, Mills Estate and Green Hills: water in crawl spaces after storms, flooded garages, roof leaks and burst galvanized pipes.',
             ],
             [
-                'p' => 'Shut off the main water valve, cut power to wet rooms if safe, move valuables, photograph the damage, then call (650) 822-6798 so extraction and drying start right away.',
-            ],
-            [
-                'p' => 'Millbrae is compact, but it is not flat. The city rises from the Bayside flats near SFO and El Camino Real up through steep hillside neighborhoods toward I-280. That slope shapes almost every water damage call here. Uphill homes deal with crawl spaces, roof leaks and fog. Downhill homes and lower-level rooms catch storm runoff. Older homes near Broadway and the downtown core deal with aging pipes and sewer laterals. And the growing number of condos and apartments around Millbrae Station bring unit-to-unit leaks into the mix.',
-            ],
-            [
-                'h2' => 'Water Damage by Home Type in Millbrae',
-            ],
-            [
-                'h3' => 'Hillside Ranches in Millbrae Highlands, Mills Estate and Green Hills',
-            ],
-            [
-                'p' => 'Many homes in the western hills were built in the 1950s and 1960s on sloped lots, often over crawl spaces and with garages tucked below the main floor. After heavy rain, water runs downhill under the house or into the garage. Fog drifting over from the coast keeps these homes damp, so drying takes longer and mold can start sooner.',
-            ],
-            [
-                'p' => 'What the crew sees most often:',
-            ],
-            [
-                'ul' => [
-                    'Water pooling in crawl spaces after storms',
-                    'Flooded garages and lower-level bonus rooms',
-                    'Roof leaks during wind-driven rain',
-                    'Burst galvanized pipes in original plumbing',
-                ],
-            ],
-            [
-                'h3' => 'Older Homes Near Broadway, Downtown and Marino Vista Park',
-            ],
-            [
-                'p' => 'Closer to El Camino and the downtown blocks along Broadway, homes are older and flatter, with original oak floors and decades-old sewer laterals. Root intrusion into laterals is a leading cause of sewage backups here, and hidden leaks under floors often go unnoticed until boards start to cup.',
-            ],
-            [
-                'p' => 'What the crew sees most often:',
-            ],
-            [
-                'ul' => [
-                    'Sewer backups through floor drains and ground-floor toilets',
-                    'Slab and hidden leaks under hardwood',
-                    'Water heater failures in garages',
-                    'Ceiling stains from bathrooms above',
-                ],
-            ],
-            [
-                'h3' => 'Condos and Apartments Near Millbrae Station',
-            ],
-            [
-                'p' => 'The area around Millbrae Station, where BART and Caltrain meet, has seen new multi-unit buildings alongside older apartment complexes. Leaks in these buildings rarely stay in one unit. Water travels through ceilings, shared walls and pipe chases, so several units may need drying at once.',
-            ],
-            [
-                'p' => 'What the crew sees most often:',
-            ],
-            [
-                'ul' => [
-                    'Unit-to-unit leaks from washers, dishwashers and toilets',
-                    'Water heater closets leaking into hallways and units below',
-                    'Sprinkler and pipe failures in common areas',
-                ],
-            ],
-            [
-                'h3' => 'Businesses Along El Camino Real, Broadway and Millbrae Avenue',
-            ],
-            [
-                'p' => 'Restaurants, shops, offices and hotels close to SFO need water damage handled without long closures. The crew dries in sections and schedules work after hours when needed.',
-            ],
-            [
-                'h2' => 'Our Water Damage Restoration Services in Millbrae',
-            ],
-            [
-                'p' => 'Every water damage service is available across Millbrae 94030.',
+                'p' => 'Older homes near Broadway, downtown and Marino Vista Park: sewer backups through floor drains, slab leaks under hardwood, water heater failures and ceiling stains from bathrooms above.',
             ],
             [
                 'p' => [
-                    'text' => 'Emergency water extraction in Millbrae: standing water removed from floors, carpet, garages and crawl spaces.',
+                    'text' => 'Condos near Millbrae Station: unit-to-unit leaks, water heater closets and common-area pipe breaks. See condo water damage',
                     'links' => [
                         [
-                            'anchor' => 'Emergency water extraction in Millbrae',
+                            'anchor' => 'condo water damage',
+                            'href' => '/condo-water-damage',
+                            'pos' => 104,
+                        ],
+                    ],
+                ],
+            ],
+            [
+                'h2' => 'Services in Millbrae',
+            ],
+            [
+                'p' => [
+                    'text' => 'Emergency water extraction , burst pipes , sewage backups , storm flooding , crawl spaces and mold remediation',
+                    'links' => [
+                        [
+                            'anchor' => 'Emergency water extraction',
                             'href' => '/emergency-water-extraction',
-                            'pos' => 39,
+                            'pos' => 0,
                         ],
-                    ],
-                ],
-            ],
-            [
-                'p' => [
-                    'text' => 'Structural drying in Millbrae: air movers, dehumidifiers and daily moisture readings.',
-                    'links' => [
                         [
-                            'anchor' => 'Structural drying in Millbrae',
-                            'href' => '/structural-drying',
-                            'pos' => 30,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'p' => [
-                    'text' => 'Burst pipe cleanup in Millbrae: fast extraction and drying after a supply line fails.',
-                    'links' => [
-                        [
-                            'anchor' => 'Burst pipe cleanup in Millbrae',
+                            'anchor' => 'burst pipes',
                             'href' => '/burst-pipe-water-damage',
-                            'pos' => 31,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'p' => [
-                    'text' => 'Sewage backup cleanup in Millbrae: Category 3 cleanup and disinfection.',
-                    'links' => [
-                        [
-                            'anchor' => 'Sewage backup cleanup in Millbrae',
-                            'href' => '/sewage-backup-cleanup',
-                            'pos' => 34,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'p' => [
-                    'text' => 'Crawl space water damage in Millbrae: pump-out and drying under raised hillside homes.',
-                    'links' => [
-                        [
-                            'anchor' => 'Crawl space water damage in Millbrae',
-                            'href' => '/crawl-space-water-damage',
-                            'pos' => 37,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'p' => [
-                    'text' => 'Storm and flood damage in Millbrae: runoff and street water cleanup.',
-                    'links' => [
-                        [
-                            'anchor' => 'Storm and flood damage in Millbrae',
-                            'href' => '/storm-flood-water-damage',
-                            'pos' => 35,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'p' => [
-                    'text' => 'Flooded garage and in-law unit cleanup in Millbrae: downhill garages and lower-level units.',
-                    'links' => [
-                        [
-                            'anchor' => 'Flooded garage and in-law unit cleanup in Millbrae',
-                            'href' => '/garage-in-law-unit-flooding',
-                            'pos' => 51,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'p' => [
-                    'text' => 'Ceiling and roof leak damage in Millbrae: wet ceilings, attics and insulation.',
-                    'links' => [
-                        [
-                            'anchor' => 'Ceiling and roof leak damage in Millbrae',
-                            'href' => '/roof-leak-ceiling-water-damage',
-                            'pos' => 41,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'p' => [
-                    'text' => 'Slab and hidden leak damage in Millbrae: leaks under floors and inside walls.',
-                    'links' => [
-                        [
-                            'anchor' => 'Slab and hidden leak damage in Millbrae',
-                            'href' => '/slab-leak-hidden-leak-water-damage',
-                            'pos' => 40,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'p' => [
-                    'text' => 'Water heater and appliance leaks in Millbrae: tanks, washers, dishwashers and fridges.',
-                    'links' => [
-                        [
-                            'anchor' => 'Water heater and appliance leaks in Millbrae',
-                            'href' => '/water-heater-appliance-leak',
-                            'pos' => 45,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'p' => [
-                    'text' => 'Mold remediation in Millbrae: containment, removal and moisture control.',
-                    'links' => [
-                        [
-                            'anchor' => 'Mold remediation in Millbrae',
-                            'href' => '/mold-remediation',
                             'pos' => 29,
                         ],
-                    ],
-                ],
-            ],
-            [
-                'p' => [
-                    'text' => 'Condo water damage in Millbrae: multi-unit leaks with records for HOAs.',
-                    'links' => [
                         [
-                            'anchor' => 'Condo water damage in Millbrae',
-                            'href' => '/condo-water-damage',
-                            'pos' => 31,
+                            'anchor' => 'sewage backups',
+                            'href' => '/sewage-backup-cleanup',
+                            'pos' => 43,
+                        ],
+                        [
+                            'anchor' => 'storm flooding',
+                            'href' => '/storm-flood-water-damage',
+                            'pos' => 60,
+                        ],
+                        [
+                            'anchor' => 'crawl spaces',
+                            'href' => '/crawl-space-water-damage',
+                            'pos' => 77,
+                        ],
+                        [
+                            'anchor' => 'mold remediation',
+                            'href' => '/mold-remediation',
+                            'pos' => 94,
                         ],
                     ],
                 ],
             ],
             [
-                'p' => [
-                    'text' => 'Commercial water damage in Millbrae: restaurants, shops, offices and hotels.',
-                    'links' => [
-                        [
-                            'anchor' => 'Commercial water damage in Millbrae',
-                            'href' => '/commercial-water-damage',
-                            'pos' => 36,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'p' => [
-                    'text' => 'Hardwood floor drying in Millbrae: original oak floors saved with drying mats.',
-                    'links' => [
-                        [
-                            'anchor' => 'Hardwood floor drying in Millbrae',
-                            'href' => '/hardwood-floor-water-damage',
-                            'pos' => 34,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h2' => 'Hillside Home Water Damage: Why Slope Matters',
-            ],
-            [
-                'p' => 'Hillside home water damage behaves differently from water damage on flat ground. On a slope, water does not just sit; it moves. During a storm, rain soaks the soil uphill, then flows underground toward your foundation and into the crawl space or garage. Gutters that overflow dump water right next to the foundation. Driveways that slope toward the house funnel street water straight to the garage door.',
-            ],
-            [
-                'p' => 'That is why a Millbrae hillside home can stay dry for years, then flood during a storm that saturates the ground over several days. Once water gets under a raised floor, the soil there can stay wet for weeks, feeding humidity and mold into the home above. Quick pump-out and mechanical drying under the house make a big difference.',
-            ],
-            [
-                'p' => 'Simple fixes that help after the dry-out:',
+                'h2' => 'Before the rainy season',
             ],
             [
                 'ul' => [
-                    'Extend downspouts several feet away from the foundation.',
-                    'Add a trench drain at the bottom of a sloped driveway.',
-                    'Keep crawl space vents and foundation drains clear.',
-                    'Install a sump pump with battery backup if your crawl space floods repeatedly.',
+                    'Clean gutters and downspouts',
+                    'Check the roof for loose shingles',
+                    'Clear the storm drain in front of your home',
+                    'Keep garage items on shelves',
+                    'Add a trench drain at the bottom of a sloped driveway',
                 ],
             ],
             [
-                'h2' => 'Water Damage Repair in Millbrae, CA: Our Process',
-            ],
-            [
-                'p' => 'Water damage repair Millbrae CA homeowners can count on follows the same clear steps on every job:',
-            ],
-            [
-                'h3' => '1. Call and Dispatch',
-            ],
-            [
-                'p' => 'You call (650) 822-6798, describe the problem, and a crew is dispatched immediately.',
-            ],
-            [
-                'h3' => '2. Make It Safe',
-            ],
-            [
-                'p' => 'The source is stopped, power to wet areas is shut off, and hazards are checked.',
-            ],
-            [
-                'h3' => '3. Map the Moisture',
-            ],
-            [
-                'p' => 'Meters and thermal cameras show how far water spread into walls, floors and ceilings.',
-            ],
-            [
-                'h3' => '4. Remove the Water',
-            ],
-            [
-                'p' => 'Standing water is extracted from floors, carpet, garages and crawl spaces. This is the water removal Millbrae families need first, before anything else.',
-            ],
-            [
-                'h3' => '5. Remove What Cannot Be Saved',
-            ],
-            [
-                'p' => 'Wet pad, swollen baseboards, soaked insulation and contaminated materials come out.',
-            ],
-            [
-                'h3' => '6. Dry and Treat',
-            ],
-            [
-                'p' => 'Dehumidifiers and air movers run until readings reach normal levels. Surfaces are treated to prevent mold.',
-            ],
-            [
-                'h3' => '7. Repair',
-            ],
-            [
-                'p' => 'Drywall, flooring and finishes are restored.',
-            ],
-            [
-                'h2' => 'Rainy Season in Millbrae',
-            ],
-            [
-                'p' => 'Most water damage calls in Millbrae come between November and March, when Pacific storms bring days of rain and strong winds. Water removal Millbrae residents need during this season usually involves garages, crawl spaces and roof leaks. A few things to do before the rain:',
-            ],
-            [
-                'ul' => [
-                    'Clean gutters and downspouts.',
-                    'Check the roof for loose or missing shingles.',
-                    'Make sure the storm drain in front of your house is clear.',
-                    'Keep belongings in garages on shelves, not on the floor.',
-                    'Know where your main water shutoff is.',
-                ],
-            ],
-            [
-                'h2' => 'Condos, HOAs and Rentals in Millbrae',
-            ],
-            [
-                'p' => 'In a Millbrae condo, a leak upstairs can affect your unit, the hallway and the unit below. Who pays depends on where the leak started and your HOA\'s CC&Rs. Generally, the unit owner covers their interior, and the HOA covers common elements like the roof and shared pipes. The crew does not decide responsibility, but it keeps separate photos and moisture logs for each affected unit so owners, tenants, the HOA and insurance companies can sort it out.',
-            ],
-            [
-                'p' => 'For landlords with rentals, quick drying protects the building and helps tenants get back to normal faster.',
-            ],
-            [
-                'h2' => 'Frequently Asked Questions About Water Damage in Millbrae',
+                'h2' => 'Millbrae FAQs',
             ],
             [
                 'faq' => [
-                    'q' => 'Do you serve all of Millbrae?',
+                    'q' => 'How fast can a crew reach Millbrae?',
                     'a' => [
-                        'Yes. Every Millbrae neighborhood in 94030 is covered, from the Bayside flats to the hillside streets near I-280.',
+                        'Millbrae borders San Bruno, so a crew leaves as soon as you call.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'How quickly can a crew arrive in Millbrae?',
+                    'q' => 'Do you work with Millbrae HOAs?',
                     'a' => [
-                        'A crew is dispatched immediately after your call. Millbrae borders San Bruno, so crews are nearby.',
+                        'Yes. Owners, tenants and the HOA get the same records.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'Why does my hillside home\'s crawl space flood?',
+                    'q' => 'Why does my hillside home get water underneath?',
                     'a' => [
-                        'Rain soaks the slope above your home and flows underground toward the foundation. Without good drainage, it collects under the house.',
+                        'Runoff from the slope above flows under raised floors and collects on the soil.',
                     ],
                 ],
             ],
             [
                 'faq' => [
-                    'q' => 'Can my original hardwood floors be saved?',
+                    'q' => 'Do you handle businesses near SFO?',
                     'a' => [
-                        'Often, yes, if drying starts quickly. Specialized mats pull water out of the boards before they cup.',
+                        'Yes, hotels, offices and shops, with after-hours work.',
                     ],
                 ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Do you work with condo HOAs?',
-                    'a' => [
-                        'Yes. Records are kept separately for each unit so HOAs and owners have clear documentation.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Is mold a risk after water damage in Millbrae?',
-                    'a' => [
-                        'Yes. Hillside homes that get coastal fog stay damp, so mold can start within a few days if materials are not dried properly.',
-                    ],
-                ],
-            ],
-            [
-                'h2' => 'Common Water Damage Calls in Millbrae by Season',
-            ],
-            [
-                'h3' => 'Winter Storm Season',
-            ],
-            [
-                'p' => 'November through March brings most calls: flooded garages, crawl space water, roof leaks and storm drain backups.',
-            ],
-            [
-                'h3' => 'Spring and Early Summer',
-            ],
-            [
-                'p' => 'As the ground dries, slow leaks that started in winter show up as stains, musty smells and mold.',
-            ],
-            [
-                'h3' => 'Summer Fog Season',
-            ],
-            [
-                'p' => 'Foggy months on the western side of town keep homes damp. Bathroom and closet mold calls increase.',
-            ],
-            [
-                'h3' => 'Year-Round',
-            ],
-            [
-                'p' => 'Burst pipes, water heater failures, appliance leaks and unit-to-unit condo leaks happen in every season.',
-            ],
-            [
-                'h2' => 'Protecting Older Plumbing in Millbrae Homes',
-            ],
-            [
-                'p' => 'Many Millbrae homes still have some original galvanized pipe. Low water pressure, rusty water and repeated small leaks are signs it is wearing out. A plumber can tell you how much original pipe remains and whether replacing sections now could prevent a burst later.',
-            ],
-            [
-                'h2' => 'Water Damage in Millbrae Businesses Near SFO',
-            ],
-            [
-                'p' => 'Hotels, restaurants and offices near SFO and along El Camino Real and Millbrae Avenue serve travelers and commuters around the clock. A water loss in one of these spaces affects guests, staff and revenue right away. The crew can section off wet areas, schedule work overnight, and keep room-by-room or area-by-area moisture logs so each space can reopen as soon as it is dry.',
-            ],
-            [
-                'h2' => 'Nearby Cities We Serve',
             ],
             [
                 'p' => [
-                    'text' => 'The same crews also cover San Bruno, Burlingame, South San Francisco and Pacifica.',
+                    'text' => 'Millbrae home or condo taking on water? Call (650) 822-6798 and a San Bruno crew heads straight over. See also water damage restoration in San Bruno',
                     'links' => [
                         [
-                            'anchor' => 'San Bruno',
+                            'anchor' => 'water damage restoration in San Bruno',
                             'href' => '/',
-                            'pos' => 36,
-                        ],
-                        [
-                            'anchor' => 'Burlingame',
-                            'href' => '/burlingame-ca',
-                            'pos' => 93,
-                        ],
-                        [
-                            'anchor' => 'South San Francisco',
-                            'href' => '/south-san-francisco-ca',
-                            'pos' => 173,
-                        ],
-                        [
-                            'anchor' => 'Pacifica',
-                            'href' => '/pacifica-ca',
-                            'pos' => 254,
+                            'pos' => 111,
                         ],
                     ],
                 ],
-            ],
-            [
-                'h2' => 'Millbrae Homes Near SFO and the Bayside Flats',
-            ],
-            [
-                'p' => 'The eastern side of Millbrae, closer to the Bay and SFO, is flatter and lower than the hills. Homes and businesses here deal with a different set of problems than hillside properties: storm drains that back up during heavy rain, slab leaks under older homes, and sewer laterals that have been in the ground for decades. Garages and ground-floor rooms are the first to take on water when storm drains cannot keep up. Keeping the storm drain in front of your home clear before big storms is one of the simplest ways to protect these properties.',
-            ],
-            [
-                'h2' => 'Past Water Damage and Selling a Millbrae Home',
-            ],
-            [
-                'p' => 'Buyers and inspectors look closely for signs of past water damage: stains on ceilings, warped floors, musty crawl spaces and patched drywall. If your home had a water loss, the drying records, moisture readings and photos from the cleanup are valuable. They show the damage was handled properly and dried to normal levels, which can make conversations with buyers and inspectors much easier. Keep a copy with your home records.',
-            ],
-            [
-                'h2' => 'Mold in Millbrae\'s Western Hills',
-            ],
-            [
-                'p' => [
-                    'text' => 'Fog drifting over the hills from the coast keeps western Millbrae cooler and damper than the Bayside flats. Closets on exterior walls, bathrooms with weak fans and crawl spaces under raised homes are the most common places for mold. Running a dehumidifier in damp rooms, keeping bathroom fans on longer and checking the crawl space after storms all help. After any leak, fast mechanical drying is the best protection. See the fog and mold prevention guide.',
-                    'links' => [
-                        [
-                            'anchor' => 'fog and mold prevention guide',
-                            'href' => '/resources/peninsula-fog-mold-prevention',
-                            'pos' => 456,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h2' => 'Call for Water Damage Restoration in Millbrae',
-            ],
-            [
-                'p' => 'Whether it is a burst pipe, a flooded garage or a condo leak, call (650) 822-6798 for water damage restoration in Millbrae. A crew is dispatched immediately anywhere in 94030, day or night, and Millbrae water damage restoration starts with a clear plan.',
             ],
         ],
-        'eyebrow' => 'WATER DAMAGE RESTORATION • MILLBRAE, CALIFORNIA',
     ],
     '/pacifica-ca' => [
         'type' => 'area',
         'kind' => 'area',
-        'h1' => 'Rapid Water Damage Restoration in Pacifica, CA 94044',
+        'h1' => 'Water Damage Restoration in Pacifica, CA 94044',
         'meta' => [
-            'title' => 'Rapid Water Damage Restoration Pacifica, CA 94044 | 24/7',
-            'description' => 'Rapid water damage restoration in Pacifica, CA 94044. Floods, leaks, crawl spaces and mold. Call (650) 822-6798 for help now.',
+            'title' => 'Water Damage Restoration Pacifica, CA 94044 | 24/7',
+            'description' => 'Water damage restoration in Pacifica, CA 94044. Storm water, crawl spaces, burst pipes and coastal mold in Linda Mar, Sharp Park and Vallemar. (650) 822-6798.',
         ],
+        'quick_answer' => 'Water damage restoration in Pacifica means fast extraction and dehumidifier drying, because ocean fog keeps wet materials damp and mold can start in one to three days.',
+        'trust' => [
+            'Linda Mar to Pedro Point',
+            'Coastal mold control',
+            'Crawl space and garage pump-outs',
+            'Records for vacation rental owners',
+        ],
+        'closing_cta' => 'Water in your Pacifica home? Call (650) 822-6798 and a crew comes over the hill from San Bruno to start drying.',
         'blocks' => [
             [
                 'p' => 'On the coast, water damage and mold travel together. A storm pushes water under a Linda Mar door, a crawl space in Vallemar fills after days of rain, a pipe bursts in a Sharp Park bungalow and the salty, foggy air keeps everything wet. Our water damage restoration Pacifica crews extract, dry, sanitize and repair across 94044. Call now and a crew is dispatched immediately.',
@@ -6507,484 +4599,185 @@ $PAGE_CONTENT = [
     '/burlingame-ca' => [
         'type' => 'area',
         'kind' => 'area',
-        'h1' => 'Professional Water Damage Restoration in Burlingame, CA 94010',
+        'h1' => 'Water Damage Restoration in Burlingame, CA 94010',
+        'eyebrow' => 'WATER DAMAGE RESTORATION • BURLINGAME, CALIFORNIA',
         'meta' => [
-            'title' => 'Professional Water Damage Restoration Burlingame, CA 94010',
-            'description' => 'Water damage restoration in Burlingame, CA 94010 for older homes, basements and businesses. Call (650) 822-6798 for 24/7 help.',
+            'title' => 'Water Damage Restoration Burlingame, CA | Basements',
+            'description' => 'Water damage restoration in Burlingame, CA 94010. Basement flooding, plaster walls and original floors dried with care. Call (650) 822-6798 any hour.',
         ],
+        'quick_answer' => 'Many early-1900s Burlingame homes have basements that take on groundwater and runoff in long storms. Water damage restoration here means pumping out the basement, drying plaster and original hardwood slowly so they aren\'t damaged, and fixing sewer and drain backups. Call (650) 822-6798.',
+        'intro' => [
+            'A basement filling during a week of rain, a pipe failing inside an Easton Addition wall, a leak above a shop on Burlingame Avenue. Burlingame\'s older homes need careful drying, because plaster, old-growth wood and original oak react differently from new drywall.',
+        ],
+        'trust' => [
+            'Basement pump-out and drying',
+            'Plaster and original hardwood dried gently',
+            'Downtown shops and Bayfront hotels',
+            'Crew comes from next door in San Bruno',
+        ],
+        'cta' => 'Call (650) 822-6798 for Burlingame',
         'blocks' => [
             [
-                'p' => 'A basement taking on water during a long storm. A pipe giving out inside the wall of an Easton Addition home. A leak above a shop on Burlingame Avenue. Our water damage restoration Burlingame crews extract, dry, sanitize and repair across 94010, with extra care for older homes and original finishes. Call now and a crew is dispatched immediately.',
-            ],
-            [
-                'h2' => 'Do older Burlingame homes with basements flood during storms?',
-            ],
-            [
-                'p' => 'Yes. Many early-1900s Burlingame homes have basements or partial basements that take on groundwater and runoff during long storms, especially on low lots and near small creeks.',
-            ],
-            [
-                'p' => 'Burlingame grew up earlier than most of the Peninsula. Many homes in neighborhoods like Easton Addition, Burlingame Park and around Washington Park were built in the 1910s through the 1940s, often with basements, original oak floors, plaster walls and plumbing that has been patched over the decades. Those features give the city its character, and they also shape how water damage happens and how it has to be dried.',
-            ],
-            [
-                'h2' => 'Why Older Burlingame Homes Need a Different Approach',
-            ],
-            [
-                'h3' => 'Basements and Below-Grade Rooms',
-            ],
-            [
-                'p' => 'Basements sit below the surrounding soil. When the ground is saturated after days of rain, groundwater pushes through foundation walls, floor cracks and the joint where the floor meets the wall. Basements with laundry rooms, workshops or finished living space can lose flooring, drywall and stored belongings. Basement flooding Burlingame homeowners see most often happens late in the rainy season, after the soil has been soaking for weeks.',
-            ],
-            [
-                'h3' => 'Plaster Walls',
-            ],
-            [
-                'p' => 'Plaster and lath walls hold water differently than drywall. They can dry well if handled carefully, but they can also lose their bond and crack. The crew dries plaster slowly and checks it before any repair decision.',
-            ],
-            [
-                'h3' => 'Original Hardwood Floors',
-            ],
-            [
-                'p' => [
-                    'text' => 'Old-growth oak and fir floors are worth saving. Caught early, they can usually be dried in place with floor mats before they cup or buckle. See hardwood floor water damage.',
-                    'links' => [
-                        [
-                            'anchor' => 'hardwood floor water damage',
-                            'href' => '/hardwood-floor-water-damage',
-                            'pos' => 172,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Aging Plumbing and Sewer Laterals',
-            ],
-            [
-                'p' => 'Galvanized supply lines, cast iron drains and clay sewer laterals are common in older homes. Roots and corrosion lead to leaks and sewage backups, often into basements first.',
-            ],
-            [
-                'h3' => 'Large Trees',
-            ],
-            [
-                'p' => 'Burlingame\'s mature street trees are a big part of the city, but their roots can crack sewer laterals and foundation drains, and falling limbs can damage roofs during storms.',
-            ],
-            [
-                'h2' => 'Older Home Basement Flooding: What to Do',
-            ],
-            [
-                'p' => 'Older home basement flooding needs a careful response:',
+                'h2' => 'Why older Burlingame homes need a different approach',
             ],
             [
                 'ul' => [
-                    'Stay out of the basement if water is near outlets, the electrical panel, the furnace or the water heater',
-                    'If it is safe, shut off power to the basement at the breaker',
-                    'Move belongings off the floor and away from walls',
-                    'Do not pump out a deeply flooded basement too fast if the soil outside is still saturated, because pressure from the outside can damage walls',
+                    'Basements and below-grade rooms that take on groundwater',
+                    'Plaster walls that hold water longer than drywall',
+                    'Original oak floors worth saving',
+                    'Old cast iron and clay sewer laterals',
+                    'Large street trees whose roots crack laterals and clog gutters',
+                ],
+            ],
+            [
+                'h2' => 'Basement flooding: what to do',
+            ],
+            [
+                'ul' => [
+                    'Shut off power to the basement if it is safe',
+                    'Move belongings off the floor',
                     'Photograph everything',
                     'Call (650) 822-6798',
                 ],
             ],
             [
-                'p' => 'The crew pumps water out at a safe rate, removes wet materials, cleans and disinfects, and dries the space with dehumidifiers and air movers. Afterward, you get practical advice on drainage, sump pumps and sealing to reduce the chance of it happening again.',
-            ],
-            [
-                'h2' => 'Water Damage Repair in Burlingame, CA for Every Type of Loss',
-            ],
-            [
-                'p' => 'Water damage repair Burlingame CA homes and businesses need covers far more than basements. Every service is available across 94010:',
-            ],
-            [
-                'h3' => 'Emergency Water Extraction in Burlingame',
-            ],
-            [
-                'p' => [
-                    'text' => 'Standing water removed from floors, basements and garages. See emergency water extraction.',
-                    'links' => [
-                        [
-                            'anchor' => 'emergency water extraction',
-                            'href' => '/emergency-water-extraction',
-                            'pos' => 90,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Structural Drying in Burlingame',
-            ],
-            [
-                'p' => [
-                    'text' => 'Controlled drying with daily readings, gentle enough for plaster and old wood. See structural drying.',
-                    'links' => [
-                        [
-                            'anchor' => 'structural drying',
-                            'href' => '/structural-drying',
-                            'pos' => 101,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Burst Pipe Cleanup in Burlingame',
-            ],
-            [
-                'p' => [
-                    'text' => 'Old supply lines that fail inside walls and under floors. See burst pipe water damage.',
-                    'links' => [
-                        [
-                            'anchor' => 'burst pipe water damage',
-                            'href' => '/burst-pipe-water-damage',
-                            'pos' => 86,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Sewage Backup Cleanup in Burlingame',
-            ],
-            [
-                'p' => [
-                    'text' => 'Root-damaged laterals and basement drain backups. See sewage backup cleanup.',
-                    'links' => [
-                        [
-                            'anchor' => 'sewage backup cleanup',
-                            'href' => '/sewage-backup-cleanup',
-                            'pos' => 76,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Storm and Flood Cleanup in Burlingame',
-            ],
-            [
-                'p' => [
-                    'text' => 'Groundwater, runoff and creek-related flooding. See storm and flood damage.',
-                    'links' => [
-                        [
-                            'anchor' => 'storm and flood damage',
-                            'href' => '/storm-flood-water-damage',
-                            'pos' => 75,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Crawl Space Water Damage in Burlingame',
-            ],
-            [
-                'p' => [
-                    'text' => 'Water under raised homes in Burlingame Hills and other sloped areas. See crawl space water damage.',
-                    'links' => [
-                        [
-                            'anchor' => 'crawl space water damage',
-                            'href' => '/crawl-space-water-damage',
-                            'pos' => 98,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Flooded Garage Cleanup in Burlingame',
-            ],
-            [
-                'p' => [
-                    'text' => 'Detached and attached garages, plus converted spaces. See flooded garage cleanup.',
-                    'links' => [
-                        [
-                            'anchor' => 'flooded garage cleanup',
-                            'href' => '/garage-in-law-unit-flooding',
-                            'pos' => 81,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Ceiling and Roof Leak Damage in Burlingame',
-            ],
-            [
-                'p' => [
-                    'text' => 'Storm leaks and bathrooms above. See ceiling water damage.',
-                    'links' => [
-                        [
-                            'anchor' => 'ceiling water damage',
-                            'href' => '/roof-leak-ceiling-water-damage',
-                            'pos' => 58,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Slab and Hidden Leaks in Burlingame',
-            ],
-            [
-                'p' => [
-                    'text' => 'Leaks inside walls and under floors. See slab leak water damage.',
-                    'links' => [
-                        [
-                            'anchor' => 'slab leak water damage',
-                            'href' => '/slab-leak-hidden-leak-water-damage',
-                            'pos' => 64,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Water Heater and Appliance Leaks in Burlingame',
-            ],
-            [
-                'p' => [
-                    'text' => 'Basement and garage water heaters, washers and dishwashers. See water heater leak cleanup.',
-                    'links' => [
-                        [
-                            'anchor' => 'water heater leak cleanup',
-                            'href' => '/water-heater-appliance-leak',
-                            'pos' => 90,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Mold Remediation in Burlingame',
-            ],
-            [
-                'p' => [
-                    'text' => 'Basements and older homes where moisture lingers. See mold remediation.',
-                    'links' => [
-                        [
-                            'anchor' => 'mold remediation',
-                            'href' => '/mold-remediation',
-                            'pos' => 71,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Condo Water Damage in Burlingame',
-            ],
-            [
-                'p' => [
-                    'text' => 'Apartment and condo buildings near downtown and El Camino. See condo water damage.',
-                    'links' => [
-                        [
-                            'anchor' => 'condo water damage',
-                            'href' => '/condo-water-damage',
-                            'pos' => 82,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Commercial Water Damage in Burlingame',
-            ],
-            [
-                'p' => [
-                    'text' => 'Shops, restaurants, offices and hotels. See commercial water damage.',
-                    'links' => [
-                        [
-                            'anchor' => 'commercial water damage',
-                            'href' => '/commercial-water-damage',
-                            'pos' => 68,
-                        ],
-                    ],
-                ],
-            ],
-            [
-                'h3' => 'Hardwood Floor Drying in Burlingame',
-            ],
-            [
-                'p' => 'Original floors dried in place. See hardwood floor water damage.',
-            ],
-            [
-                'h2' => 'Burlingame Neighborhoods We Serve',
+                'h2' => 'Neighborhoods we serve',
             ],
             [
                 'ul' => [
                     'Easton Addition: older homes, basements and original floors',
-                    'Burlingame Park and Washington Park area: early 1900s homes under large trees',
-                    'Burlingame Hills and Mills Canyon area: hillside homes with runoff and crawl spaces',
                     'Ray Park: mid-century homes with aging plumbing',
-                    'Downtown around Burlingame Avenue and the Caltrain station: shops, restaurants and apartments',
-                    'Broadway: storefronts and mixed-use buildings',
+                    'Burlingame Hills and Mills Canyon: hillside moisture',
+                    'Broadway and Burlingame Avenue: storefronts and mixed-use buildings',
                     'The Bayfront along Airport Boulevard: hotels and offices',
                 ],
             ],
             [
-                'h2' => 'Commercial Water Damage in Burlingame',
-            ],
-            [
-                'p' => 'Burlingame\'s business districts are busy. A water loss on Burlingame Avenue or Broadway means a closed storefront, and a leak in a Bayfront hotel affects guests and rooms on several floors. Water damage restoration Burlingame businesses need focuses on keeping doors open: wet areas are sectioned off, drying is done in phases, and noisy work happens overnight. Restaurants get kitchens cleaned, sanitized and dried for inspection as quickly as possible. Hotels get room-by-room moisture logs so rooms can return to service as they dry.',
-            ],
-            [
-                'h2' => 'Drying Older Materials Without Damaging Them',
-            ],
-            [
-                'p' => 'Older materials need a measured approach. Drying plaster, old-growth wood and original trim too fast can crack, warp or split them. The crew:',
-            ],
-            [
-                'ul' => [
-                    'Measures moisture in each material and compares it to dry areas of the same home',
-                    'Controls temperature and humidity so materials release water gradually',
-                    'Uses floor mats and wall cavity drying to save finishes instead of tearing them out',
-                    'Documents readings daily so you can see progress',
-                ],
-            ],
-            [
-                'p' => 'The goal is always to save what can be saved and replace only what cannot.',
-            ],
-            [
-                'h2' => 'Preventing Water Damage in Burlingame Homes',
-            ],
-            [
-                'ul' => [
-                    'Have older sewer laterals inspected with a camera, especially under large trees',
-                    'Install a backwater valve if your basement has had a backup',
-                    'Add or service a sump pump in basements that take on water',
-                    'Clean gutters often in fall, when leaves from street trees pile up',
-                    'Replace old rubber hoses on washers and toilets with braided steel',
-                    'Check the basement and crawl space after every big storm',
-                ],
-            ],
-            [
-                'h2' => 'Frequently Asked Questions About Water Damage in Burlingame',
-            ],
-            [
-                'faq' => [
-                    'q' => 'Can a flooded basement be dried without tearing everything out?',
-                    'a' => [
-                        'Often, yes. Unfinished basements usually dry well. Finished basements may need flooring and the bottom of drywall removed, depending on the water and how long it sat.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Can plaster walls be saved after a leak?',
-                    'a' => [
-                        'Usually, if they are dried carefully and have not lost their bond to the lath. The crew checks before recommending repair or replacement.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Do you work on businesses on Burlingame Avenue and Broadway?',
-                    'a' => [
-                        'Yes. Shops, restaurants and offices are covered, with after-hours work to limit downtime.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'How fast can a crew reach Burlingame?',
-                    'a' => [
-                        'A crew is dispatched immediately after your call (650) 822-6798, at any hour.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Is basement flooding covered by insurance?',
-                    'a' => [
-                        'Groundwater and outside flooding are often excluded, while a burst pipe or failed water heater is often covered. Sewer backup may need a specific endorsement. Check your policy.',
-                    ],
-                ],
-            ],
-            [
-                'faq' => [
-                    'q' => 'Do you serve all of 94010?',
-                    'a' => [
-                        'Yes, plus nearby Millbrae, San Bruno and the surrounding cities.',
-                    ],
-                ],
-            ],
-            [
-                'h2' => 'Basement Waterproofing After a Flood',
-            ],
-            [
-                'p' => 'Once a Burlingame basement is dry, the next question is how to keep water out. Common options include:',
-            ],
-            [
-                'ul' => [
-                    'Repairing cracks in foundation walls and floors',
-                    'Improving grading and downspouts so water flows away from the house',
-                    'Installing or upgrading a sump pump with battery backup',
-                    'Adding an interior drain system along the base of the walls',
-                    'Applying a waterproof coating on the inside of foundation walls',
-                    'Installing a backwater valve on the sewer line',
-                ],
-            ],
-            [
-                'p' => 'The right combination depends on where the water comes in. Watching the basement during the next storm, and noting exactly where water appears, helps a contractor recommend the right fix.',
-            ],
-            [
-                'h2' => 'Finished Basements and Mold',
-            ],
-            [
-                'p' => 'Finished basements with carpet, drywall and insulation are the most likely to grow mold after a flood. If a finished basement takes on water, the bottom of the drywall and the insulation behind it usually need to come out so the wall can dry. Rebuilding with moisture-resistant materials, such as tile or vinyl flooring and mold-resistant drywall, reduces the damage the next time.',
-            ],
-            [
-                'h2' => 'Downtown Burlingame Shops and Restaurants',
-            ],
-            [
-                'p' => 'The shops and restaurants along Burlingame Avenue and Broadway are often in older buildings with apartments or offices above. A leak upstairs can reach the storefront below, and a sewer backup can affect several businesses on the same line. Drying is planned around business hours whenever possible, with wet areas closed off and disruptive work done after closing, so neighbors and customers are affected as little as possible. Moisture records for each space help owners, tenants and insurance companies see exactly what was affected.',
-            ],
-            [
-                'h2' => 'Nearby Areas We Serve',
+                'h2' => 'Services in Burlingame',
             ],
             [
                 'p' => [
-                    'text' => 'The same crews also cover Millbrae, San Bruno and South San Francisco.',
+                    'text' => 'Emergency water extraction , structural drying , burst pipes , sewage backups , storm flooding , mold remediation , hardwood floor drying and commercial water damage',
                     'links' => [
                         [
-                            'anchor' => 'Millbrae',
-                            'href' => '/millbrae-ca',
-                            'pos' => 35,
+                            'anchor' => 'Emergency water extraction',
+                            'href' => '/emergency-water-extraction',
+                            'pos' => 0,
                         ],
                         [
-                            'anchor' => 'San Bruno',
-                            'href' => '/',
-                            'pos' => 103,
+                            'anchor' => 'structural drying',
+                            'href' => '/structural-drying',
+                            'pos' => 29,
                         ],
                         [
-                            'anchor' => 'South San Francisco',
-                            'href' => '/south-san-francisco-ca',
-                            'pos' => 172,
+                            'anchor' => 'burst pipes',
+                            'href' => '/burst-pipe-water-damage',
+                            'pos' => 49,
+                        ],
+                        [
+                            'anchor' => 'sewage backups',
+                            'href' => '/sewage-backup-cleanup',
+                            'pos' => 63,
+                        ],
+                        [
+                            'anchor' => 'storm flooding',
+                            'href' => '/storm-flood-water-damage',
+                            'pos' => 80,
+                        ],
+                        [
+                            'anchor' => 'mold remediation',
+                            'href' => '/mold-remediation',
+                            'pos' => 97,
+                        ],
+                        [
+                            'anchor' => 'hardwood floor drying',
+                            'href' => '/hardwood-floor-water-damage',
+                            'pos' => 116,
+                        ],
+                        [
+                            'anchor' => 'commercial water damage',
+                            'href' => '/commercial-water-damage',
+                            'pos' => 142,
                         ],
                     ],
                 ],
             ],
             [
-                'h2' => 'Large Trees, Roots and Sewer Backups in Burlingame',
+                'h2' => 'After a basement flood',
             ],
             [
-                'p' => 'Burlingame is known for its tall street trees, especially the eucalyptus and elms that line many older neighborhoods. Those trees are part of what makes the city special, but their roots go looking for water and can find it inside old clay and cast iron sewer laterals. Over time, roots fill the pipe, catch paper and debris, and cause backups. If your home has a large tree near the line and you notice slow drains or gurgling, a camera inspection can show whether roots are the problem. Fixing it early is far cheaper than cleaning up after sewage reaches a basement or ground-floor bathroom.',
+                'ul' => [
+                    'Install a backwater valve if the basement had a sewer backup',
+                    'Add or service a sump pump with battery backup',
+                    'Clean gutters often in fall when street trees drop leaves',
+                    'Seal foundation cracks and improve grading',
+                ],
             ],
             [
-                'h2' => 'Hotels and Offices on the Bayfront',
+                'h2' => 'Burlingame FAQs',
             ],
             [
-                'p' => 'The Bayfront along Airport Boulevard is home to many hotels and office buildings serving travelers and businesses near SFO. In large buildings like these, water losses often start above the ground floor: a guest room bathroom overflow, a sprinkler line break or a roof leak during a storm. Water travels down through ceilings and walls into rooms and corridors below. Fast extraction, room-by-room moisture readings and careful scheduling help hotels return rooms to service as each one dries, and help offices keep most of their space open.',
+                'faq' => [
+                    'q' => 'Can plaster walls be dried instead of replaced?',
+                    'a' => [
+                        'Often, yes. They are dried slowly with controlled humidity and checked daily.',
+                    ],
+                ],
             ],
             [
-                'h2' => 'Burlingame Hills and Mills Canyon: Hillside Moisture',
+                'faq' => [
+                    'q' => 'Why does my basement flood only in long storms?',
+                    'a' => [
+                        'Groundwater rises after days of rain and pushes through walls and the floor.',
+                    ],
+                ],
             ],
             [
-                'p' => 'Up in Burlingame Hills and the areas near Mills Canyon, homes sit on slopes surrounded by trees. Storm runoff, shady lots that stay damp, and crawl spaces under raised floors combine to create moisture problems. After heavy rain, check the crawl space and lower rooms for water, and keep gutters clear of leaves, which pile up fast in these wooded neighborhoods.',
+                'faq' => [
+                    'q' => 'Do you work with Burlingame Avenue businesses?',
+                    'a' => [
+                        'Yes, with after-hours work so shops and restaurants can stay open.',
+                    ],
+                ],
             ],
             [
-                'h2' => 'Call for Water Damage Restoration in Burlingame',
+                'faq' => [
+                    'q' => 'How fast can a crew get to Burlingame?',
+                    'a' => [
+                        'Burlingame is next to San Bruno, so a crew heads out as soon as you call.',
+                    ],
+                ],
             ],
             [
-                'p' => 'Older homes deserve careful work. For water damage restoration in Burlingame, from a flooded basement to a leak above a storefront, call (650) 822-6798. A crew is dispatched immediately anywhere in 94010, and every water damage repair Burlingame CA homes need starts with a clear plan.',
+                'p' => [
+                    'text' => 'Basement taking on water in Burlingame? Call (650) 822-6798 and a crew is on its way from San Bruno. Our main service area is water damage restoration in San Bruno',
+                    'links' => [
+                        [
+                            'anchor' => 'water damage restoration in San Bruno',
+                            'href' => '/',
+                            'pos' => 126,
+                        ],
+                    ],
+                ],
             ],
         ],
-        'eyebrow' => 'WATER DAMAGE RESTORATION • BURLINGAME, CALIFORNIA',
     ],
     '/brisbane-ca' => [
         'type' => 'area',
         'kind' => 'area',
-        'h1' => 'Local Water Damage Restoration in Brisbane, CA 94005',
+        'h1' => 'Water Damage Restoration in Brisbane, CA 94005',
         'meta' => [
-            'title' => 'Local Water Damage Restoration Brisbane, CA 94005 | 24/7 Help',
-            'description' => 'Local water damage restoration in Brisbane, CA 94005. Hillside runoff, leaks, sewage and mold. Call (650) 822-6798 for help now.',
+            'title' => 'Water Damage Restoration Brisbane, CA 94005 | 24/7',
+            'description' => 'Water damage restoration in Brisbane, CA 94005. San Bruno Mountain runoff, flooded garages, retaining wall seepage and Sierra Point offices. (650) 822-6798.',
         ],
+        'quick_answer' => 'Water damage restoration in Brisbane mostly means dealing with runoff from San Bruno Mountain: pumping out street-level garages and lower rooms, drying rooms built into the hillside and cleaning up the dirt the water carries in.',
+        'trust' => [
+            'Central Brisbane to Sierra Point',
+            'Hillside and retaining wall seepage',
+            'Garage and lower room pump-outs',
+            'After-hours work for businesses',
+        ],
+        'closing_cta' => 'Runoff in your Brisbane garage or lower floor? Call (650) 822-6798 and a crew comes over from San Bruno right away.',
         'blocks' => [
             [
                 'p' => 'Brisbane homes are built right into the slopes of San Bruno Mountain, and when winter storms hit, the water comes downhill fast. Our water damage restoration Brisbane crews pump out flooded garages and lower rooms, dry crawl spaces, clean up sewage and repair the damage across 94005, from Central Brisbane to Sierra Point. Call now and a crew is dispatched immediately.',
@@ -7651,12 +5444,15 @@ $PAGE_CONTENT = [
         'kind' => 'storm',
         'h1' => 'Belle Air Storm Flooding Checklist: Before, During and After',
         'meta' => [
-            'title' => 'Belle Air Flooding: Storm Checklist for San Bruno Homes',
+            'title' => 'Belle Air Flooding Checklist | San Bruno Storm Prep',
             'description' => 'A practical before, during and after storm checklist for Belle Air and low-lying San Bruno homes. Flood help 24/7 at (650) 822-6798.',
         ],
         'blocks' => [
             [
                 'p' => 'Belle Air sits in one of the lowest parts of San Bruno, close to SFO and the last stretch of San Bruno Creek before it reaches the Bay. When heavy rain lines up with a high tide, the creek cannot drain well, and water can back up into streets, garages and homes. This checklist walks through what to do before a storm, while it is happening, and after the water goes down.',
+            ],
+            [
+                'p' => 'If water is already inside, skip to After the Water Goes Down and call (650) 822-6798.',
             ],
             [
                 'h2' => 'Why does Belle Air flood more than other parts of San Bruno?',
@@ -7757,12 +5553,12 @@ $PAGE_CONTENT = [
             ],
             [
                 'p' => [
-                    'text' => 'Water from outside is classified as Category 3, or black water. It can carry sewage, chemicals and bacteria. That means carpet, pad, upholstered furniture and drywall it touched usually need to be removed, and all surfaces need to be cleaned and disinfected before drying. Simply drying things out is not enough. More details are on the storm and flood damage page.',
+                    'text' => 'Water from outside is classified as Category 3, or black water. It can carry sewage, chemicals and bacteria. That means carpet, pad, upholstered furniture and drywall it touched usually need to be removed, and all surfaces need to be cleaned and disinfected before drying. Simply drying things out is not enough. More details are on the storm and flood damage restoration page.',
                     'links' => [
                         [
-                            'anchor' => 'storm and flood damage page',
+                            'anchor' => 'storm and flood damage restoration',
                             'href' => '/storm-flood-water-damage',
-                            'pos' => 365,
+                            'pos' => 337,
                         ],
                     ],
                 ],

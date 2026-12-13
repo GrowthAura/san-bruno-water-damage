@@ -45,8 +45,8 @@ global $SITE, $SERVICES, $AREAS, $COST_GUIDE, $STORM_GUIDE;
 // critical. See qa/extract-critical-css.py for the extraction.
 $__critical = @file_get_contents(__DIR__ . '/../assets/css/critical.css');
 if ($__critical !== false && $__critical !== ''): ?><style><?= $__critical ?></style><?php endif; ?>
-<link rel="preload" href="/assets/css/styles.css?v=16" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="/assets/css/styles.css?v=16"></noscript>
+<link rel="preload" href="/assets/css/styles.css?v=18" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/assets/css/styles.css?v=18"></noscript>
 <?= $HEAD['ld'] ?? '' ?>
 </head>
 <body>

@@ -36,32 +36,32 @@ if ($path !== '/' && strlen($path) > 1 && str_ends_with($path, '/')) {
 // $TODAY for all pages. Any slug missing from the map falls back to $TODAY.
 $LASTMOD = [
     // 2026-11-17 — home + 14 service pages + contact (the 16 form pages).
-    '/' => '2026-11-17',
-    '/emergency-water-extraction' => '2026-11-17',
-    '/structural-drying' => '2026-11-17',
-    '/burst-pipe-water-damage' => '2026-11-17',
-    '/sewage-backup-cleanup' => '2026-11-17',
-    '/crawl-space-water-damage' => '2026-11-17',
-    '/storm-flood-water-damage' => '2026-11-17',
-    '/garage-in-law-unit-flooding' => '2026-11-17',
-    '/roof-leak-ceiling-water-damage' => '2026-11-17',
-    '/slab-leak-hidden-leak-water-damage' => '2026-11-17',
-    '/water-heater-appliance-leak' => '2026-11-17',
-    '/mold-remediation' => '2026-11-17',
-    '/condo-water-damage' => '2026-11-17',
-    '/commercial-water-damage' => '2026-11-17',
-    '/hardwood-floor-water-damage' => '2026-11-17',
-    '/contact' => '2026-11-17',
+    '/' => '2026-12-13',
+    '/emergency-water-extraction' => '2026-12-13',
+    '/structural-drying' => '2026-12-13',
+    '/burst-pipe-water-damage' => '2026-12-13',
+    '/sewage-backup-cleanup' => '2026-12-13',
+    '/crawl-space-water-damage' => '2026-12-13',
+    '/storm-flood-water-damage' => '2026-12-13',
+    '/garage-in-law-unit-flooding' => '2026-12-13',
+    '/roof-leak-ceiling-water-damage' => '2026-12-13',
+    '/slab-leak-hidden-leak-water-damage' => '2026-12-13',
+    '/water-heater-appliance-leak' => '2026-12-13',
+    '/mold-remediation' => '2026-12-13',
+    '/condo-water-damage' => '2026-12-13',
+    '/commercial-water-damage' => '2026-12-13',
+    '/hardwood-floor-water-damage' => '2026-12-13',
+    '/contact' => '2026-12-13',
     // 2026-11-15 — about + service-areas + 5 area pages + 5 guides.
-    '/about' => '2026-11-15',
-    '/service-areas' => '2026-11-15',
-    '/south-san-francisco-ca' => '2026-11-15',
-    '/millbrae-ca' => '2026-11-15',
-    '/pacifica-ca' => '2026-11-15',
-    '/burlingame-ca' => '2026-11-15',
-    '/brisbane-ca' => '2026-11-15',
+    '/about' => '2026-12-13',
+    '/service-areas' => '2026-12-13',
+    '/south-san-francisco-ca' => '2026-12-13',
+    '/millbrae-ca' => '2026-12-13',
+    '/pacifica-ca' => '2026-12-13',
+    '/burlingame-ca' => '2026-12-13',
+    '/brisbane-ca' => '2026-12-13',
     '/resources/san-bruno-sewer-lateral-inspection' => '2026-11-15',
-    '/resources/belle-air-storm-flood-checklist' => '2026-11-15',
+    '/resources/belle-air-storm-flood-checklist' => '2026-12-13',
     '/resources/old-pipe-warning-signs-san-bruno' => '2026-11-15',
     '/resources/peninsula-fog-mold-prevention' => '2026-11-15',
     '/resources/water-damage-restoration-cost-san-bruno' => '2026-11-15',
@@ -157,6 +157,44 @@ function hero_buttons($formTarget = '#request-service') {
         '</div>';
 }
 
+// Batch-1 content update 2026-12-13: each rewritten page carries its own
+// CTA line from the doc (e.g. "Flooded Right Now? Call (650) 822-6798").
+// Standing rule: the button shows ONLY the phone number; the doc's
+// surrounding words render as text around the buttons, verbatim.
+function hero_buttons_cta($ctaLine, $formTarget = '#request-service') {
+    global $SITE;
+    if (!$ctaLine) return hero_buttons($formTarget);
+    $pos = strpos($ctaLine, $SITE['phone']);
+    if ($pos === false) return hero_buttons($formTarget);
+    $lead = trim(substr($ctaLine, 0, $pos));
+    $trail = trim(substr($ctaLine, $pos + strlen($SITE['phone'])));
+    $out = '<div class="hero-ctas cta-line">';
+    if ($lead !== '') $out .= '<span class="cta-lead">' . esc($lead) . '</span>';
+    $out .= '<a class="btn btn-gold" href="' . esc($SITE['phone_href']) . '">' . esc($SITE['phone']) . '</a>';
+    if ($trail !== '') $out .= '<span class="cta-trail">' . esc($trail) . '</span>';
+    $out .= '<a class="btn btn-ivory" href="' . esc($formTarget) . '">Request Emergency Help</a>';
+    return $out . '</div>';
+}
+
+// Quick-answer box right under the H1 (batch-1 doc, every rewritten page;
+// light-polish pages that add one use the same component). $qa is a plain
+// string or a ['text' => ..., 'links' => [...]] paragraph array.
+function quick_answer_html($qa, $currentSlug = null) {
+    if (!$qa) return '';
+    return '<div class="quick-answer"><p>' . linkify_multi($qa, $currentSlug) . '</p></div>';
+}
+
+// Trust strip (batch-1 doc): same band component as the homepage, now
+// per-page items from the doc.
+function trust_band_html($items) {
+    if (!$items) return '';
+    $out = '<section class="trust-band"><div class="container"><ul>';
+    foreach ($items as $t) {
+        $out .= '<li><span class="check" aria-hidden="true">&#10003;</span>' . esc($t) . '</li>';
+    }
+    return $out . '</ul></div></section>';
+}
+
 function call_strip($servicePhrase = null) {
     global $SITE;
     $what = $servicePhrase ?: 'water damage';
@@ -191,27 +229,14 @@ function service_strip_phrase($slug) {
     return $map[$slug] ?? null;
 }
 
-function final_cta_compact($formTarget = '#request-service') {
-    global $FINAL_CTA_H2, $FINAL_CTA_PARAS;
-    $out = '<section class="final-cta"><div class="container"><div class="final-cta-card">';
-    $out .= '<h2>' . esc($FINAL_CTA_H2) . '</h2>';
-    $out .= '<p>' . esc($FINAL_CTA_PARAS[0]) . '</p>';
-    $out .= hero_buttons($formTarget);
-    $out .= '</div></div></section>';
-    return $out;
-}
-
 function render_home() {
-    global $ROOT, $SITE, $HOME_META, $TRUST, $FIRST_STEPS, $SERVICES, $SERVICES_H2,
-        $SERVICES_INTRO, $WHY_H2, $WHY_INTRO, $WHY_REASONS, $PROCESS_H2,
-        $PROCESS_INTRO, $PROCESS_STEPS, $CATEGORIES_H2, $CATEGORIES_INTRO,
-        $CATEGORIES_BULLETS, $CATEGORIES_CLOSE, $HOODS_H2, $HOODS_INTRO, $HOODS,
-        $HOODS_HUB_LINE, $NEARBY_H2, $NEARBY_INTRO, $AREAS, $BUSINESS_H2,
-        $BUSINESS_PARA, $INSURANCE_H2, $INSURANCE_PARAS, $INSURANCE_BULLETS,
-        $INSURANCE_CLOSE, $COST_H2, $COST_PARA, $STORM_H2, $STORM_INTRO,
-        $STORM_BULLETS, $STORM_CLOSE, $CHOOSING_H2, $CHOOSING_INTRO,
-        $CHOOSING_BULLETS, $CHOOSING_CLOSE, $FAQ_H2, $FAQS, $FINAL_CTA_H2,
-        $FINAL_CTA_PARAS;
+    // Batch-1 content update 2026-12-13 (doc section 3): homepage is
+    // block-based like inner pages. Doc services section renders as
+    // written; old service cards / process cards / area strip / cost /
+    // choosing / business sections removed (user decision: no written
+    // list above cards). HowTo schema removed per doc.
+    global $ROOT, $SITE, $HOME_META, $HOME_QA, $HOME_TRUST, $HOME_CTA,
+        $HOME_BLOCKS, $HOME_FINAL;
     $homeHero = page_img('/', 'hero');
     $homeOg = $homeHero ?: og_fallback_img();
     $HEAD = [
@@ -221,31 +246,45 @@ function render_home() {
         'og_type' => 'website',
         'og_image' => $homeOg ? site_url($homeOg['src']) : null,
         'hero_preload' => hero_preload_tag($homeHero),
-        'ld' => ld_json([ld_local_business(), ld_website(), ld_webpage($homeHero ? site_url($homeHero['src']) : null), ld_breadcrumb_home(), ld_faq($FAQS), ld_howto($PROCESS_STEPS, $PROCESS_INTRO)]),
+        'ld' => ld_json([ld_local_business(), ld_website(), ld_webpage($homeHero ? site_url($homeHero['src']) : null), ld_breadcrumb_home(), ld_faq(page_faqs($HOME_BLOCKS))]),
     ];
     $currentSlug = '/';
     $formTarget = '#request-service';
     $show_map = true;
     require $ROOT . '/includes/header.php';
+    // Group blocks into sections at each h2 for background rhythm.
+    $sections = [];
+    foreach ($HOME_BLOCKS as $b) {
+        if (isset($b['h2']) || !$sections) $sections[] = [];
+        $sections[count($sections) - 1][] = $b;
+    }
     ?>
 <section class="hero">
   <?php if ($homeHero): ?><div class="hero-media"><?= hero_img_tag($homeHero) ?></div><?php endif; ?>
   <div class="container hero-content">
-    <p class="eyebrow on-navy"><?= esc($HOME_META['eyebrow']) ?></p>
+    <p class="eyebrow on-navy"><?= esc($HOME_META['kicker'] ?? $HOME_META['eyebrow']) ?></p>
     <h1><?= esc($HOME_META['h1']) ?></h1>
-    <p class="hero-intro"><?= esc($HOME_META['intro']) ?></p>
-    <?= hero_buttons() ?>
+    <?= quick_answer_html($HOME_QA, '/') ?>
+    <p class="hero-intro"><?= linkify_multi($HOME_META['intro'], '/') ?></p>
+    <?= hero_buttons_cta($HOME_CTA) ?>
   </div>
 </section>
-<section class="trust-band"><div class="container"><ul>
-  <?php foreach ($TRUST as $t): ?>
-  <li><span class="check" aria-hidden="true">&#10003;</span><?= esc($t) ?></li>
-  <?php endforeach; ?>
-</ul></div></section>
-<section class="section"><div class="container"><div class="split"><div class="content-block">
-  <h2><?= esc($FIRST_STEPS['h2']) ?></h2>
-  <?php foreach ($FIRST_STEPS['paras'] as $p): ?><p><?= esc($p) ?></p><?php endforeach; ?>
-  <?= bullets_html($FIRST_STEPS['bullets']) ?>
+<?= trust_band_html($HOME_TRUST) ?>
+<?php foreach ($sections as $si => $sectionBlocks):
+    $isFaq = false;
+    foreach ($sectionBlocks as $b) if (isset($b['faq'])) $isFaq = true;
+    $sectionClass = $isFaq ? 'section section-cream' : ($si % 2 === 1 ? 'section section-cream' : 'section');
+    $isHowItWorks = isset($sectionBlocks[0]['h2']) &&
+        str_starts_with($sectionBlocks[0]['h2'], 'How does a water damage restoration job work');
+    // Footer "View all services" links to /#services sitewide; the doc
+    // services section is its target (batch-1 fix 2026-12-13).
+    $isServices = isset($sectionBlocks[0]['h2']) &&
+        $sectionBlocks[0]['h2'] === 'Water damage services in San Bruno';
+?>
+<section class="<?= $sectionClass ?>"<?= $isServices ? ' id="services"' : '' ?>><div class="container">
+<?php if ($si === 0): ?>
+<div class="split"><div class="content-block">
+  <?= render_blocks($sectionBlocks, '/') ?>
 </div><aside class="sticky-aside"><div class="brand-panel">
   <p class="panel-title">Emergency Water Damage?</p>
   <p>A crew is dispatched immediately.</p>
@@ -253,129 +292,22 @@ function render_home() {
 </div><div class="aside-call">
   <p>Water damage restoration in San Bruno, CA starts the moment you pick up the phone.</p>
   <a class="btn btn-navy" href="#request-service">Request Emergency Help</a>
-</div></aside></div></div></section>
-<section class="section section-cream" id="services"><div class="container content-block">
-  <h2><?= esc($SERVICES_H2) ?></h2>
-  <p class="lead"><?= esc($SERVICES_INTRO) ?></p>
-  <div class="scroller-wrap">
-    <button class="scroll-arrow scroll-prev" type="button" aria-label="Scroll services left">&lsaquo;</button>
-    <div class="cards scroller">
-    <?php foreach ($SERVICES as $c): $cimg = page_img($c['slug'], 'card'); ?>
-    <article class="card">
-      <?php if ($cimg): ?><div class="card-media"><?= img_tag($cimg, 1200, 675, 'lazy', '(max-width: 640px) 271px, 343px') ?></div><?php endif; ?>
-      <div class="card-body"><h3><?= esc($c['h3']) ?></h3><?= card_para($c, '/') ?></div>
-    </article>
-    <?php endforeach; ?>
-    </div>
-    <button class="scroll-arrow scroll-next" type="button" aria-label="Scroll services right">&rsaquo;</button>
-  </div>
-</div></section>
-<section class="section"><div class="container content-block">
-  <h2><?= esc($WHY_H2) ?></h2>
-  <p class="lead"><?= esc($WHY_INTRO) ?></p>
-  <div class="cause-grid">
-  <?php foreach ($WHY_REASONS as $c): ?>
-  <div class="cause-card"><h3><?= esc($c['h3']) ?></h3><p><?= esc($c['text']) ?></p></div>
-  <?php endforeach; ?>
-  </div>
-</div></section>
-<section class="section section-navy"><div class="container content-block">
-  <h2><?= esc($PROCESS_H2) ?></h2>
-  <p class="lead"><?= esc($PROCESS_INTRO) ?></p>
-  <div class="phase-grid">
-    <?php foreach ($PROCESS_STEPS as $i => $s): $pimg = page_img('process-' . ($i + 1), 'img'); ?>
-    <div class="phase-card">
-      <?php if ($pimg): ?><div class="phase-media"><?= img_tag($pimg, 1200, 675, 'lazy', '(max-width: 640px) 348px, 343px') ?></div><?php endif; ?>
-      <h3><?= esc($s['h3']) ?></h3><p><?= esc($s['text']) ?></p>
-    </div>
-    <?php endforeach; ?>
-  </div>
-</div></section>
-<section class="section section-tint"><div class="container content-block">
-  <h2><?= esc($CATEGORIES_H2) ?></h2>
-  <p><?= esc($CATEGORIES_INTRO) ?></p>
-  <div class="cat-grid">
-    <?php foreach ($CATEGORIES_BULLETS as $b):
-        $pos = strpos($b, ': ');
-        $lead = substr($b, 0, $pos); $rest = substr($b, $pos + 1);
-    ?>
-    <div class="cat-card"><p class="cat-title"><?= esc($lead) ?>:</p><p><?= esc(ltrim($rest)) ?></p></div>
-    <?php endforeach; ?>
-  </div>
-  <p><?= esc($CATEGORIES_CLOSE) ?></p>
-</div></section>
-<section class="section"><div class="container content-block">
-  <h2><?= esc($HOODS_H2) ?></h2>
-  <p><?= esc($HOODS_INTRO) ?></p>
-  <ul>
-    <?php foreach ($HOODS as $h): ?>
-    <li><?= esc($h) ?></li>
-    <?php endforeach; ?>
-  </ul>
-  <?= render_para($HOODS_HUB_LINE, '/') ?>
-</div></section>
-<section class="section section-cream"><div class="container content-block">
-  <h2><?= esc($NEARBY_H2) ?></h2>
-  <p><?= esc($NEARBY_INTRO) ?></p>
+</div></aside></div>
+<?php else: ?>
+<div class="content-block">
+  <?= render_blocks($sectionBlocks, '/', $isFaq ? 'faq-list faq-list-home' : 'faq-list') ?>
+  <?php if ($isHowItWorks): $pimg = page_img('process-3', 'img'); if ($pimg): ?>
+  <figure class="body-figure"><?= img_tag($pimg, 1200, 675, 'lazy', '(max-width: 640px) 350px, 1088px') ?></figure>
+  <?php endif; endif; ?>
 </div>
-<div class="container">
-  <?php /* Area strip breaks out of the 88ch text column to the full container
-         (watchdog Phase 1): 5 cards at 168px each cramped the city labels to
-         3 lines; at full width each card is ~230px and labels fit in 2.
-         Batch 1 (2026-11-13, user order): the upper text list of the 5 cities
-         is REMOVED — the cards below carry the same doc links now (one link
-         per target per page, on the card itself). */ ?>
-  <div class="scroller-wrap">
-    <button class="scroll-arrow scroll-prev" type="button" aria-label="Scroll nearby cities left">&lsaquo;</button>
-    <div class="area-strip scroller">
-    <?php foreach ($AREAS as $a): $aimg = page_img($a['slug'], 'card'); ?>
-    <a class="area-card" href="<?= esc($a['slug']) ?>">
-      <?= img_tag($aimg, 1200, 675, 'lazy', '(max-width: 640px) 217px, (max-width: 1020px) 309px, 230px') ?>
-      <span><?= esc($a['line']) ?></span>
-    </a>
-    <?php endforeach; ?>
-    </div>
-    <button class="scroll-arrow scroll-next" type="button" aria-label="Scroll nearby cities right">&rsaquo;</button>
-  </div>
+<?php endif; ?>
 </div></section>
-<section class="section"><div class="container content-block">
-  <h2><?= esc($BUSINESS_H2) ?></h2>
-  <p><?= esc($BUSINESS_PARA) ?></p>
-  <hr class="doc-divide">
-  <h2><?= esc($INSURANCE_H2) ?></h2>
-  <?php foreach ($INSURANCE_PARAS as $p): ?><p><?= esc($p) ?></p><?php endforeach; ?>
-  <?= bullets_html($INSURANCE_BULLETS) ?>
-  <p><?= esc($INSURANCE_CLOSE) ?></p>
-  <hr class="doc-divide">
-  <h2><?= esc($COST_H2) ?></h2>
-  <?= render_para($COST_PARA, '/') ?>
-  <hr class="doc-divide">
-  <h2><?= esc($STORM_H2) ?></h2>
-  <p><?= esc($STORM_INTRO) ?></p>
-  <?= bullets_html($STORM_BULLETS) ?>
-  <?= render_para($STORM_CLOSE, '/') ?>
-  <hr class="doc-divide">
-  <h2><?= esc($CHOOSING_H2) ?></h2>
-  <p><?= esc($CHOOSING_INTRO) ?></p>
-  <?= bullets_html($CHOOSING_BULLETS) ?>
-  <p><?= esc($CHOOSING_CLOSE) ?></p>
-</div></section>
-<section class="section section-cream"><div class="container content-block">
-  <h2><?= esc($FAQ_H2) ?></h2>
-  <div class="faq-list faq-list-home">
-    <?php foreach ($FAQS as $f): ?>
-    <details open>
-      <summary><h3><?= esc($f['q']) ?></h3><span class="faq-toggle" aria-hidden="true">+</span></summary>
-      <div class="faq-answer"><p><?= esc($f['a']) ?></p></div>
-    </details>
-    <?php endforeach; ?>
-  </div>
-</div></section>
+<?php endforeach; ?>
 <?= call_strip() ?>
 <section class="final-cta"><div class="container"><div class="final-cta-card">
-  <h2><?= esc($FINAL_CTA_H2) ?></h2>
-  <?php foreach ($FINAL_CTA_PARAS as $p): ?><p><?= esc($p) ?></p><?php endforeach; ?>
-  <?= hero_buttons() ?>
+  <h2><?= esc($HOME_FINAL['h2']) ?></h2>
+  <p><?= linkify_multi($HOME_FINAL['para'], '/') ?></p>
+  <?= hero_buttons_cta($HOME_FINAL['cta']) ?>
 </div>
 <div class="form-wrap">
   <?php require $ROOT . '/includes/lead-form.php'; ?>
@@ -421,11 +353,13 @@ function render_page($slug, $page) {
                                $heroUrl, $wpType),
               ld_breadcrumb($crumbs, site_url($slug))];
     if ($page['type'] === 'service') {
-        $graph[] = ld_service($page['summary']['h3'], 'San Bruno', $slug, $meta['description'], $heroUrl);
+        $graph[] = ld_service($page['summary']['h3'], 'San Bruno', $slug, $meta['description'], $heroUrl,
+                              $page['content']['schema'] ?? null);
     }
     if ($page['type'] === 'area') {
         $graph[] = ld_service('Water Damage Restoration in ' . $page['area']['city'] . ', CA',
-                              $page['area']['city'], $slug, $meta['description'], $heroUrl);
+                              $page['area']['city'], $slug, $meta['description'], $heroUrl,
+                              $page['content']['schema'] ?? null);
     }
     if ($page['type'] === 'area-hub') {
         $graph[] = ld_itemlist($slug);
@@ -462,13 +396,18 @@ function render_page($slug, $page) {
 <section class="hero hero-short">
   <?php if ($pageHero): ?><div class="hero-media"><?= hero_img_tag($pageHero) ?></div><?php endif; ?>
   <div class="container hero-content">
-    <p class="eyebrow on-navy"><?= esc($page['content']['eyebrow'] ?? $HOME_META['eyebrow']) ?></p>
+    <p class="eyebrow on-navy"><?= esc($page['content']['kicker'] ?? $page['content']['eyebrow'] ?? $HOME_META['eyebrow']) ?></p>
     <h1><?= esc($page['h1']) ?></h1>
-    <?= hero_buttons($formTarget) ?>
+    <?= quick_answer_html($page['content']['quick_answer'] ?? null, $slug) ?>
+    <?= hero_buttons_cta($page['content']['cta'] ?? null, $formTarget) ?>
   </div>
 </section>
+<?= trust_band_html($page['content']['trust'] ?? null) ?>
 <section class="section"><div class="container content-block">
   <?= crumbs_html($crumbs) ?>
+  <?php foreach ($page['content']['intro'] ?? [] as $introPara): ?>
+  <?= render_para_multi($introPara, $slug) ?>
+  <?php endforeach; ?>
   <?php $blocks = $page['content']['blocks'];
         // Batch 1 item 10: service + area pages carry exactly one body
         // image (body-1) at the end of the first h2 section. No entry in
@@ -481,6 +420,9 @@ function render_page($slug, $page) {
   <figure class="detail-figure"><?= img_tag($detail, 1200, 675) ?></figure>
   <?php endif; ?>
   <?= render_blocks(array_slice($blocks, 1), $slug) ?>
+  <?php if (!empty($page['content']['closing_cta'])): ?>
+  <p class="closing-cta-line"><?= linkify_multi($page['content']['closing_cta'], $slug) ?></p>
+  <?php endif; ?>
   <?php if (in_array($page['type'], ['service', 'contact'], true)): ?>
   <div class="form-wrap">
     <?php require $ROOT . '/includes/lead-form.php'; ?>

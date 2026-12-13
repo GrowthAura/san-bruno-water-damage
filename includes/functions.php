@@ -96,13 +96,13 @@ function bullets_multi_html($items, $currentSlug = null) {
 // Render one page's full tab content blocks in doc order. FAQ items render
 // as <details> accordions (homepage pattern); their Q&A are collected by
 // page_faqs() for FAQPage schema.
-function render_blocks($blocks, $currentSlug = null) {
+function render_blocks($blocks, $currentSlug = null, $faqClass = 'faq-list') {
     $out = '';
     $faqOpen = false;
     foreach ($blocks as $b) {
         if (isset($b['faq'])) {
             if (!$faqOpen) {
-                $out .= '<div class="faq-list">';
+                $out .= '<div class="' . $faqClass . '">';
                 $faqOpen = true;
             }
             $f = $b['faq'];
@@ -502,27 +502,6 @@ function ld_breadcrumb_home() {
     ];
 }
 
-function ld_howto($steps, $intro) {
-    global $PROCESS_H2;
-    $list = [];
-    foreach ($steps as $i => $s) {
-        $list[] = [
-            '@type' => 'HowToStep',
-            'position' => $i + 1,
-            'name' => $s['h3'],
-            'text' => $s['text'],
-        ];
-    }
-    return [
-        '@type' => 'HowTo',
-        '@id' => site_url('/') . '#howto',
-        'name' => $PROCESS_H2,
-        'description' => $intro,
-        'mainEntityOfPage' => ['@id' => site_url('/') . '#webpage'],
-        'step' => $list,
-    ];
-}
-
 function ld_faq($faqs, $pageUrl = null) {
     $items = [];
     foreach ($faqs as $f) {
@@ -542,7 +521,7 @@ function ld_faq($faqs, $pageUrl = null) {
             'mainEntity' => $items];
 }
 
-function ld_service($name, $areaName, $slug, $description, $heroSrc = null) {
+function ld_service($name, $areaName, $slug, $description, $heroSrc = null, $overrides = null) {
     global $SITE;
     $svc = [
         '@type' => 'Service',
@@ -550,12 +529,23 @@ function ld_service($name, $areaName, $slug, $description, $heroSrc = null) {
         'name' => $name,
         'description' => $description,
         'url' => site_url($slug),
-        'serviceType' => 'Water Damage Restoration',
+        // Batch-1 content update 2026-12-13: the doc names a specific
+        // serviceType (and alternateName on storm/sewage) per page; pages
+        // without an override keep the generic type.
+        'serviceType' => $overrides['service_type'] ?? 'Water Damage Restoration',
         // Reference the single business entity by @id instead of a second,
         // partial inline LocalBusiness (name + phone only, no identity).
         'provider' => ['@id' => site_url('/') . '#business'],
         'areaServed' => ['@type' => 'City', 'name' => $areaName],
     ];
+    // Doc schema note (sewage): areaServed names the ZIP too
+    // ("San Bruno CA 94066"); only pages whose doc note says so carry it.
+    if (!empty($overrides['area_postal'])) {
+        $svc['areaServed']['postalCode'] = $overrides['area_postal'];
+    }
+    if (!empty($overrides['alt_name'])) {
+        $svc['alternateName'] = $overrides['alt_name'];
+    }
     // The page's own hero depicts this service in this place; where the
     // page has one, it is honestly the service image. Hero-less pages
     // carry no image (no fallback to another page's photo).
